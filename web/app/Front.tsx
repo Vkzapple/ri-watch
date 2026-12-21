@@ -1,9 +1,55 @@
-import { president } from "../lib/watch";
-import { useRef } from "react";
-import { articles } from "../lib/data";
+import { useRef, useState } from "react";
+import { articles, photos } from "../lib/data";
 import { useEdition } from "../lib/locale";
-import Photo from "./Photo";
 import { Headline, type Desk } from "./Press";
+
+function Story({
+  item,
+  hero = false,
+}: {
+  item: (typeof photos)[number];
+  hero?: boolean;
+}) {
+  const { date } = useEdition();
+  const [failed, fail] = useState(false);
+  const Heading = hero ? "h1" : "h3";
+  const time = item.date;
+  const wib = new Date(Date.parse(time) + 7 * 3600000)
+    .toISOString()
+    .slice(11, 16);
+  return (
+    <a
+      className={
+        "story" + (hero ? " mainStory" : "") + (failed ? " noPhoto" : "")
+      }
+      href={item.url}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      {!failed && (
+        <div className="frame">
+          <img
+            src={item.image}
+            alt=""
+            loading={hero ? "eager" : "lazy"}
+            fetchPriority={hero ? "high" : "auto"}
+            referrerPolicy="no-referrer"
+            onError={() => fail(true)}
+          />
+        </div>
+      )}
+      <div className="caption">
+        <small>
+          {item.outlet}{" "}
+          <time dateTime={time}>
+            {date(time)} · {wib} WIB
+          </time>
+        </small>
+        <Heading>{item.title}</Heading>
+      </div>
+    </a>
+  );
+}
 
 export default function Front({
   pick,
@@ -16,14 +62,10 @@ export default function Front({
   const story = useRef<HTMLDialogElement>(null);
   const period = t("Triwulan III 2026", "Q3 2026");
   const growth = pct(5.47),
-    consumption = pct(5.04),
     exportsGrowth = pct(4.59);
   const top = articles.world
     .filter((a, i, all) => all.findIndex((x) => x.host === a.host) === i)
     .slice(0, 4);
-  const domestic = articles.policy.filter(
-    (a, i, all) => all.findIndex((x) => x.host === a.host) === i,
-  );
   const headline = t(
     `Ekonomi RI Tumbuh ${growth}, Bagaimana dengan Belanja Rumah Tangga?`,
     `Indonesia’s Economy Grew ${growth}. Did Household Spending Keep Up?`,
@@ -31,66 +73,12 @@ export default function Front({
   const read = () => story.current?.showModal();
   return (
     <>
-      <div className="columns">
+      <div className="columns" id="terkini">
         <div>
-          <article>
-            <div className="lead">
-              <small>
-                {t("Ekonomi", "Economics")} / {period}
-              </small>
-              <h1>
-                <button onClick={read}>{headline}</button>
-              </h1>
-              <p>
-                {t(
-                  `Laju PDB naik dari 5,29% pada triwulan II. Belanja rumah tangga tumbuh ${consumption} dibandingkan triwulan yang sama tahun lalu. Investasi naik ${pct(6.06)} dan ekspor naik ${exportsGrowth}.`,
-                  `GDP growth rose from 5.29% in Q2. Household spending rose ${consumption} from a year earlier. Investment grew ${pct(6.06)} and exports rose ${exportsGrowth}.`,
-                )}
-              </p>
-              <button className="read" onClick={read}>
-                {t("Baca analisis", "Read the analysis")} →
-              </button>
-            </div>
-            <div className="leadimage">
-              <button
-                className="imageAction"
-                aria-label={headline}
-                onClick={read}
-              ></button>
-              <Photo id={0} />
-            </div>
-          </article>
-          <div className="related">
-            <div>
-              <Photo id={1} />
-              <small>{t("Harga konsumen", "Consumer prices")}</small>
-              <button onClick={() => pick(1)}>
-                {t(
-                  `Inflasi tahunan turun ke 3,01% pada November 2026. Lihat tren jangka panjang`,
-                  `Annual inflation eased to 3.01% in November 2026. Explore the long-term trend`,
-                )}
-              </button>
-            </div>
-            <div>
-              <Photo id={2} />
-              <small>{t("Kebijakan publik", "Public policy")}</small>
-              <button onClick={() => open("policy")}>
-                {t(
-                  "Dari ruang sidang ke anggaran negara, ikuti keputusan terbaru DPR",
-                  "From parliament to the state budget, follow Indonesia’s policy debate",
-                )}
-              </button>
-            </div>
-            <div>
-              <Photo id={3} />
-              <small>{t("Perdagangan", "Trade")}</small>
-              <button onClick={() => pick(5)}>
-                {t(
-                  `Ekspor tumbuh ${exportsGrowth}. Telusuri perubahannya sejak 2000`,
-                  `Exports grew ${exportsGrowth}. Track what has changed since 2000`,
-                )}
-              </button>
-            </div>
+          <div className="newsGrid">
+            {photos.slice(0, 7).map((item, i) => (
+              <Story key={item.url} item={item} hero={i === 0} />
+            ))}
           </div>
         </div>
         <aside>
@@ -102,46 +90,24 @@ export default function Front({
             {t("Semua liputan", "More coverage")} →
           </button>
           <h2>{t("Dalam Negeri", "National")}</h2>
-          {domestic.slice(0, 2).map((item) => (
+          {articles.policy.slice(0, 3).map((item) => (
             <Headline key={item.url} item={item} />
           ))}
         </aside>
       </div>
-      <section id="presiden" className="dispatch">
-        <div className="commentary">
+      <article className="analysisLink">
+        <div>
           <small>
-            {t("Selingan · Komentar", "Aside · Commentary")} / 20.12.2026
+            {t("Analisis ekonomi", "Economic analysis")} · {period}
           </small>
           <h2>
-            {t(
-              "G20 sudah siap. Peci belum.",
-              "G20 ready. Peci still adjusting.",
-            )}
+            <button onClick={read}>{headline}</button>
           </h2>
-          <p>
-            {t(
-              "Saat para pemimpin lain menghadap kamera, Prabowo masih membetulkan pecinya. Foto yang diunggah akun G20 itu menyisakan satu pertanyaan kecil. Dari sekian banyak jepretan, kenapa yang ini?",
-              "As other leaders faced the camera, Prabowo was still adjusting his peci. The picture posted by the G20 account raises a small question. Of all the shots, why this one?",
-            )}
-          </p>
-          <a
-            href="https://www.arina.id/berita/ar-mnav9/foto-presiden-prabowo-pegang-kepala-di-akun-ig-official-g20-jadi-sorotan"
-            target="_blank"
-            rel="noreferrer"
-          >
-            {t("Baca liputan Arina.id", "Read Arina.id’s report")} ↗
-          </a>
         </div>
-        <div>
-          <h2>{t("Terbaru tentang Prabowo", "Latest on Prabowo")}</h2>
-          {president.slice(0, 3).map((item) => (
-            <Headline key={item.url} item={item} />
-          ))}
-          {!president.length && (
-            <p>{t("Belum ada liputan baru.", "No new stories yet.")}</p>
-          )}
-        </div>
-      </section>
+        <button className="read" onClick={read}>
+          {t("Baca analisis", "Read analysis")} →
+        </button>
+      </article>
       <dialog ref={story} aria-label={headline}>
         <button
           className="close"
@@ -156,8 +122,8 @@ export default function Front({
         <h2>{headline}</h2>
         <p>
           {t(
-            `Pertumbuhan ekonomi naik dari 5,29% pada triwulan II ke 5,47% pada triwulan III 2026. Keduanya dibandingkan periode yang sama tahun lalu. Pertumbuhan belanja rumah tangga tertinggal 0,43 poin persentase dari pertumbuhan PDB pada triwulan III.`,
-            `GDP growth climbed from 5.29% in Q2 to 5.47% in Q3 2026, both measured against the same quarter a year earlier. Household spending growth trailed GDP growth by 0.43 percentage points in Q3.`,
+            `Pertumbuhan ekonomi naik dari 5,29% pada triwulan II ke 5,47% pada triwulan III 2026. Keduanya dibandingkan periode yang sama tahun lalu. Belanja rumah tangga tumbuh 5,04%, tertinggal 0,43 poin persentase dari pertumbuhan PDB pada triwulan III.`,
+            `GDP growth climbed from 5.29% in Q2 to 5.47% in Q3 2026, both measured against the same quarter a year earlier. Household spending rose 5.04%, trailing GDP growth by 0.43 percentage points in Q3.`,
           )}
         </p>
         <h3>{t("Apa yang dibeli keluarga?", "What do families buy?")}</h3>

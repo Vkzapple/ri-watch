@@ -67,9 +67,7 @@ function Edition({ change }: { change: (english: boolean) => void }) {
           <a className="logo" href="#">
             <span>RI</span> Watch
           </a>
-          <div className="edition">
-            {t("Edisi Indonesia", "Indonesia Edition")}
-          </div>
+
           <div className="language">
             <button lang="id" aria-pressed={!en} onClick={() => change(false)}>
               ID
@@ -103,7 +101,7 @@ function Edition({ change }: { change: (english: boolean) => void }) {
       </header>
       <main id="utama">
         <nav>
-          <a href="#presiden">Prabowo</a>
+          <a href="#terkini">{t("Terkini", "Latest")}</a>
           <a href="#watch">{t("Pantau", "Watch")}</a>
           <a href="#ekonomi">{t("Ekonomi", "Economics")}</a>
           <button onClick={() => open("policy")}>
@@ -165,8 +163,8 @@ function Edition({ change }: { change: (english: boolean) => void }) {
             <summary>{t("Tentang foto", "About the photographs")}</summary>
             <p>
               {t(
-                "Foto arsip dari Wikimedia Commons menggambarkan lokasi dan topik terkait. Foto dikonversi ke WebP dan ditampilkan sesuai ukuran layar dengan lisensi CC BY-SA 4.0. Klik nama fotografer untuk membuka foto asli.",
-                "Archive photographs from Wikimedia Commons illustrate the locations and topics covered. Images are resized, converted to WebP and displayed under CC BY-SA 4.0. Select a photographer’s name for the original file.",
+                "Foto dan judul berasal dari item RSS yang sama di CNN Indonesia, CNBC Indonesia, atau detik. Browser memuat foto langsung dari jaringan penerbit. Klik foto untuk membaca artikel dan kredit aslinya.",
+                "Photos and headlines come from the same RSS entry at CNN Indonesia, CNBC Indonesia or detik. Your browser loads photos directly from the publisher’s network. Open a photo for the article and original credits.",
               )}
             </p>
           </details>
@@ -175,9 +173,7 @@ function Edition({ change }: { change: (english: boolean) => void }) {
       <footer>
         <div className="end">
           <div>
-            <small>
-              {t("Edisi Indonesia", "Indonesia Edition")} · {date(edition)}
-            </small>
+            <small>{date(edition)}</small>
             <a href="#" className="wordmark">
               RI Watch<span>↗</span>
             </a>
@@ -187,7 +183,7 @@ function Edition({ change }: { change: (english: boolean) => void }) {
               {t("Cek angka kemiskinan", "Poverty fact check")}
             </a>
             <a href="#watch-meals">{t("Belanja MBG", "Meal spending")}</a>
-            <a href="#presiden">{t("Kabar Presiden", "President’s desk")}</a>
+            <a href="#terkini">{t("Berita terkini", "Latest news")}</a>
             <a href="#ekonomi">{t("Data ekonomi", "Economic data")}</a>
             <a href="#metode">{t("Sumber & metode", "Sources & methods")}</a>
           </div>

@@ -45,7 +45,7 @@
 }
 .readout strong {
   display: block;
-  color: #006c66;
+  color: #0056a0;
   font-size: clamp(27px, 3vw, 39px);
   letter-spacing: -0.05em;
   line-height: 1.25;
@@ -72,15 +72,15 @@
   align-items: end;
 }
 .months span {
-  background: #91c9bc;
+  background: #99c2ee;
   width: 72%;
   transform-origin: bottom;
 }
 .months button:hover span {
-  background: #38867b;
+  background: #397dc2;
 }
 .months [aria-pressed="true"] span {
-  background: #006c66;
+  background: #0056a0;
 }
 .months small {
   position: absolute;
@@ -90,7 +90,7 @@
 }
 .months [aria-pressed="true"] small {
   font-weight: 800;
-  color: #006c66;
+  color: #0056a0;
 }
 .scrub {
   display: flex;
@@ -101,7 +101,7 @@
   flex: 1;
   min-width: 0;
   cursor: pointer;
-  accent-color: #006c66;
+  accent-color: #0056a0;
 }
 .scrub button {
   width: 82px;

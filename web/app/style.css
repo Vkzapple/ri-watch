@@ -73,12 +73,7 @@ footer,
 .logo:hover {
   text-decoration: none;
 }
-.edition {
-  color: #ccc;
-  border-left: 1px solid #777;
-  padding-left: 22px;
-  font-size: 14px;
-}
+
 .language {
   margin-left: auto;
   color: #aaa;
@@ -113,18 +108,11 @@ nav time {
   gap: 24px;
   padding: 24px 0 32px;
 }
-article {
-  display: grid;
-  grid-template-columns: 37% minmax(0, 1fr);
-  gap: 20px;
-}
+
 h1,
 h2,
 h3,
 p,
-figure {
-  margin: 0;
-}
 h1 {
   font-size: clamp(32px, 3vw, 44px);
   line-height: 1.04;
@@ -144,10 +132,7 @@ p {
   margin: 15px 0;
   color: #333;
 }
-.lead p {
-  font-size: 17px;
-  line-height: 1.4;
-}
+
 .read,
 .title a,
 .explore a,
@@ -156,36 +141,9 @@ dialog a,
 .more {
   font-weight: 650;
   font-size: 14px;
-  color: #006c66;
+  color: #0056a0;
 }
-figure img {
-  display: block;
-  width: 100%;
-  object-fit: cover;
-}
-figcaption {
-  font-size: 10px;
-  color: #626262;
-  margin: 5px 0 0;
-}
-.leadimage {
-  position: relative;
-}
-.imageAction {
-  position: absolute;
-  inset: 0 0 20px;
-  width: 100%;
-}
-.leadimage figure {
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-}
-.leadimage img {
-  flex: 1;
-  min-height: 290px;
-  height: 0;
-}
+
 aside {
   border-left: 1px solid #bbb;
   padding-left: 23px;
@@ -230,28 +188,7 @@ time {
 aside .read {
   margin-top: 14px;
 }
-.related {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  margin-top: 22px;
-  border-top: 1px solid #999;
-  padding-top: 21px;
-  gap: 20px;
-}
-.related img {
-  aspect-ratio: 1.64;
-}
-.related small {
-  display: block;
-  margin: 15px 0 6px;
-  color: #555;
-}
-.related button {
-  font-weight: 725;
-  font-size: clamp(19px, 1.65vw, 24px);
-  line-height: 1.14;
-  letter-spacing: -0.035em;
-}
+
 section {
   border-top: 3px solid;
   padding: 18px 0 42px;
@@ -399,16 +336,7 @@ dialog::backdrop {
   aside {
     padding-left: 16px;
   }
-  article {
-    grid-template-columns: 42% 1fr;
-    gap: 15px;
-  }
-  .related {
-    gap: 12px;
-  }
-  .lead p {
-    font-size: 15px;
-  }
+
   .headline strong {
     font-size: 16px;
   }
@@ -451,9 +379,7 @@ dialog::backdrop {
     height: 56px;
     gap: 18px;
   }
-  .edition {
-    display: none;
-  }
+
   .logo {
     font-size: 33px;
     letter-spacing: -2px;
@@ -469,58 +395,15 @@ dialog::backdrop {
   .columns {
     padding-top: 16px;
   }
-  article,
   aside,
-  .list,
-  .related {
+  .list {
     display: block;
   }
   h1 {
     font-size: clamp(31px, 8.6vw, 42px);
     margin: 8px 0;
   }
-  .lead p {
-    margin: 8px 0 10px;
-    font-size: 16px;
-  }
-  .leadimage {
-    margin-top: 15px;
-  }
-  .leadimage img {
-    min-height: 0;
-    height: auto;
-    aspect-ratio: 1.58;
-    flex: none;
-  }
-  .related {
-    margin-top: 15px;
-    padding: 0;
-  }
-  .related > div {
-    border-bottom: 1px solid #ccc;
-    display: grid;
-    grid-template-columns: 1fr 38%;
-    gap: 6px 10px;
-    padding: 15px 0;
-    align-content: start;
-  }
-  .related figure {
-    grid-column: 2;
-    grid-row: 1/3;
-  }
-  .related small {
-    margin: 0;
-  }
-  .related img {
-    aspect-ratio: 1.25;
-  }
-  .related button {
-    font-size: 18px;
-    align-self: start;
-  }
-  .related figcaption {
-    font-size: 9px;
-  }
+
   .title a {
     font-size: 12px;
   }
@@ -550,9 +433,6 @@ dialog::backdrop {
   nav {
     font-size: 12px;
     gap: 11px;
-  }
-  .related button {
-    font-size: 16px;
   }
 }
 .desks {
@@ -614,7 +494,7 @@ dialog::backdrop {
   border-bottom: 3px solid transparent;
 }
 .sections button[aria-pressed="true"] {
-  color: #006c66;
+  color: #0056a0;
   border-bottom-color: currentColor;
 }
 .brief {
@@ -653,7 +533,7 @@ dialog::backdrop {
   row-gap: 12px;
 }
 .citations a {
-  color: #006c66;
+  color: #0056a0;
   font-size: 13px;
   font-weight: 650;
 }
@@ -668,8 +548,7 @@ dialog::backdrop {
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .lead,
-  .leadimage,
+  .story,
   .brief,
   .list,
   .scroll,
@@ -677,9 +556,7 @@ dialog::backdrop {
   details[open] p {
     animation: enter 0.35s ease-out both;
   }
-  .leadimage {
-    animation-delay: 0.08s;
-  }
+
   .headline,
   .sections button,
   .tools button {
@@ -690,12 +567,6 @@ dialog::backdrop {
   }
   .headline:hover {
     background: #f6f7fa;
-  }
-  .related figure img {
-    transition: filter 0.26s;
-  }
-  .related > div:hover img {
-    filter: contrast(1.09);
   }
 }
 @media (max-width: 900px) {
@@ -757,14 +628,7 @@ dialog::backdrop {
     translate: 0 0;
   }
 }
-@keyframes curtain {
-  from {
-    clip-path: inset(0 100% 0 0);
-  }
-  to {
-    clip-path: inset(0);
-  }
-}
+
 @media (prefers-reduced-motion: no-preference) {
   .logo,
   aside .headline,
@@ -785,28 +649,7 @@ dialog::backdrop {
   :is(aside, .brief dl, .brief, .list) > :nth-child(n + 5) {
     animation-delay: 205ms;
   }
-  .leadimage {
-    animation: curtain 0.7s cubic-bezier(0.2, 0.8, 0.24, 1) backwards;
-  }
-  .imageAction {
-    z-index: 1;
-  }
-  figure {
-    overflow: hidden;
-  }
-  figure img {
-    transition:
-      scale 0.65s ease,
-      filter 0.3s ease;
-  }
-  .leadimage:hover img,
-  .related > div:hover img {
-    scale: 1.025;
-  }
-  figcaption {
-    position: relative;
-    background: white;
-  }
+
   nav :is(a, button),
   .read {
     position: relative;
@@ -838,7 +681,7 @@ dialog::backdrop {
   .headline:hover strong,
   .read:hover {
     translate: 4px 0;
-    color: #006c66;
+    color: #0056a0;
   }
 
   button:active {
@@ -858,7 +701,7 @@ dialog::backdrop {
       animation-timeline: scroll(root);
       z-index: 10;
     }
-    .related > div,
+    .story:not(.mainStory),
     section > .title,
     section > .sections,
     .plot,
