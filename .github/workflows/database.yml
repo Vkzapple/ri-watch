@@ -12,12 +12,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - name: Load twice and query through the reader
+      - name: Deploy guest stack
+        run: bash deploy/apply.sh
+      - name: Repeat import and test archive
         run: |
-          bash deploy/apply.sh
           docker compose run --rm import
           curl -fsS http://127.0.0.1:8080/health
           curl -fsS http://127.0.0.1:8090/ | grep "Arsip lintas edisi" > /dev/null
