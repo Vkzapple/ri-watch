@@ -25,6 +25,7 @@ type Article struct {
 type Snapshot struct {
 	Economy       map[string]struct{ Values map[string]map[string]float64 }
 	World, Policy []Article
+	Watch         map[string][]Article
 }
 
 // Feature hashing compares shared words, without sending text to an external model.
@@ -69,6 +70,9 @@ func ingest(ctx context.Context, pool *pgxpool.Pool, path string) error {
 				}
 			}
 		}
+	}
+	for _, group := range snapshot.Watch {
+		snapshot.Policy = append(snapshot.Policy, group...)
 	}
 	for section, articles := range map[string][]Article{"world": snapshot.World, "policy": snapshot.Policy} {
 		for _, a := range articles {
