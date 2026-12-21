@@ -32,12 +32,7 @@ Setiap enam jam, Pulse juga memeriksa [seri indikator Indonesia](pulse/context_d
 
 ## Foto
 
-Foto arsip di halaman utama berasal dari Wikimedia Commons. Setiap gambar ditautkan ke berkas asli. Versi web diperkecil dan dikonversi ke WebP dengan lisensi [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-
-- [SCBD Jakarta](https://commons.wikimedia.org/wiki/File:SCBD_Jakarta.jpg) oleh Rantemario
-- [Pasar Raya Padang](https://commons.wikimedia.org/wiki/File:Suasana_Pasar_Raya_Padang.jpg) oleh Undeka 11
-- [Kompleks DPR dan MPR](https://commons.wikimedia.org/wiki/File:DPR-MPR_building_complex.jpg) oleh Puspita Nasution
-- [Tanjung Priok, 2006](https://commons.wikimedia.org/wiki/File:Tanjung_Priok_container_terminal_2006.jpg) oleh Niels Johannes
+Pulse memasangkan setiap judul dengan foto dari elemen `enclosure` dalam item RSS yang sama. Sumbernya [CNN Indonesia](https://www.cnnindonesia.com/nasional/rss), [CNBC Indonesia](https://www.cnbcindonesia.com/news/rss), dan [detik](https://news.detik.com/rss). Snapshot menyimpan URL. Browser memuat foto dari CDN penerbit tanpa mengirim referrer. Klik foto untuk membaca artikel dan kredit di situs asal. Jika gambar gagal dimuat, judul dan tautan tetap tersedia.
 
 ## Menjalankan situs
 
