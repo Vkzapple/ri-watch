@@ -1,5 +1,5 @@
 import { useRef } from "react";
-import { articles, series } from "../lib/data";
+import { articles } from "../lib/data";
 import { useEdition } from "../lib/locale";
 import Photo from "./Photo";
 import { Headline, type Desk } from "./Press";
@@ -14,9 +14,17 @@ export default function Front({
   const { t, pct, indicators } = useEdition();
   const story = useRef<HTMLDialogElement>(null);
   const period = t("Triwulan III 2026", "Q3 2026");
-  const growth = pct(5.47),
-    consumption = pct(5.04),
-    exportsGrowth = pct(4.59);
+  const releases = [
+    ["Q3", 5.47],
+    ["Nov", 3.01],
+    [t("Agu", "Aug"), 4.75],
+    ["Q3", 5.04],
+    ["Q3", 6.06],
+    ["Q3", 4.59],
+  ] as const;
+  const growth = pct(releases[0][1]),
+    consumption = pct(releases[3][1]),
+    exportsGrowth = pct(releases[5][1]);
   const top = articles.world
     .filter((a, i, all) => all.findIndex((x) => x.host === a.host) === i)
     .slice(0, 4);
@@ -32,18 +40,15 @@ export default function Front({
     <>
       <div className="ticker">
         {indicators.map(([code, name], i) => {
-          const rows = Object.entries(series(i).IDN),
-            [label, value] = rows.at(-1)!;
-          const diff = value - rows.at(-2)![1];
+          const [label, value] = releases[i];
           return (
-            <button title={label} onClick={() => pick(i)} key={code}>
-              {name} {label} <b>{pct(value)}</b>
-              <span
-                className={diff < 0 ? "down" : "up"}
-                aria-label={diff < 0 ? t("Turun", "Down") : t("Naik", "Up")}
-              >
-                {diff < 0 ? "▼" : diff > 0 ? "▲" : "–"}
-              </span>
+            <button
+              key={code}
+              title={t("Lihat tren tahunan", "Explore annual trends")}
+              onClick={() => pick(i)}
+            >
+              {i === 4 ? t("Investasi", "Investment") : name}{" "}
+              <span>{label} 2026</span> <b>{pct(value)}</b>
             </button>
           );
         })}
@@ -60,8 +65,8 @@ export default function Front({
               </h1>
               <p>
                 {t(
-                  `Belanja rumah tangga tumbuh ${consumption} dibandingkan triwulan yang sama tahun lalu. Investasi naik ${pct(6.06)} dan ekspor naik ${exportsGrowth}.`,
-                  `Household spending rose ${consumption} from a year earlier. Investment grew ${pct(6.06)} and exports rose ${exportsGrowth}.`,
+                  `Belanja rumah tangga tumbuh ${consumption} dibandingkan triwulan yang sama tahun lalu. Investasi naik ${pct(releases[4][1])} dan ekspor naik ${exportsGrowth}.`,
+                  `Household spending rose ${consumption} from a year earlier. Investment grew ${pct(releases[4][1])} and exports rose ${exportsGrowth}.`,
                 )}
               </p>
               <button className="read" onClick={read}>
@@ -157,8 +162,8 @@ export default function Front({
         </h3>
         <p>
           {t(
-            `Ekspor tumbuh ${exportsGrowth} dan investasi tetap tumbuh ${pct(6.06)}. Untuk menghitung sumbangan keduanya terhadap pertumbuhan, kita perlu tahu porsi masing-masing dalam PDB. Nilai impor juga harus dikurangi agar barang buatan luar negeri tidak ikut dihitung sebagai produksi Indonesia.`,
-            `Exports grew ${exportsGrowth} and fixed investment rose ${pct(6.06)}. Their contributions to growth depend on their shares of GDP. Imports must also be deducted to exclude goods produced elsewhere.`,
+            `Ekspor tumbuh ${exportsGrowth} dan investasi tetap tumbuh ${pct(releases[4][1])}. Untuk menghitung sumbangan keduanya terhadap pertumbuhan, kita perlu tahu porsi masing-masing dalam PDB. Nilai impor juga harus dikurangi agar barang buatan luar negeri tidak ikut dihitung sebagai produksi Indonesia.`,
+            `Exports grew ${exportsGrowth} and fixed investment rose ${pct(releases[4][1])}. Their contributions to growth depend on their shares of GDP. Imports must also be deducted to exclude goods produced elsewhere.`,
           )}
         </p>
         <p>

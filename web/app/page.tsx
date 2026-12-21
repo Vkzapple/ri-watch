@@ -131,8 +131,8 @@ function Edition({ change }: { change: (english: boolean) => void }) {
             </summary>
             <p>
               {t(
-                "Angka tahunan berasal dari World Development Indicators, Bank Dunia. Panah menunjukkan arah perubahan sejak observasi sebelumnya. Grafik mengikuti tahun yang tersedia untuk Indonesia sejak 2000. Tanda — berarti data pembanding belum tersedia.",
-                "Annual data comes from the World Bank’s World Development Indicators. Arrows show the direction of change since the previous observation. Charts use available Indonesian observations since 2000. A dash indicates a missing value.",
+                "Angka tahunan berasal dari World Development Indicators, Bank Dunia. Di beranda, pertumbuhan dan inflasi 2026 dibandingkan dengan periode yang sama tahun lalu. Pengangguran menunjukkan persentase angkatan kerja yang menganggur. Grafik mengikuti tahun yang tersedia untuk Indonesia sejak 2000. Tanda — berarti data pembanding belum tersedia.",
+                "Annual data comes from the World Bank’s World Development Indicators. On the home page, 2026 growth and inflation compare with a year earlier. Unemployment is the share of the labour force out of work. Charts use available Indonesian observations since 2000. A dash indicates a missing value.",
               )}
             </p>
             <div className="citations">
@@ -141,6 +141,9 @@ function Edition({ change }: { change: (english: boolean) => void }) {
               </a>
               <a href="https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826226.aspx">
                 BI · {t("Inflasi", "Inflation")} Nov 2026 ↗
+              </a>
+              <a href="https://www.antaranews.com/berita/5833335/bps-pengangguran-terbuka-turun-tipis-pada-agustus-2026">
+                BPS · {t("TPT Agustus", "Unemployment, August")} 2026 ↗
               </a>
             </div>
           </details>
