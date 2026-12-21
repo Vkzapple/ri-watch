@@ -1,0 +1,60 @@
+# RI Watch
+
+[**Buka RI Watch**](https://vkzapple.github.io/ri-watch/) · [Edisi data](web/lib/snapshot.json) · [Riwayat pembaruan](https://github.com/Vkzapple/ri-watch/actions/workflows/pulse.yml)
+
+Saat pertumbuhan ekonomi Indonesia diberitakan, angka yang paling sering muncul adalah PDB. Bagaimana dengan pengeluaran rumah tangga? Apakah ekspor ikut naik? RI Watch menempatkan angka-angka itu berdampingan dengan liputan politik dalam negeri dan berita Indonesia di media asing.
+
+[![Halaman utama RI Watch dengan analisis ekonomi, sorotan media asing, dan pembanding negara](docs/ri-watch.png)](https://vkzapple.github.io/ri-watch/)
+
+## Membaca satu edisi
+
+Pilih **Konsumsi rumah tangga** di deretan indikator, lalu ganti negara pembanding. Geser penanda tahun untuk melihat nilai kedua negara pada periode yang sama. Tampilan tabel dan unduhan CSV mengikuti periode yang dipilih. Untuk mencari liputan, buka **Politik** atau **Media asing**, lalu ketik nama media atau potongan judul.
+
+Enam seri tahunan berasal dari [World Development Indicators](https://databank.worldbank.org/source/world-development-indicators). Cakupannya Indonesia, Malaysia, Filipina, Thailand, dan Vietnam sejak 2000. Angka pengangguran memakai estimasi model ILO dan dapat berbeda dari publikasi statistik nasional. [Daftar kode dan definisi indikator](web/lib/data.ts) memuat acuan grafik.
+
+Pulse menelusuri dua umpan Google News dalam jendela 14 hari. Setiap rubrik menampilkan hingga 24 judul berbeda dari [domain terpilih](pulse/press.py). Tanggal di situs mengikuti WIB. Rilis pemerintah diberi penanda. Redaksi asal memegang hak atas artikel masing-masing. Urutan hasil pencarian dan pilihan media memengaruhi isi edisi, sehingga jumlah judul tidak bisa dipakai untuk menaksir opini publik.
+
+## Menjalankan situs
+
+Gunakan Node.js 24 dan Python 3.11 atau lebih baru. Snapshot sudah ada di repo.
+
+```sh
+cd web
+npm ci
+npm run dev
+```
+
+Buka [localhost:3000](http://localhost:3000). Jalankan `npm run build` untuk menghasilkan situs statis di `web/out`. Font disajikan dari build lokal.
+
+Dari akar repo, jalankan `python pulse/update.py` untuk mengambil edisi baru. Periksa `git diff --stat` sebelum menyimpan hasilnya. Pengambilan yang gagal membiarkan snapshot lama tetap utuh.
+
+## Dua cara penyajian
+
+| Komponen | GitHub Pages | VM dengan Docker Compose |
+| --- | --- | --- |
+| Next.js dan TypeScript | Ekspor statis | Ekspor statis melalui Nginx |
+| Pencarian judul | Edisi yang sedang dibaca | Edisi saat ini dan arsip yang pernah diimpor |
+| Data | Snapshot JSON dari Python | Snapshot, PostgreSQL 17, TimescaleDB dan pgvector |
+| Pembaruan | GitHub Actions | Impor dan build ulang oleh operator |
+
+[Petunjuk VM Proxmox](docs/proxmox.md) mencakup instalasi, akses privat, backup dan rollback. API Go menyediakan tiga rute baca.
+
+| Permintaan | Hasil |
+| --- | --- |
+| `GET /health` | HTTP 204 saat database merespons |
+| `GET /v1/series?code=NY.GDP.MKTP.KD.ZG` | Observasi PDB per negara dan tahun |
+| `GET /v1/search?q=Indonesia` | Hingga 20 judul dengan kemiripan kata tertinggi |
+
+TimescaleDB menyimpan satu observasi per tahun, negara dan indikator. Impor berikutnya mengganti nilai yang direvisi. Untuk pencarian, Go memetakan kata ke 256 posisi dengan feature hashing. pgvector membandingkan vektor lewat jarak kosinus. Kata berbeda dapat berbagi posisi. Pencarian ini tidak menerjemahkan kata atau mengenali sinonim.
+
+## Operasi dan pengujian
+
+[Pulse](.github/workflows/pulse.yml) memeriksa sumber pukul 01.23, 07.23, 13.23 dan 19.23 WIB. Eksekusi terjadwal bisa terlambat. Hanya perubahan snapshot yang menghasilkan commit otomatis. Artikel pembuka memakai naskah tetap dengan angka dari tahun terakhir yang tersedia bersama.
+
+```sh
+python -m unittest discover -s pulse
+(cd api && go test ./...)
+(cd web && npm ci && npm run build)
+```
+
+Tes API memerlukan Go 1.27. [Tes integrasi](.github/workflows/database.yml) menjalankan Compose, mengimpor edisi yang sama dua kali dan memeriksa respons API. Untuk koreksi data, sertakan indikator, negara, tahun, dan tautan sumber di [Issues](https://github.com/Vkzapple/ri-watch/issues). Laporan kerentanan mengikuti [panduan keamanan](SECURITY.md).
