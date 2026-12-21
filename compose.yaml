@@ -1,0 +1,45 @@
+x-app: &app
+  build: api
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  depends_on:
+    db:
+      condition: service_healthy
+x-env: &env
+  PGHOST: db
+  PGDATABASE: riwatch
+  PGSSLMODE: disable
+services:
+  db:
+    image: timescale/timescaledb-ha:pg17
+    environment:
+      POSTGRES_DB: riwatch
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set admin password}
+      READER_PASSWORD: ${READER_PASSWORD:?set reader password}
+      WRITER_PASSWORD: ${WRITER_PASSWORD:?set writer password}
+    volumes:
+      - pg:/home/postgres/pgdata/data
+      - ./db/init.sql:/docker-entrypoint-initdb.d/20-ri.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres -d riwatch"]
+      interval: 3s
+      retries: 40
+  import:
+    <<: *app
+    environment:
+      <<: *env
+      PGUSER: ri_writer
+      PGPASSWORD: ${WRITER_PASSWORD}
+    volumes:
+      - ./web/lib/snapshot.json:/snapshot.json:ro
+    command: ["/snapshot.json"]
+  api:
+    <<: *app
+    environment:
+      <<: *env
+      PGUSER: ri_reader
+      PGPASSWORD: ${READER_PASSWORD}
+    ports: ["127.0.0.1:8080:8080"]
+volumes:
+  pg: {}
