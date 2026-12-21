@@ -12,7 +12,7 @@ FOREIGN = ("reuters.com bloomberg.com cnbc.com economist.com ft.com bbc.com "
            "nikkei.com theguardian.com abc.net.au apnews.com dw.com "
            "theedgemalaysia.com businesstimes.com.sg thediplomat.com "
            "asia.nikkei.com yahoo.com investing.com trtworld.com").split()
-LOCAL = "antaranews.com kompas.com tempo.co detik.com tirto.id cnbcindonesia.com bisnis.com kontan.co.id".split()
+LOCAL = "antaranews.com kompas.com tempo.co detik.com tirto.id cnbcindonesia.com bisnis.com kontan.co.id katadata.co.id kompas.id cnnindonesia.com liputan6.com mediaindonesia.com republika.co.id kumparan.com tvonenews.com".split()
 
 
 def parse(body, domains):
@@ -40,10 +40,10 @@ def headlines(international):
     query, locale, domains = (
         ("Indonesia (economy OR policy OR Prabowo OR trade OR government OR rupiah)", "en-US", FOREIGN)
         if international else
-        ("(APBN OR DPR OR kebijakan OR pemerintah) (anggaran OR pajak OR undang OR subsidi OR ekonomi)", "id-ID", LOCAL))
+        ("DPR OR APBN OR kebijakan OR subsidi OR pajak", "id-ID", LOCAL))
     lang, region = locale.split("-")
     url = (f"https://news.google.com/rss/search?q={quote(query + ' when:14d')}"
-           f"&hl={locale}&gl={region}&ceid={region}:{lang}")
+           f"&hl={locale if international else lang}&gl={region}&ceid={region}:{lang}")
     items = sorted(parse(download(url), domains), key=lambda row: row["date"], reverse=True)
     unique = {}
     for item in items:
@@ -51,3 +51,5 @@ def headlines(international):
     if len(unique) < 3:
         raise ValueError(f"Too few headlines for {locale}: {len(unique)}")
     return list(unique.values())[:24]
+
+
