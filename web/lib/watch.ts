@@ -1,7 +1,7 @@
 import snapshot from "./snapshot.json";
 import { articles, series, source } from "./data";
 
-export const { president, ...coverage } = snapshot.watch;
+const coverage = snapshot.watch;
 export const feeds = { ...coverage, foreign: articles.world };
 export type Topic = keyof typeof feeds;
 export const topics: Topic[] = [

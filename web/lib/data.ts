@@ -44,7 +44,8 @@ export const articles = {
   official: raw.policy.filter((a) => a.host.endsWith(".go.id")),
 };
 export type Article = (typeof raw.world)[number];
-export const edition = [...raw.world, ...raw.policy]
+export const photos = raw.photos;
+export const edition = [...raw.world, ...raw.policy, ...photos]
   .map((x) => x.date)
   .sort()
   .at(-1)!;

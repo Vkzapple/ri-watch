@@ -14,7 +14,7 @@ for (const file of ["out/index.html", "out/404.html"]) {
         "'sha256-" + createHash("sha256").update(code).digest("base64") + "'",
     );
   const csp =
-    "default-src 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'; form-action 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; script-src 'self' " +
+    "default-src 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'; form-action 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://akcdn.detik.net.id; script-src 'self' " +
     hashes.join(" ");
   writeFileSync(
     file,

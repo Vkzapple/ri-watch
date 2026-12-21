@@ -2,6 +2,7 @@ import json
 from pathlib import Path
 
 from context_data import refresh_context
+from photos import photos
 from watch import watch
 from press import headlines
 from sources import economy
@@ -13,6 +14,7 @@ def refresh():
     previous = json.loads(OUTPUT.read_text(encoding="utf-8")) if OUTPUT.exists() else {}
     coverage = watch()
     snapshot = {
+        "photos": photos(previous.get("photos", [])),
         "context": refresh_context(previous.get("context", {})),
         "economy": economy(),
         "world": headlines(True),
