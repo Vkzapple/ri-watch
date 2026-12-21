@@ -107,28 +107,6 @@ nav time {
   font-size: 13px;
   font-weight: 400;
 }
-.ticker {
-  display: flex;
-  gap: 18px;
-  justify-content: space-between;
-  overflow: auto;
-  white-space: nowrap;
-  font-size: 13px;
-  padding: 13px 0;
-  border-bottom: 1px solid #bbb;
-  font-variant-numeric: tabular-nums;
-}
-.ticker button {
-  flex: none;
-}
-.ticker b {
-  margin-left: 3px;
-}
-.ticker span {
-  color: #555;
-  font-size: 11px;
-  margin-left: 4px;
-}
 .columns {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 26%;
@@ -178,7 +156,7 @@ dialog a,
 .more {
   font-weight: 650;
   font-size: 14px;
-  color: #004bc4;
+  color: #006c66;
 }
 figure img {
   display: block;
@@ -381,11 +359,7 @@ footer {
   font-size: 14px;
   padding: 26px 0;
 }
-footer .logo {
-  font-size: 28px;
-  margin-right: auto;
-  letter-spacing: -1.7px;
-}
+
 dialog {
   max-width: min(94%, 690px);
   max-height: 90dvh;
@@ -437,9 +411,6 @@ dialog::backdrop {
   }
   .headline strong {
     font-size: 16px;
-  }
-  .ticker {
-    gap: 22px;
   }
 }
 @media (max-width: 900px) {
@@ -494,10 +465,7 @@ dialog::backdrop {
     white-space: nowrap;
     height: 43px;
   }
-  .ticker {
-    font-size: 12px;
-    padding: 10px 0;
-  }
+
   .columns {
     padding-top: 16px;
   }
@@ -577,9 +545,6 @@ dialog::backdrop {
     gap: 10px;
     font-size: 12px;
   }
-  footer .logo {
-    font-size: 21px;
-  }
 }
 @media (max-width: 370px) {
   nav {
@@ -649,7 +614,7 @@ dialog::backdrop {
   border-bottom: 3px solid transparent;
 }
 .sections button[aria-pressed="true"] {
-  color: #004bc4;
+  color: #006c66;
   border-bottom-color: currentColor;
 }
 .brief {
@@ -688,7 +653,7 @@ dialog::backdrop {
   row-gap: 12px;
 }
 .citations a {
-  color: #004bc4;
+  color: #006c66;
   font-size: 13px;
   font-weight: 650;
 }
@@ -802,23 +767,22 @@ dialog::backdrop {
 }
 @media (prefers-reduced-motion: no-preference) {
   .logo,
-  .ticker button,
   aside .headline,
   .brief dl div,
   .brief .headline,
   .list .headline {
     animation: enter 0.45s ease-out backwards;
   }
-  :is(.ticker, aside, .brief dl, .brief, .list) > :nth-child(2) {
+  :is(aside, .brief dl, .brief, .list) > :nth-child(2) {
     animation-delay: 55ms;
   }
-  :is(.ticker, aside, .brief dl, .brief, .list) > :nth-child(3) {
+  :is(aside, .brief dl, .brief, .list) > :nth-child(3) {
     animation-delay: 105ms;
   }
-  :is(.ticker, aside, .brief dl, .brief, .list) > :nth-child(4) {
+  :is(aside, .brief dl, .brief, .list) > :nth-child(4) {
     animation-delay: 155ms;
   }
-  :is(.ticker, aside, .brief dl, .brief, .list) > :nth-child(n + 5) {
+  :is(aside, .brief dl, .brief, .list) > :nth-child(n + 5) {
     animation-delay: 205ms;
   }
   .leadimage {
@@ -866,8 +830,7 @@ dialog::backdrop {
     transform: scaleX(1);
   }
   .headline strong,
-  .read,
-  .ticker button {
+  .read {
     transition:
       translate 0.25s,
       color 0.2s;
@@ -875,12 +838,9 @@ dialog::backdrop {
   .headline:hover strong,
   .read:hover {
     translate: 4px 0;
-    color: #004bc4;
+    color: #006c66;
   }
-  .ticker button:hover {
-    translate: 0 -2px;
-    color: #004bc4;
-  }
+
   button:active {
     scale: 0.98;
   }

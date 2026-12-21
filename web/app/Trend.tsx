@@ -67,7 +67,7 @@ export default function Trend({
     .flatMap((k) => years.map((y) => values[k][y]))
     .filter(Number.isFinite);
   const datasets = active.map((k) => {
-    const color = k === "IDN" ? "#101010" : "#0055ee";
+    const color = k === "IDN" ? "#006961" : "#bb4229";
     return {
       label: names[k],
       data: years.map((year, i) =>

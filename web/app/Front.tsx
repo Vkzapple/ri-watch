@@ -1,3 +1,4 @@
+import { president } from "../lib/watch";
 import { useRef } from "react";
 import { articles } from "../lib/data";
 import { useEdition } from "../lib/locale";
@@ -11,20 +12,12 @@ export default function Front({
   pick: (i: number) => void;
   open: (desk: Desk) => void;
 }) {
-  const { t, pct, indicators } = useEdition();
+  const { t, pct } = useEdition();
   const story = useRef<HTMLDialogElement>(null);
   const period = t("Triwulan III 2026", "Q3 2026");
-  const releases = [
-    ["Q3", 5.47],
-    ["Nov", 3.01],
-    [t("Agu", "Aug"), 4.75],
-    ["Q3", 5.04],
-    ["Q3", 6.06],
-    ["Q3", 4.59],
-  ] as const;
-  const growth = pct(releases[0][1]),
-    consumption = pct(releases[3][1]),
-    exportsGrowth = pct(releases[5][1]);
+  const growth = pct(5.47),
+    consumption = pct(5.04),
+    exportsGrowth = pct(4.59);
   const top = articles.world
     .filter((a, i, all) => all.findIndex((x) => x.host === a.host) === i)
     .slice(0, 4);
@@ -38,21 +31,6 @@ export default function Front({
   const read = () => story.current?.showModal();
   return (
     <>
-      <div className="ticker">
-        {indicators.map(([code, name], i) => {
-          const [label, value] = releases[i];
-          return (
-            <button
-              key={code}
-              title={t("Lihat tren tahunan", "Explore annual trends")}
-              onClick={() => pick(i)}
-            >
-              {i === 4 ? t("Investasi", "Investment") : name}{" "}
-              <span>{label} 2026</span> <b>{pct(value)}</b>
-            </button>
-          );
-        })}
-      </div>
       <div className="columns">
         <div>
           <article>
@@ -65,8 +43,8 @@ export default function Front({
               </h1>
               <p>
                 {t(
-                  `Belanja rumah tangga tumbuh ${consumption} dibandingkan triwulan yang sama tahun lalu. Investasi naik ${pct(releases[4][1])} dan ekspor naik ${exportsGrowth}.`,
-                  `Household spending rose ${consumption} from a year earlier. Investment grew ${pct(releases[4][1])} and exports rose ${exportsGrowth}.`,
+                  `Laju PDB naik dari 5,29% pada triwulan II. Belanja rumah tangga tumbuh ${consumption} dibandingkan triwulan yang sama tahun lalu. Investasi naik ${pct(6.06)} dan ekspor naik ${exportsGrowth}.`,
+                  `GDP growth rose from 5.29% in Q2. Household spending rose ${consumption} from a year earlier. Investment grew ${pct(6.06)} and exports rose ${exportsGrowth}.`,
                 )}
               </p>
               <button className="read" onClick={read}>
@@ -129,6 +107,41 @@ export default function Front({
           ))}
         </aside>
       </div>
+      <section id="presiden" className="dispatch">
+        <div className="commentary">
+          <small>
+            {t("Selingan · Komentar", "Aside · Commentary")} / 20.12.2026
+          </small>
+          <h2>
+            {t(
+              "G20 sudah siap. Peci belum.",
+              "G20 ready. Peci still adjusting.",
+            )}
+          </h2>
+          <p>
+            {t(
+              "Saat para pemimpin lain menghadap kamera, Prabowo masih membetulkan pecinya. Foto yang diunggah akun G20 itu menyisakan satu pertanyaan kecil. Dari sekian banyak jepretan, kenapa yang ini?",
+              "As other leaders faced the camera, Prabowo was still adjusting his peci. The picture posted by the G20 account raises a small question. Of all the shots, why this one?",
+            )}
+          </p>
+          <a
+            href="https://www.arina.id/berita/ar-mnav9/foto-presiden-prabowo-pegang-kepala-di-akun-ig-official-g20-jadi-sorotan"
+            target="_blank"
+            rel="noreferrer"
+          >
+            {t("Baca liputan Arina.id", "Read Arina.id’s report")} ↗
+          </a>
+        </div>
+        <div>
+          <h2>{t("Terbaru tentang Prabowo", "Latest on Prabowo")}</h2>
+          {president.slice(0, 3).map((item) => (
+            <Headline key={item.url} item={item} />
+          ))}
+          {!president.length && (
+            <p>{t("Belum ada liputan baru.", "No new stories yet.")}</p>
+          )}
+        </div>
+      </section>
       <dialog ref={story} aria-label={headline}>
         <button
           className="close"
@@ -162,14 +175,14 @@ export default function Front({
         </h3>
         <p>
           {t(
-            `Ekspor tumbuh ${exportsGrowth} dan investasi tetap tumbuh ${pct(releases[4][1])}. Untuk menghitung sumbangan keduanya terhadap pertumbuhan, kita perlu tahu porsi masing-masing dalam PDB. Nilai impor juga harus dikurangi agar barang buatan luar negeri tidak ikut dihitung sebagai produksi Indonesia.`,
-            `Exports grew ${exportsGrowth} and fixed investment rose ${pct(releases[4][1])}. Their contributions to growth depend on their shares of GDP. Imports must also be deducted to exclude goods produced elsewhere.`,
+            `Ekspor tumbuh ${exportsGrowth} dan investasi tetap tumbuh ${pct(6.06)}. Untuk menghitung sumbangan keduanya terhadap pertumbuhan, kita perlu tahu porsi masing-masing dalam PDB. Nilai impor juga harus dikurangi agar barang buatan luar negeri tidak ikut dihitung sebagai produksi Indonesia.`,
+            `Exports grew ${exportsGrowth} and fixed investment rose ${pct(6.06)}. Their contributions to growth depend on their shares of GDP. Imports must also be deducted to exclude goods produced elsewhere.`,
           )}
         </p>
         <p>
           {t(
-            "Untuk menilai siapa yang merasakan pertumbuhan, kita juga perlu melihat upah riil dan distribusi pendapatan.",
-            "Real wages and income distribution would help show which households benefitted from growth.",
+            "Pada Agustus 2026, tingkat pengangguran terbuka turun 0,09 poin persentase dari setahun sebelumnya menjadi 4,75%. Untuk menilai siapa yang merasakan pertumbuhan, kita juga perlu melihat upah riil dan distribusi pendapatan.",
+            "In August 2026 unemployment fell 0.09 percentage points from a year earlier to 4.75%. Real wages and income distribution would help show which households benefited from growth.",
           )}
         </p>
         <a

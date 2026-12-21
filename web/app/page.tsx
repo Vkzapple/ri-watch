@@ -65,7 +65,7 @@ function Edition({ change }: { change: (english: boolean) => void }) {
       <header>
         <div className="bar">
           <a className="logo" href="#">
-            RI Watch
+            <span>RI</span> Watch
           </a>
           <div className="edition">
             {t("Edisi Indonesia", "Indonesia Edition")}
@@ -103,7 +103,7 @@ function Edition({ change }: { change: (english: boolean) => void }) {
       </header>
       <main id="utama">
         <nav>
-          <a href="#utama">{t("Utama", "Home")}</a>
+          <a href="#presiden">Prabowo</a>
           <a href="#watch">{t("Pantau", "Watch")}</a>
           <a href="#ekonomi">{t("Ekonomi", "Economics")}</a>
           <button onClick={() => open("policy")}>
@@ -153,8 +153,8 @@ function Edition({ change }: { change: (english: boolean) => void }) {
             </summary>
             <p>
               {t(
-                "Setiap enam jam, Pulse memeriksa Google News untuk 14 hari terakhir. Pencarian tambahan mencakup pemerintahan Prabowo, Tempo dan Sekretariat Negara. Rubrik politik memuat maksimal empat berita per domain penerbit. Sorotan dalam negeri menampilkan hingga dua berita dari domain berbeda. Setiap rubrik memuat hingga 24 judul berbeda. Sorotan Dunia mengambil satu judul per domain, hingga empat domain. Judul mengikuti bahasa penerbit. Pilihan media tidak mewakili opini publik. Liputan Pantau dipilih dengan kata kunci dan bisa salah topik. Angka APBN, MBG, IKP, dan KPK diperiksa manual sesuai periode tertulis. Waktu mengikuti WIB.",
-                "Every six hours, Pulse checks Google News for the last 14 days, including dedicated searches for Prabowo’s administration, Tempo and the State Secretariat. Politics includes up to four stories per publisher domain. National highlights feature up to two headlines from distinct domains. Each section includes up to 24 distinct headlines. World Press highlights one story per domain from up to four domains. Headlines retain their original language. Coverage does not measure public opinion. Watch coverage uses keyword filters that can miss or misclassify stories. Budget, meals, press freedom and KPK figures are manually checked for the periods shown. Dates use Jakarta time.",
+                "Setiap enam jam, Pulse memeriksa Google News untuk 14 hari terakhir. Pencarian tambahan mencakup pemerintahan Prabowo, Tempo dan Sekretariat Negara. Rubrik politik memuat maksimal empat berita per domain penerbit. Sorotan dalam negeri menampilkan hingga dua berita dari domain berbeda. Setiap rubrik memuat hingga 24 judul berbeda. Sorotan Dunia mengambil satu judul per domain, hingga empat domain. Judul mengikuti bahasa penerbit. Pilihan media tidak mewakili opini publik. Indikator konteks nasional mengikuti rilis Bank Dunia secara otomatis. Tahun observasi berbeda dari tanggal rilis. Jika sumber gagal, Pulse memakai data terakhir. Pantau menampilkan satu judul per domain lebih dulu. Liputan dipilih dengan kata kunci dan bisa salah topik. Angka APBN, MBG, IKP, dan KPK diperiksa manual sesuai periode tertulis. Waktu mengikuti WIB.",
+                "Every six hours, Pulse checks Google News for the last 14 days, including dedicated searches for Prabowo’s administration, Tempo and the State Secretariat. Politics includes up to four stories per publisher domain. National highlights feature up to two headlines from distinct domains. Each section includes up to 24 distinct headlines. World Press highlights one story per domain from up to four domains. Headlines retain their original language. Coverage does not measure public opinion. National context indicators follow World Bank releases automatically. Release dates differ from observation years. Pulse retains prior data on source failures. Watch lists one headline per domain first. Coverage uses keyword filters that can miss or misclassify stories. Budget, meals, press freedom and KPK figures are manually checked for the periods shown. Dates use Jakarta time.",
               )}
             </p>
             <a href="https://github.com/Vkzapple/ri-watch/blob/main/pulse/press.py">
@@ -171,16 +171,35 @@ function Edition({ change }: { change: (english: boolean) => void }) {
             </p>
           </details>
         </section>
-        <footer>
-          <a className="logo" href="#">
-            RI Watch
-          </a>
-          <a href="https://github.com/Vkzapple/ri-watch">GitHub ↗</a>
-          <a href="https://github.com/Vkzapple/ri-watch/issues">
-            {t("Kirim koreksi", "Send corrections")} ↗
-          </a>
-        </footer>
       </main>
+      <footer>
+        <div className="end">
+          <div>
+            <small>
+              {t("Edisi Indonesia", "Indonesia Edition")} · {date(edition)}
+            </small>
+            <a href="#" className="wordmark">
+              RI Watch<span>↗</span>
+            </a>
+          </div>
+          <div className="directory">
+            <a href="#watch-poverty">
+              {t("Cek angka kemiskinan", "Poverty fact check")}
+            </a>
+            <a href="#watch-meals">{t("Belanja MBG", "Meal spending")}</a>
+            <a href="#presiden">{t("Kabar Presiden", "President’s desk")}</a>
+            <a href="#ekonomi">{t("Data ekonomi", "Economic data")}</a>
+            <a href="#metode">{t("Sumber & metode", "Sources & methods")}</a>
+          </div>
+          <div className="endline">
+            <a href="#">{t("Kembali ke atas", "Back to top")} ↑</a>
+            <a href="https://github.com/Vkzapple/ri-watch">GitHub ↗</a>
+            <a href="https://github.com/Vkzapple/ri-watch/issues">
+              {t("Kirim koreksi", "Send corrections")} ↗
+            </a>
+          </div>
+        </div>
+      </footer>
     </>
   );
 }

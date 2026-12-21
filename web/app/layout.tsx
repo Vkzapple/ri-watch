@@ -2,6 +2,7 @@ import "@fontsource-variable/public-sans/index.css";
 
 import "./style.css";
 import "./meals.css";
+import "./edition.css";
 export const metadata = {
   title: "RI Watch — Ekonomi dan politik Indonesia",
   description:
