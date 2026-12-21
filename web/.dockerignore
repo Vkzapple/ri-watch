@@ -1,0 +1,9 @@
+*
+!app/
+!lib/
+!package.json
+!package-lock.json
+!next.config.mjs
+!tsconfig.json
+!protect.mjs
+!nginx.conf

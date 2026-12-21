@@ -24,7 +24,9 @@ jobs:
           docker compose wait import
           docker compose run --rm import
           curl -fsS http://127.0.0.1:8080/health
+          curl -fsS http://127.0.0.1:8090/ | grep "Arsip lintas edisi" > /dev/null
           curl -fsS 'http://127.0.0.1:8080/v1/series?code=NY.GDP.MKTP.KD.ZG' | jq -e 'length > 50'
-          curl -fsS 'http://127.0.0.1:8080/v1/search?q=Indonesia' | jq -e 'length > 0'
+          curl -fsS 'http://127.0.0.1:8090/v1/search?q=Indonesia' | jq -e 'length > 0'
       - if: failure()
         run: docker compose logs --tail=30
+

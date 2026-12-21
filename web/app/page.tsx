@@ -2,6 +2,7 @@
 import { useState, useRef } from "react";
 import { articles, edition, shortDate, series, pct, source } from "../lib/data";
 import { Press, Headline, Desk } from "./Press";
+import { Archive } from "./Archive";
 import Skyline from "./Skyline";
 import Explorer, { Strip } from "./Explorer";
 
@@ -91,6 +92,7 @@ export default function Home() {
         </div>
         <Explorer index={index} setIndex={setIndex} />
         <Press key={desk} desk={desk} change={setDesk} />
+        {process.env.NEXT_PUBLIC_ARCHIVE === "1" && <Archive />}
         <section id="metode">
           <h2>Sumber & metode</h2>
           <details>
