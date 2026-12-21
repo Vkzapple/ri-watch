@@ -6,6 +6,8 @@ from xml.etree.ElementTree import ParseError
 from press import LOCAL, search, select
 
 TOPICS = {
+    "poverty": ("Indonesia (kemiskinan OR desil OR DTSEN OR bansos)", r"kemiskinan|desil|DTSEN|bansos|penduduk miskin"),
+    "president": ("Prabowo (G20 OR pernyataan OR pidato OR kebijakan OR kunjungan)", r"\bPrabowo\b"),
     "promises": ("Prabowo (janji OR target OR realisasi)", r"janji|target(?:kan)? (?:[0-9]|beroperasi|rampung|selesai)|realisasi"),
     "budget": ("APBN (defisit OR utang OR belanja)", r"APBN|defisit|utang pemerintah"),
     "meals": ("MBG (anggaran OR SPPG OR evaluasi)", r"\bMBG\b|SPPG|makan bergizi"),

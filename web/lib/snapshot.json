@@ -1,4 +1,216 @@
 {
+  "context": {
+    "budget": {
+      "code": "NE.CON.GOVT.KD.ZG",
+      "label": "General government final consumption expenditure (annual % growth)",
+      "points": [
+        [
+          2018,
+          4.8207
+        ],
+        [
+          2019,
+          3.2678
+        ],
+        [
+          2020,
+          2.1242
+        ],
+        [
+          2021,
+          4.2526
+        ],
+        [
+          2022,
+          -4.4214
+        ],
+        [
+          2023,
+          3.0163
+        ],
+        [
+          2024,
+          6.7648
+        ],
+        [
+          2025,
+          2.5044
+        ]
+      ],
+      "release": "2026-12-16"
+    },
+    "foreign": {
+      "code": "NE.TRD.GNFS.ZS",
+      "label": "Trade (% of GDP)",
+      "points": [
+        [
+          2018,
+          43.0743
+        ],
+        [
+          2019,
+          37.6278
+        ],
+        [
+          2020,
+          32.9722
+        ],
+        [
+          2021,
+          40.2048
+        ],
+        [
+          2022,
+          45.4647
+        ],
+        [
+          2023,
+          41.4605
+        ],
+        [
+          2024,
+          42.8099
+        ],
+        [
+          2025,
+          43.3912
+        ]
+      ],
+      "release": "2026-12-16"
+    },
+    "integrity": {
+      "code": "IC.FRM.BRIB.ZS",
+      "label": "Bribery incidence (% of firms experiencing at least one bribe payment request)",
+      "points": [
+        [
+          2015,
+          30.619
+        ],
+        [
+          2023,
+          20.3431
+        ]
+      ],
+      "release": "2026-12-16"
+    },
+    "meals": {
+      "code": "SN.ITK.DEFC.ZS",
+      "label": "Prevalence of undernourishment (% of population)",
+      "points": [
+        [
+          2017,
+          6
+        ],
+        [
+          2018,
+          6
+        ],
+        [
+          2019,
+          6.4
+        ],
+        [
+          2020,
+          6.6
+        ],
+        [
+          2021,
+          6.7
+        ],
+        [
+          2022,
+          6.6
+        ],
+        [
+          2023,
+          6.5
+        ],
+        [
+          2024,
+          6.3
+        ]
+      ],
+      "release": "2026-12-16"
+    },
+    "poverty": {
+      "code": "SI.POV.UMIC",
+      "label": "Poverty headcount ratio at $8.30 a day (2021 PPP) (% of population)",
+      "points": [
+        [
+          2018,
+          71.2
+        ],
+        [
+          2019,
+          70.4
+        ],
+        [
+          2020,
+          69.4
+        ],
+        [
+          2021,
+          68.5
+        ],
+        [
+          2022,
+          70.3
+        ],
+        [
+          2023,
+          69.6
+        ],
+        [
+          2024,
+          68.1
+        ],
+        [
+          2025,
+          64.1
+        ]
+      ],
+      "release": "2026-12-16"
+    },
+    "rights": {
+      "code": "SG.GEN.PARL.ZS",
+      "label": "Proportion of seats held by women in national parliaments (%)",
+      "points": [
+        [
+          2018,
+          19.8214
+        ],
+        [
+          2019,
+          17.3913
+        ],
+        [
+          2020,
+          20.3478
+        ],
+        [
+          2021,
+          21.0435
+        ],
+        [
+          2022,
+          21.913
+        ],
+        [
+          2023,
+          21.5652
+        ],
+        [
+          2024,
+          21.0345
+        ],
+        [
+          2025,
+          21.8966
+        ]
+      ],
+      "release": "2026-12-16"
+    }
+  },
   "economy": {
     "FP.CPI.TOTL.ZG": {
       "release": "2026-12-16",
@@ -1213,6 +1425,122 @@
         "outlet": "Kompas.com",
         "title": "BGN Terus Benahi MBG: Dari Efisiensi Anggaran hingga CCTV di Dapur",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdUlzZ195N3pGeHlTZUZnNzUyTjdUbTNsc1ZoQWY5VlVmcmc5UmxiNmZYSmxxd0FrUnA5ZWE3VFZEVHRTeVBoX2REZlFqZHVhV1Jsbzg1dnN0SlRzeE1Jd2xQc1dwU1psd1BDQXF3ay1KX0l5Sm5sNUdWZlpFMXpnZUpQak1RY244a0RXdWZpNHRfc3ZWUTFOaHp5YkVxa3g5ZzNWTUVYai0zQ29HUkR2ZEpzRzBfb09ac1E?oc=5"
+      }
+    ],
+    "poverty": [
+      {
+        "date": "2026-12-21T05:40:14+00:00",
+        "host": "www.cnbcindonesia.com",
+        "outlet": "CNBC Indonesia",
+        "title": "Video: Bansos Digital Mulai Cair April 2027, Penerima Bertambah",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY1Rva2p5YzQ0dmxZNkNsV1NVY1hxNGttdWdsTHlFMnJXeTF5V1lOZVlIeWRfczdiajg5bEdRWVhBVDFKTGllUjhvR1JXYUg1a1BEMl85b3A2bnAxYzVaRUN3cm1CVTZUalNjRVBDcXl5RFpMZHk2RE1HNURiUk05bS1PNm5kTENZWktiUmctczhYa3hxS1dzZXd4QXN2cGdlc0FvUXdSUXlCTDcyRzFzeldXa3ZqUWZ4M3p6Ng?oc=5"
+      },
+      {
+        "date": "2026-12-21T03:05:44+00:00",
+        "host": "www.cnbcindonesia.com",
+        "outlet": "CNBC Indonesia",
+        "title": "Penerima Bansos 2027 Wajib Daftar Ulang, Deadline 31 Desember!",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPREtRc0xRVVhDSWFzWjd3Y0lhejJ0bU5WX1hFMmRhTE9DZlhGa0x0Sm1KQWp3emxkVjBoUk5vSy0xMExhN0VxZ1kxVmJUejZ1SlJvb3NqTWd5aGRmbVZpakJIZUdaUFhMYmMtakJ5SVJsYTRMNjRCSkh6M2lJcnotbnFvWHN1MXFOQVpaXzNlc1I5UmtYV1Z1alVPZERyNWU1VnFMRGwzZmd5S0YzVEduSzF0c2ZsaHJNcEJB0gHAAUFVX3lxTFBsQV9JNTI5NkNweGF5b0t6ZjFFSTV2dC0xd2F6YkZzamdPOWk5SkdWVzRJNDduZTNhQlNLZzlYdGlDaHBKNVl1YVlNMmJma2d5OFB5QzlhNGxuUGhpWWJaQWlVdUYxMV9UX29ueWlHQ0FwQUJpQVFZWWxWRmw0cjRlQjNfbS1uazl3aENaeU0zeUpVTVRBTURvZjMzTE9XekNlZWlESGs2bl9oalUwTlpYSzhHbW15WlJDYW9hbzVLYw?oc=5"
+      },
+      {
+        "date": "2026-12-20T23:40:00+00:00",
+        "host": "www.cnbcindonesia.com",
+        "outlet": "CNBC Indonesia",
+        "title": "Pemerintah Mulai Cairkan Bansos Digital April 2027, Penerima Bertambah",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONU9FOGY3VTVqaDR6LUx1Tlp1YTRUbnlvem5TM0FaX0d0U1R5TlA1VDFzcDFZVmRRanBQYjQzRk9wYmRtSmtXQy1idmdRVHlwME1GaTFHNFE0Y0R2aUJ6SVBkN3lfbXphMmZZRU53LUVzcVNjNzZXazVKaWY1VXJUdW94ZllYZDROWHc1eXNvVC15OTBybXc3SE5LWFBMMEJDaV82RDhNTHFEV21OT2tFeFFCZWdLcmI3d1p2MmZ2MXhNODdIUkdN0gHMAUFVX3lxTE5IS2tqaVBRdnZNRmxjakRnTTd3RkhvT00yTDctcEhpU29WbE1KcnVPNFRVN3l1ZUJhcG94aXprYi1nNjR2R09oTVNnUlA1cjlnNjFoVTVkNTFDczdjN0pDcWhucWpqRW5FSUpjT0w5M29Lck1SWENZaldlOE54bEZGU2FvbUp2N2VIMnBvZGhGN2YzOXFKNXp3NWRoR21MTm5sRWJ6dE8xRFpybkZwdjdPSFNlckN1LVJCQTMtTU5Kc1ZST0FFbk14aDhwMQ?oc=5"
+      },
+      {
+        "date": "2026-12-20T13:20:37+00:00",
+        "host": "m.antaranews.com",
+        "outlet": "ANTARA News",
+        "title": "‎Tutup Rakornas Kesejahteraan Sosial, Wamensos Tekankan Hasil Konkret Penurunan Kemiskinan",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdUVzWk95WlpmVlNZbVVHUTlJY2ZqWjJFUkxkc1VHNzA2X096NHNlbmVuZ3RUNWZoNllrbk9KMENTNHRWUjJIZS1MUFJWX2h4V1NvdXE2Q0hXdkYtZklEVWVWdUltVU5ya2NreFkxX1ROSy1DZm5BVndXeWdsSnFqWExBX2lGalFqQzB0SHlTR1huZUxfLV9DTVVUeFpvMHF3bjF6Qm1Jc1dtSlVQeW5BVUJ3QUhvcElTQVJLSWZMVVIzSWxoWE5TeEdULVrSAcwBQVVfeXFMUHVFc1pPeVpaZlZTWW1VR1E5SWNmaloyRVJMZHNVRzcwNl9PejRzZW5lbmd0VDVmaDZZa25PSjBDUzR0VlIySGUtTFBSVl9oeFdTb3VxNkNIV3ZGLWZJRFVlVnVJbVVOcmtja3hZMV9UTkstQ2ZuQVZ3V3lnbEpxalhMQV9pRmpRakMwdEh5U0dYbmVMXy1fQ01VVHhabzBxd24xekJtSXNXbUpVUHluQVVCd0FIb3BJU0FSS0lmTFVSM0lsaFhOU3hHVC1a?oc=5"
+      },
+      {
+        "date": "2026-12-20T12:36:18+00:00",
+        "host": "news.detik.com",
+        "outlet": "detikNews",
+        "title": "Wamensos Bicara Pentingnya Kolaborasi Pusat-Daerah untuk Tekan Kemiskinan",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOczUwelNsT0VWb0tsam1pdWxuNzJLbUhaYm94Y3ZNZE4xMmxPdDktN00ySnljZmtuZnJteW9tWnVOV3JuRHlGR3ZvTzEyTnlKRldkTDhJNE9nYm54U1pQWjZkcHdjSlc3b05pb09QR1ltWVc5TmxvSlg3VHdiWEVSX1M2Tzl6WmlXdmQyMUpEeldiQ3hhV0NIUGwweWktM2ZERWNBQ1ZqUUJPN2JBY3F0V1dOVdIBuAFBVV95cUxNRnpCbE43N1EycTRMYTd2SFd6SEotRlU5ZXlQTVdzR3ZROFRsalEyb245R0xvMWFJdUUzaWctVS0tWW5XaHMzZWNLa1l1Z3VGZzlDQzVuVmc1VElWUnRPQnMtdUdPUE9NMi1qRzlRNFJub2NrVHAza0hfWG1Bd3RHYXJFdlZyMjQ3NWdySU42ZlNRX2RqZ1FMVlNOLUo0V0UwZDVENkdsZ3Vmc0hmcFZ6OVFVMGc3TnA2?oc=5"
+      },
+      {
+        "date": "2026-12-19T06:51:02+00:00",
+        "host": "finance.detik.com",
+        "outlet": "detikFinance",
+        "title": "Bansos PKH Cair! Cek Syarat & Cara Dapatnya di Sini",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTl9lVHdWSnNaSWVQNlJwajFZSDRfbG0ySXg3OEl4V3dZdTV1N1FTQi1fQ0hFQXVFLW9kZ1VCelVXdmw0amRPaHRpLUZ5d2E2QkNXYmtKTXFiR2x6aS1GdVBCSmE0ODYzSHRqTzI0Mnp6TTh2SmwxVVdaWHdhZ2MyUzRaVHZMaHZQZmR5TFpndGpmeWJxTW96NTlmeGk0R00xN2dXaDd6QkFpd9IBrwFBVV95cUxOTFFMaHBfM3ExbEE4bWxhak9INnBEeE1vTFdOQnJiblRvNllwNmFTczczUXhpUzNLUU15WjdLakxnN1d3VklweWw3TEZRLV9QeXJ6dW9zWEc2QzdmZXRtaVlQSzUxbVRGZUFCbWZrNDhJMDRkQ3hBN3hDai1YNmZTUFhfeXlIQmlSc2JBcmdLanFwSDFuRDhnbE9FQTJEVTJjRGM0WmVBWjcyaUQtcm9F?oc=5"
+      },
+      {
+        "date": "2026-12-18T13:05:39+00:00",
+        "host": "www.cnnindonesia.com",
+        "outlet": "CNN Indonesia",
+        "title": "Dirut Bulog Jawab soal Viral Beras Bansos Bau Apek",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNa0otSDFHX2tGOWNGQzItY09NMkhNTmJLc0M5aGdrQVVKaF9jM21nRWZhb2VXR1d5SU8ydGJVNTEtNVVUUDJvR25ZYjI4M2NCNFFPS0d5aUNRelJMTHVxX2NqeXZ6U21sSXlGelE5cGM4VkJpdDNxWncya3VRekdxdHZlYWctdkVta3B1RzF5Q0JFcW9ucXFNNE1PWDhEWmVHZ3BpcVBvLTBISkhyMEltR005a9IBuAFBVV95cUxNWTJCZm0xWGowTXhEU1M4djhuYjlPNkc1emJ0UTJOQzRfNk1CQmhLRm5fdEJqT2xVcVdtV19DT0dGb1VQcWFZa3lBSHRvRTc1LVNuZkx6MlIzR0hoSGJGYU5CY041ZVd2ZTJHV2czQTNvSTRCLUFhSEdmZ0xETlVNbEZoX3lXemxKck5ucnJNSVVwaXpvekJKeFBkaks4TzlXa08zYmJYNVJWVzM1N2FMNVprTVNWTjJy?oc=5"
+      },
+      {
+        "date": "2026-12-18T09:32:00+00:00",
+        "host": "kumparan.com",
+        "outlet": "Kumparan.com",
+        "title": "MPR Bertemu Zhao Leji, Bahas Dasasila Bandung hingga Pengentasan Kemiskinan - kumparan.com",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX2xUX01WUElUUE1WLWF5aFlEV0JzcXJvNUVLV3B3ZkJxOXktZWtUNUJ2M0dQV3RtZ1R0NUJGTWpZaTB3cTVscVZ4YlhmOWczczd5U19Qc2R6NGRlNzlLUjdnWFhnSGg4VXRRNXhwT2ppR1U1Um9qWThkS1NTTEo3UXJyTFdBQ01jOWxSMUVnMnhZZTViSFFBLXVHS1BXR2g2a0RfWEFQRk5CUEsxUzBmT29kRmd2RHhqVEVINtIBxAFBVV95cUxOLWlSb0EydVhZLThSMHIxXzNtODdfSjdmMXNDdWRlZ0JUeU55ZHVOb0pxOHJjZkRXRUQ1ZGQ1UUhkbzJ6ODRnbk1URzdPZUJkcVZUVXpiTUM1YjdMZzF5OHhXRGtGb1gxcU5VcnlqWjJSRE5vSjY4QmQ3VUtzblpKQ2FjSGJyOUFCYVZWZHE4U0tTT3o3WnJYX081MTd3VGJqS2thajVnYzZpUDhTX1R3Yk1oUTNNWFNRUXBaRVp2UWZfUXh0?oc=5"
+      }
+    ],
+    "president": [
+      {
+        "date": "2026-12-20T04:32:00+00:00",
+        "host": "nasional.kompas.com",
+        "outlet": "Kompas.com",
+        "title": "Diplomasi Prabowo di KTT G20 Miami Buka Peluang Penguatan Industri Keamanan Siber Indonesia",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR0NaYkJDcDIzVmRRR3p6Mk82aVBYWkczQzBCNEtFTm8tVkttWnNfYk9HczdLbF9vNzhuUVNMLXJsOVpCd1NUbHV3LTRCUW14TGxNUmpTVmZIM0dXT283ZmIzaGpIWG90eGZsT0tpVy1TNnRZeGcyNnprSXgzTHcwWlRrWWVWQVUtb2pNOFprX2JyRk55VXAybUpSR1J6NzVGLUljWnZUM29NcWVaN3BCMll2NFpxSG5wb3AySS00UDNHYnJ2d3ZZ?oc=5"
+      },
+      {
+        "date": "2026-12-19T10:45:56+00:00",
+        "host": "ekonomi.bisnis.com",
+        "outlet": "Bisnis.com - Ekonomi",
+        "title": "Oleh-Oleh Prabowo dari G20 Miami: Komitmen Investasi Energi-Teknologi Rp62 Triliun",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRHQ3RGk5elRjbW5TeWlSVHdZUTNxVjZwTWt0eVRMaFZsUGRFa0JyUy1ZaFJrTGM2ZlFUdk5jcHRFXzV4aEltWWN6aXlwWVgwRVlLSWNIZkJYRGdISGtlekdBc3pKaTFjUnBTN3NKUXNLekhiWks2ZE9ycWNfMWpnNmNiNU05VWd2ZmNmcXpxTHp1dUFzVWo0MUVnMS0wbjh1TjJoTksyeVJfQ0FfcWhpT3ZOTG5Ib29MeC1tNG4wcUo4anBUM3NwOGt5X1A?oc=5"
+      },
+      {
+        "date": "2026-12-19T10:23:00+00:00",
+        "host": "nasional.kompas.com",
+        "outlet": "Kompas.com",
+        "title": "Diplomasi Prabowo di G20 Buka Peluang Penguatan Ekosistem AI Nasional",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb3V0OFM1a0R1VmhoNHZIcVhSMlVSX2RSVVNZZmtqdlVRQjhpOGpLNFFQdWtRaTl0U3RQSHh2bF9yVUNoMEExVk14VV9kc252MUdlOFUtNldVcDk3Wk8zODEwVmVxSXRxTXdWUEt0eXJzei1fMVFLZGJnSzJTdEpvN3pycjIta0l6Y3Y0aFV6Rng2eFBNRlhyR09PbElVdmtKWk9hNlg5blNZUFpqSFk2dUc4emhMVDMyTVprSmlSbw?oc=5"
+      },
+      {
+        "date": "2026-12-19T04:56:05+00:00",
+        "host": "news.detik.com",
+        "outlet": "detikNews",
+        "title": "Menkomdigi Sebut Diplomasi Prabowo di G20 Buka Peluang Pengembangan AI",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeFh0YlRDaDZlV2daRFQtUXE5NFpxQ3NNeUlJLVhiTFJzb2ZxOEpKYUJyXzF1dFFQNUNKV1ZtdVFtLUw2ZFk4aWtVWEY5Sm5rTHhZaXoydHlJNE9vQU9PWnJCR0xsNnh0UDY4ZEZzRy1jRFBVcEg4WnlZTVBBQ2ZiNklWTW1sNF91bXBibExOV01CbmZ1WW1POXV1el8tYi1JNmJJemoxbm9XMTE2UjFr0gG0AUFVX3lxTE93STNzNUsxZWhmSXBmRTVuQ182WnRzMVl4b0lfWXI1aGZFSkl6UFo1SDZHM2I2SEd1V3d5NjRVNXd3dThGRW9TYURieHVabGNRTlctVVplZlMwZ1JBSkFYTlNKQ2hReHE5OEpTdWZEZ3ZKNTBWVmZYSTIwMk93SkxwaDMwdnRCY0VSYS1tRlJRZE01b0hXUTViQ3BOX2xZX2tSdWU2VEQyV2ZYVzIwZmlZdjZFaQ?oc=5"
+      },
+      {
+        "date": "2026-12-19T04:10:58+00:00",
+        "host": "www.cnnindonesia.com",
+        "outlet": "CNN Indonesia",
+        "title": "Momen Prabowo Tiba di Indonesia usai Hadiri KTT G20 Miami",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdEo0ckpOUHpCRHhnakY0dW9ZYVNZQUFjRmdMcngxRHMzTFNxOFdzV0dYNXVvQTJQcS1xWGgzZHNiQ3ZpbmR5djhKb0FmdmY2SDJhQ256QVMwTVRvYnJtZjVxLVBuLXI0dEpaMHJ1WUJsWlh6dG1sc0VWaHBPTkU2LWxJRzg5SnlndEZIVHltNDJPOWxXRTZzVklpV1JzQnJNaXBJZmg5N1F2NE0xYkVUdS1BWHEtUWI3M2xrMVBB?oc=5"
+      },
+      {
+        "date": "2026-12-18T17:30:20+00:00",
+        "host": "kabar24.bisnis.com",
+        "outlet": "Kabar24",
+        "title": "Prabowo Ungkap Hasil Pertemuan dengan 40 Pemimpin Dunia di KTT G20 Miami",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS2tjRGJEZWVoNmJXMU9OSDV3ZUZQM2szNExaeWxEa1BtUi1KeGJjX2lueWJCXzdpbUJrQV9wblctWW1QaG9ULUpScjVQMGtkRmF3bE5yYm1iOVZPNjZzVXlRb056MFpIcThIOWxvWmw3djlidUtldGx3aHpJYWFBNDNBV2JnOG5hYXA0cHFPekNrUkhKbGR6M1hhNndSR0dKb2Y5XzdVTm9uUkp5YU5OeGpCcGEtM2ZZSkN4WGFBck5yQQ?oc=5"
+      },
+      {
+        "date": "2026-12-18T15:22:48+00:00",
+        "host": "news.detik.com",
+        "outlet": "detikNews",
+        "title": "Prabowo Unggah Momen Akrab Bareng Trump dan Xi Jinping Saat KTT G20 AS",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMFRoN3YxLW5mQk52NGNDSXdoeVU4UHRuQmpqMU1DR3I3ZXJjNndDSWpFcUYwMnd5V3I5MDZiT0J5dzhHZ1o1bE1xU1M1cmtUa2pCU1VVZjZCRm1HallKakhHOGZFZ2JBTFFtZ3dYc0kzX1FqdnI5dWhIWnRVSHJvZkZGeEZ6MkdKbFozMndjSUhjbmRUREFzanNDcnBBNXdBZHA2RnRaUFR2YXlabWJj0gG0AUFVX3lxTE1Idm5WanlWSk1sZ0FZdnpzSk5qSDBzcVRlN1Nmb01Kei1VTHo3MkVmYnVNNlV6WHJscGt3bFY1dlhtS3dYOHAzN1VULWE5Y1pNYlgtUGxCQXpEeXBhVzgwLTRXZlpfc1NnQ0JVNWhDNUdyTU91ci1RN0tUN3NOY2dZZEhhS1RNTlVVb3RzSGt6RGYtVkhvcXBuUXhOVzdaY3ZLWGlHV3ZKYVFnT2VubTNuTjM2WQ?oc=5"
+      },
+      {
+        "date": "2026-12-18T13:17:00+00:00",
+        "host": "nasional.kompas.com",
+        "outlet": "Kompas.com",
+        "title": "Prabowo Pamer Kedekatan dengan Trump-Xi Jinping di KTT G20",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeHpweG1tbUt4T3VXeWJIckFsOFBTQ3dFdmU5STVQUDJXa3NpX0UyUzBLYWlmNE9kYjZWQzdYcWl0M3piaHJoR3o4Y1R1clQtbGoxMzI2R2dBa1NNalNQNkU2TnRaOHdwRkFabVo4aVctdjRsR3lkRFFEME5LX1pJYlhMcG5YckRXNVBsNkszY0VPSWNXZ1dKek80bHhDQjN0dGJMRkNfYWxUUkQ0Z3hwbQ?oc=5"
       }
     ],
     "promises": [
