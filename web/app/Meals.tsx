@@ -104,7 +104,11 @@ export default function Meals() {
           {month(index)} 2026{" "}
           {daily && " · " + spending[index].days + t(" hari", " days")}
         </div>
-        <Amount amount={spending[index][mode]} daily={daily} />
+        <Amount
+          key={daily ? "bn" : "tn"}
+          amount={spending[index][mode]}
+          daily={daily}
+        />
         <span className="spoken">{describe(index)}</span>
       </div>
       <div className="months">
