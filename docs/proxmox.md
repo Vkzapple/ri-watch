@@ -10,6 +10,16 @@ Sebagai titik awal untuk uji internal, gunakan Ubuntu Server 24.04 LTS amd64, 2 
 
 Minta pengelola membatasi [akses Tailscale](https://tailscale.com/docs/reference/inviting-vs-sharing) ke VM ini saja. Pertahankan firewall masuk tertutup kecuali SSH dari perangkat operator yang disetujui. Tidak perlu membuka panel Proxmox, port database, atau koneksi masuk dari GitHub Actions.
 
+## Instalasi dengan skrip
+
+Di VM Linux khusus yang sudah memiliki Docker Engine, Compose v2, curl, Bash, OpenSSL dan Git, tinjau revisi sumber lalu jalankan perintah berikut dari akar repo. Untuk paket ZIP, ekstrak ke direktori tetap bernama ri-watch. Pertahankan nama direktori ini agar Compose memakai volume yang sama.
+
+```bash
+bash deploy/apply.sh
+```
+
+Skrip membangun image, membuat .env lokal jika belum ada, menunggu database, mengimpor data, lalu memeriksa web dan API. Jalankan hanya pada VM yang sudah disetujui. Tidak ada koneksi ke host Proxmox. Gunakan tunnel SSH di bawah melalui alamat Tailscale VM. Untuk instalasi manual, gunakan langkah berikut sebagai alternatif.
+
 ## Instalasi awal
 
 Jalankan di VM baru. Periksa revisi dan image sebelum build. Untuk operasi jangka panjang, catat digest image yang sudah diuji dan kunci tag sebelum rilis.

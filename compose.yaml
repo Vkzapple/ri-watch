@@ -12,6 +12,7 @@ x-env: &env
   PGSSLMODE: disable
 services:
   db:
+    restart: unless-stopped
     image: timescale/timescaledb-ha:pg17
     environment:
       POSTGRES_DB: riwatch
@@ -35,6 +36,7 @@ services:
       - ./web/lib/snapshot.json:/snapshot.json:ro
     command: ["/snapshot.json"]
   api:
+    restart: unless-stopped
     <<: *app
     environment:
       <<: *env
@@ -42,6 +44,7 @@ services:
       PGPASSWORD: ${READER_PASSWORD}
     ports: ["127.0.0.1:8080:8080"]
   web:
+    restart: unless-stopped
     build: web
     depends_on: [api]
     ports: ["127.0.0.1:8090:8080"]
