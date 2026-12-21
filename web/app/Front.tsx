@@ -24,6 +24,12 @@ export default function Front({
   const top = articles.world
     .filter((a, i, all) => all.findIndex((x) => x.host === a.host) === i)
     .slice(0, 4);
+  const domestic = articles.tempo.length
+    ? [
+        articles.tempo[0],
+        ...articles.policy.filter((a) => !articles.tempo.includes(a)),
+      ]
+    : articles.policy;
   const headline = t(
     `Ekonomi RI Tumbuh ${at(0)}, Bagaimana dengan Belanja Rumah Tangga?`,
     `Indonesia’s Economy Grew ${at(0)}. Did Household Spending Keep Up?`,
@@ -120,7 +126,7 @@ export default function Front({
             {t("Semua liputan", "More coverage")} →
           </button>
           <h2>{t("Dalam Negeri", "National")}</h2>
-          {articles.policy.slice(0, 2).map((item) => (
+          {domestic.slice(0, 2).map((item) => (
             <Headline key={item.url} item={item} />
           ))}
         </aside>

@@ -38,7 +38,14 @@ export const series = (i: number): Record<string, Record<string, number>> =>
   raw.economy[metrics[i][0]].values;
 export const source = (i: number) =>
   "https://data.worldbank.org/indicator/" + metrics[i][0] + "?locations=ID";
-export const articles = { world: raw.world, policy: raw.policy };
+export const articles = {
+  world: raw.world,
+  policy: raw.policy,
+  tempo: raw.policy.filter(
+    (a) => a.host === "tempo.co" || a.host.endsWith(".tempo.co"),
+  ),
+  official: raw.policy.filter((a) => a.host.endsWith(".go.id")),
+};
 export type Article = (typeof raw.world)[number];
 export const edition = [...raw.world, ...raw.policy]
   .map((x) => x.date)

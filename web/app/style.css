@@ -595,3 +595,13 @@ dialog::backdrop {
     font-size: 16px;
   }
 }
+.desks {
+  flex-wrap: wrap;
+  row-gap: 5px;
+}
+@media (max-width: 650px) {
+  nav {
+    gap: 12px;
+    font-size: 12px;
+  }
+}

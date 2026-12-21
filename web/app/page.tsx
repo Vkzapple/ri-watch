@@ -42,7 +42,25 @@ function Edition({ change }: { change: (english: boolean) => void }) {
     setIndex(i);
     document.getElementById("ekonomi")?.scrollIntoView();
   };
+  useEffect(() => {
+    const follow = () => {
+      const key = window.location.hash.slice(1);
+      if (
+        key === "tempo" ||
+        key === "official" ||
+        key === "policy" ||
+        key === "world"
+      ) {
+        setDesk(key);
+        document.getElementById("pers")?.scrollIntoView();
+      }
+    };
+    follow();
+    window.addEventListener("hashchange", follow);
+    return () => window.removeEventListener("hashchange", follow);
+  }, []);
   const open = (k: Desk) => {
+    history.replaceState(null, "", "#" + k);
     setDesk(k);
     document.getElementById("pers")?.scrollIntoView();
   };
@@ -94,6 +112,7 @@ function Edition({ change }: { change: (english: boolean) => void }) {
           <button onClick={() => open("policy")}>
             {t("Politik", "Politics")}
           </button>
+          <button onClick={() => open("tempo")}>Tempo</button>
           <button onClick={() => open("world")}>
             {t("Media Asing", "World Press")}
           </button>
@@ -104,7 +123,7 @@ function Edition({ change }: { change: (english: boolean) => void }) {
         </nav>
         <Front open={open} pick={pick} />
         <Explorer index={index} setIndex={setIndex} />
-        <Press key={desk} desk={desk} change={setDesk} />
+        <Press key={desk} desk={desk} change={open} />
         {process.env.NEXT_PUBLIC_ARCHIVE === "1" && <Archive />}
         <section id="metode">
           <h2>{t("Sumber & metode", "Sources & methods")}</h2>
@@ -125,8 +144,8 @@ function Edition({ change }: { change: (english: boolean) => void }) {
             </summary>
             <p>
               {t(
-                "Setiap enam jam, Pulse memeriksa dua pencarian Google News untuk 14 hari terakhir. Setiap rubrik memuat hingga 24 judul berbeda. Sorotan Dunia mengambil satu judul per domain, hingga empat domain. Judul mengikuti bahasa penerbit. Pilihan media tidak mewakili opini publik. Waktu mengikuti WIB.",
-                "Every six hours, Pulse checks two Google News searches covering the last 14 days. Each section includes up to 24 distinct headlines. World Press highlights one story per domain from up to four domains. Headlines retain their original language. Coverage does not measure public opinion. Dates use Jakarta time.",
+                "Setiap enam jam, Pulse memeriksa Google News untuk 14 hari terakhir. Pencarian tambahan mencakup pemerintahan Prabowo, Tempo dan Sekretariat Negara. Rubrik politik memuat maksimal empat berita per domain penerbit. Sorotan dalam negeri menampilkan satu berita Tempo bila tersedia, disusul berita dari sumber lain. Setiap rubrik memuat hingga 24 judul berbeda. Sorotan Dunia mengambil satu judul per domain, hingga empat domain. Judul mengikuti bahasa penerbit. Pilihan media tidak mewakili opini publik. Waktu mengikuti WIB.",
+                "Every six hours, Pulse checks Google News for the last 14 days, including dedicated searches for Prabowo’s administration, Tempo and the State Secretariat. Politics includes up to four stories per publisher domain. National highlights feature one Tempo headline when available, followed by a different source. Each section includes up to 24 distinct headlines. World Press highlights one story per domain from up to four domains. Headlines retain their original language. Coverage does not measure public opinion. Dates use Jakarta time.",
               )}
             </p>
             <a href="https://github.com/Vkzapple/ri-watch/blob/main/pulse/press.py">
