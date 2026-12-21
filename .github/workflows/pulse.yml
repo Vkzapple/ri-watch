@@ -1,0 +1,73 @@
+name: RI Watch Pulse
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['web/**','pulse/**','.github/workflows/pulse.yml']
+permissions:
+  contents: read
+concurrency:
+  group: edition
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.repository == 'Vkzapple/ri-watch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    outputs:
+      sha: ${{ steps.revision.outputs.sha }}
+      changed: ${{ steps.revision.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s pulse
+      - if: github.event_name != 'push'
+        run: python3 pulse/update.py
+      - id: revision
+        run: |
+          git add -- web/lib/snapshot.json
+          if ! git diff --cached --quiet; then
+            git config user.name Vkzapple
+            git config user.email 147735014+Vkzapple@users.noreply.github.com
+            git commit -m "pulse: refresh indicators and press index [automated]"
+            git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  build:
+    needs: collect
+    if: github.event_name != 'schedule' || needs.collect.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.collect.outputs.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts && npm run build
+        working-directory: web
+        env:
+          NEXT_PUBLIC_BASE_PATH: /ri-watch
+          NEXT_TELEMETRY_DISABLED: '1'
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/out
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
