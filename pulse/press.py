@@ -12,7 +12,7 @@ FOREIGN = ("reuters.com bloomberg.com cnbc.com economist.com ft.com bbc.com "
            "nikkei.com theguardian.com abc.net.au apnews.com dw.com "
            "theedgemalaysia.com businesstimes.com.sg thediplomat.com "
            "asia.nikkei.com yahoo.com investing.com trtworld.com").split()
-LOCAL = "antaranews.com kompas.com tempo.co detik.com tirto.id cnbcindonesia.com bisnis.com kontan.co.id katadata.co.id kompas.id cnnindonesia.com liputan6.com mediaindonesia.com republika.co.id kumparan.com tvonenews.com".split()
+LOCAL = "antaranews.com kompas.com tempo.co detik.com tirto.id cnbcindonesia.com bisnis.com kontan.co.id katadata.co.id kompas.id cnnindonesia.com liputan6.com mediaindonesia.com republika.co.id kumparan.com tvonenews.com hukumonline.com ddtc.co.id kemenkeu.go.id dpr.go.id komdigi.go.id pajak.go.id mahkamahagung.go.id ombudsman.go.id".split()
 
 
 def parse(body, domains):
@@ -23,6 +23,8 @@ def parse(body, domains):
         if source is None:
             continue
         host = urlparse(source.get("url", "")).hostname or ""
+        if host.startswith("sports."):
+            continue
         if not any(host == d or host.endswith("." + d) for d in domains):
             continue
         url = item.findtext("link", "")
@@ -51,5 +53,3 @@ def headlines(international):
     if len(unique) < 3:
         raise ValueError(f"Too few headlines for {locale}: {len(unique)}")
     return list(unique.values())[:24]
-
-

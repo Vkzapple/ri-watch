@@ -10,6 +10,7 @@ export function Headline({ item }: { item: Article }) {
       href={item.url}
     >
       <small>
+        {item.host.endsWith(".go.id") && "Rilis lembaga · "}
         {item.outlet.replace(/\.com$/, "")} <time>{shortDate(item.date)}</time>
       </small>
       <strong>

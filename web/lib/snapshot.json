@@ -872,11 +872,137 @@
   },
   "policy": [
     {
+      "date": "2026-12-21T04:00:00+00:00",
+      "host": "news.ddtc.co.id",
+      "outlet": "DDTCNews",
+      "title": "Kewenangan Menkeu Audit Restitusi Pajak dalam UU APBN 2027",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTEtBUnB5QkJzc3NFM2FldXU3Q1o1anBhVGVoUjFwLV9HTDZ0TGc2VXhLR3pkaUtaYnhqckViWElTeElUcWxkTGdsNlM3UnlvLXhCTVZLX3Q5QjVXOUloa3lERG1XZkh5Sno3SDdqYkt3cVpVaHZOMjdiRUdheVAyektlTzdEb1YzQVA1SWNIMlMyMnBzYWY5M1JaT2lwMGtHOHJhdlhGREJndXlx?oc=5"
+    },
+    {
+      "date": "2026-12-21T03:30:00+00:00",
+      "host": "news.ddtc.co.id",
+      "outlet": "DDTCNews",
+      "title": "APBN 2027: Target PPh Badan Turun, PPh Pasal 22 Melonjak",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQmh5UWhaYWgwRmtZb0hJZjhweXJvX3NSY090MVZSRzl1SnFqQUh6eXhYY1M3N0g5T0FPZTRDX0Exajd3dFpkVTU3ajY1d0p4ekNUeFYyb2NzMmFOZE1nVVhTOXFNSkdXUWoxcEo2bzVEWTZGMU85VWIxLUlGTHhkUnlrVUlXa0cwUndUdERwdTRXaWhzRlZzRWVGSkZvMkc1NVIxdQ?oc=5"
+    },
+    {
+      "date": "2026-12-21T02:00:00+00:00",
+      "host": "news.ddtc.co.id",
+      "outlet": "DDTCNews",
+      "title": "Jelang Tutup Tahun, DPR Minta DJP Kejar Target Pajak Tanpa Bebani UMKM",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc2hKcDlaZkxwZ0k5YVRXbjFybE5JMVdBbFFPaW1FbWdXUVYyNHR3MnkzN0lWUVdpb3FiUWxVQVhTWnNPbWkwRzBYQ3ZvUWt6U2xKM0pWSktJNGZrWXhIUWNIekVKYTFRTkhNWVBHYWVESUN2dG8tN3FBckJSMmZYQUh0anZYSlY0d01GX1Q1SjFFQlVGY21Hd2VoaDByU3Ixb2xtaDFRSGJhSldtZzBnU0JGNURUeDVR?oc=5"
+    },
+    {
+      "date": "2026-12-20T08:30:00+00:00",
+      "host": "news.ddtc.co.id",
+      "outlet": "DDTCNews",
+      "title": "Optimalkan Pemungutan Pajak pada Tahun Depan, Begini Strategi DJP",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbEZqY1RDX1Rqc3h1dGhhOHlpbG9UZUNfX0EzZEdndmt4V1RrTjlTQUxYNV9FZWg0anZqUUhRamdDcndQUmVEb0R3ZldibF93WGV6SGFNT2M4NXpIcmlpQjkwZjdhMG9IWmdlU21IcVA3ZHc5aWNLZXFUalBqSkZyeV9fOV9xR1FqU0dpZWpxSnVfajlrUmI5ck4tenVkOTFsY080ZEJoUlZETXdKOERsZGJ3?oc=5"
+    },
+    {
+      "date": "2026-12-20T05:30:00+00:00",
+      "host": "news.ddtc.co.id",
+      "outlet": "DDTCNews",
+      "title": "Rupiah Melemah, Belanja Subsidi dan Kompensasi Bengkak Jadi Rp475,3 T",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTzdneFlpaW1BMWREZUNxUHVJX29yZWUyeDZkcEhPQ1BDamFzTElxRkpjbkZzWUJzVVJIZU5VcHMxSk5pQTAwdHJKSzNHdFUzSmZaNVY4eEFZSDZ6aTdnd2Y5WjNyNEtvNmY0ZGptOVdPSGlFaWVlU2h5WnZKNF9WN2lpQjZqUXFXRGFoZTdrbTVyRVVtVUNkd0NQV2g5c0Z5Ti1tdEVGMnFLMXRiRHRwMW1zSGM0dw?oc=5"
+    },
+    {
+      "date": "2026-12-20T04:00:00+00:00",
+      "host": "news.ddtc.co.id",
+      "outlet": "DDTCNews",
+      "title": "Potret Setoran PPh Orang Pribadi Berdasarkan Lapisan Tarif",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT3RveW92dmpQS0Z4NWM4MEVrVUJoeFhITVRRRHBkYWMtVmp3b2dlenJ2T3hhUjcwYTRQVEY3WllOaDVRSW1nektHNE1kbEUtVVU5UUJUWnM0cWtBNDVxb0hoOXZ6LTRfckpmXy1URTJVb0U3N1FkNWJCekRaR2psck9HaEhhVWV5ZUd3UDJCUGF0cW1qWlJqWGpta0I3S3RjUUFDd3JFN3ZDV0xG?oc=5"
+    },
+    {
+      "date": "2026-12-20T03:37:17+00:00",
+      "host": "www.dpr.go.id",
+      "outlet": "DPR RI",
+      "title": "Komisi X Minta Pemerintah Pastikan Dukungan APBN untuk PON 2028 di NTB dan NTT",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUEY4OTlsdG9aLXdqWE1IcFUzdzZ3b19sQnZJaHpyMExSODM1WlpVb3lrZG1HTDJEWlJXclg4TlUxQ09FZ29fVUNEMV9udmhjWXZHdGNQcUkyOExiSjJka1RzbWdoYkJ6bm51TEtpalRKcXBXZTVPMmNwM2tmekZNcHlQUFBmajAyOVZNSWNtUVNIM2tYUkp6MmpxOE1taDd0cV9kQmhpMTlCc1NBTHhMZkJYY3FvenYzQVk3MkpCUWlVUm40?oc=5"
+    },
+    {
+      "date": "2026-12-19T06:00:00+00:00",
+      "host": "news.ddtc.co.id",
+      "outlet": "DDTCNews",
+      "title": "Dukung Penagihan Pajak, Ditjen AHU Blokir 300 Akses SABH",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcURrU1VmbFA2Ym01Ujc5bjZaNDF4SVdieTVnaHNyMjBxQW9vNzZ5Q1lib0cweGNPenl4LXBSUVVMSUV5bXFuVGhUVWxLUDZsM3lhclZKRktwSUc2aTVJLWZFTHQ1Zlg5dTlnZ29RSmdUT3JnLTlPamdLS1N1M3J0UTdVY001T29JUXQxYTJtZzJtYjg5eGFmUGNZT1VqVE9tajloajhn?oc=5"
+    },
+    {
+      "date": "2026-12-18T16:02:00+00:00",
+      "host": "www.komdigi.go.id",
+      "outlet": "Kementerian Komunikasi dan Digital",
+      "title": "[HOAKS] Suahasil Usulkan Mobil Listrik Kena Pajak Mulai 2029",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNjF6TE0xUTBZNmxacjJTS2t5OEZ3SDItWHdUMTlaR2toemtYd3U2MXNNTVlvdWljWnJ6aWVGVk9HU2MyLUVWVDMxc01FV0hGTHNPaDFhdThlcWhWSkU3V3RKVEpnN3A0dGlqQUVkdWZ3d3hNdGlFeXhZblIzcnBabU1UREo3Y1daaExsNV9qOUtYdUkyTTBnT19pMVBVNk1kbG9IMUZDVXpiQnJ3cXp5Mg?oc=5"
+    },
+    {
+      "date": "2026-12-18T11:05:00+00:00",
+      "host": "www.mahkamahagung.go.id",
+      "outlet": "Mahkamah Agung",
+      "title": "Mahkamah Agung Republik Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOT2RvN0NFR29fYktmYnNhRnV3SUJpdk1uXzBXeVpPQVpsYS00dkNwb2IwVVA0aW8tMTQzNlVCNXVsNkNhNUpHY3lnR2ZPTDU0VjR2ZHUwdUpvYTgyR29yVTUyNl9xME5ZU0FDd2c5M28yNzlFTVgzSjJESl96QTdMRzZtLU8zLVEtOFZWV0EtQXFJckxHaU9rOXlYZmxKQkdKbXNBbExQVG1pV1E1YTZ2ZHFaNzdlZ080WWgzUWtla1cwb19HeXgxeUZORzN5TzNtUWdSNUVSZjJtSm10M1p1YVdMYTR2ZzllVkU4ZnBR?oc=5"
+    },
+    {
+      "date": "2026-12-18T01:33:00+00:00",
+      "host": "marinews.mahkamahagung.go.id",
+      "outlet": "Mahkamah Agung",
+      "title": "DPR Sahkan UU Tata Cara Pelaksanaan Pidana Mati, Berikut Garis Besarnya",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYnh6R1hrSTZuM2hGSFpCR0ZOejRSOGdkUDlBcklmMzN3Vmh2WGRZRVE2SmFkR1hyM0RtdFJmcldIelVsbW1FV0RwNGt3Z3VudDN0dmFWUGlBRzRwcXlJRGc4eFRGMWQtQUhBMWtSUk1jTjhkUEN4SlBxekdYZUNGbElSUEV5LWUyN3JDazVFM09tTmtRTk11RUpXSmo?oc=5"
+    },
+    {
+      "date": "2026-12-18T00:22:07+00:00",
+      "host": "www.hukumonline.com",
+      "outlet": "Hukumonline",
+      "title": "Utak-Atik Beban Pajak Perusahaan dengan Firm Splitting",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb0pDSlR4SENqcWdSdmpQWGluOHlkTjRnUGx5WDBuTVZoOTQxVG5pUXhJeElrdzZaTVN0QXhxUldwUkx6M3JxZjktZkcyTXJTRTRVNk9mWklRZmRWbm9tSmFIZXNicXNlc2ExV3g0OUFVWkQ4UFJ1UHJvWkJwYW9BQU9ueGR2VUhtR2kzcGlHZkFtMnVtUnVJV1J6SUJ2eXc5MDZuU3RmbHF4bVp4SW1aMW54Mm0zUQ?oc=5"
+    },
+    {
       "date": "2026-12-17T11:25:55+00:00",
       "host": "news.detik.com",
       "outlet": "detikNews",
       "title": "Wacana Kursi DPR Bertambah Jadi 662, Ini 2 Skema Pengisiannya",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbFVqeDhFYzBNRElDR0V1RFdYYUJHOEpIZFhRV2JHb2hocHNJd2pKZG15UmZYVEpPVEVsaVRCZ2FlZFRVaXV6YnB5OE1ZZ0lyZzVSZ2VuSFBQTXVEUUNUTlViUkI5Y0ZRVEtteDNwQm1YMlRCYWtwSF8yalpIVUhQV0thUy04VE42cVk3d1ZLM0l2RUNUVW5MbTZzNS1kdFNucUHSAacBQVVfeXFMUEhYTk1GVVc1TlEwUnhRQm4tVDVxaVZ4RW5CdjF3bHBaUHRQTUVzOUR6MzB3VUkxQy1FcUtPSTBwNDgzSE9rMlVCbUJ3d3RMTk1UaXdILVNueFo5TnFZWFNIZlVsc3c0UVEyMGtIRVFIaTZPRkFveXlocVc1cUFLQUctOVQwcEFVWHc5d3o0SFJMRlJLUllaSkt2SWRVaGtmT3QxWG8teVk?oc=5"
+    },
+    {
+      "date": "2026-12-17T09:30:00+00:00",
+      "host": "news.ddtc.co.id",
+      "outlet": "DDTCNews",
+      "title": "Ada Audit Restitusi Pajak di UU APBN 2027, Ini Penjelasan DJP",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWG9xZFlUMVRJLVJPWUVrLWVVY2JSX1Zoc19WU2VOZ3JSOFVfTXVYY2FsQno5MXFrM3RHR0dFSllfdWRDUWxEb0Y5QWJpTC15cUYxSFJpeG9Gc2owdnlQSGd5OHREWnJwS0I4WDRWR1BDeFFhOHpiWDVTd2RVaUJwU2g1eUpTNF9Oek1Nay0xRHRaWkt0eGQtems5TmF4cnZoY2hXOS1zREZPVmpW?oc=5"
+    },
+    {
+      "date": "2026-12-17T09:00:00+00:00",
+      "host": "news.ddtc.co.id",
+      "outlet": "DDTCNews",
+      "title": "Hapus Bukti Potong, Puluhan Ribu WP Sudah Betulkan SPT Tahunan",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQVZSQXdCTHhTQmpYTC14ZUpJSGp4WEZnVDBhN1ZWVjNzRmpPMWJZd2tsWXZXbVR2ZDdxaXhRX0UwSEFxVGJfT2JXekdzYW9sRWxDbF9FNXRzSzhzenBfSGlwcG5hanN5MW5oY01EUjNqTnVqYlhmQnhkdmtOUDhoS0dXMnhGSldvV3hvT2UzV3BOSk8tTXZoZUZraDRUXzQxMzdzVDZGTGFTYTZ4Ync?oc=5"
+    },
+    {
+      "date": "2026-12-17T08:30:00+00:00",
+      "host": "news.ddtc.co.id",
+      "outlet": "DDTCNews",
+      "title": "Restitusi Pajak Tembus Rp252,6 Triliun, Naik 14,98% dalam 2 Pekan",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUHBKS2Q0T3lyZGs5aDZTTk5rVkJ5R3Z0V2xhODhuWktGMFNjeldFdnUxaTlVVHZOUGVBNzBsMkdkcFBvY2RONWxjZFNmbGhaaTBOcWkxWjFub0JfQXVmWFFoUDJNZFZLZmwxLWgxUEYtZ2xXdEtxdzVLWHBjakx1T0NLMFl4NDNvSWRKOHVVR0g1R1N0RGVqRkR5LUV0aGNoQjlBMS0wRE90dU1tU2c?oc=5"
+    },
+    {
+      "date": "2026-12-17T08:00:00+00:00",
+      "host": "mediakeuangan.kemenkeu.go.id",
+      "outlet": "Kementerian Keuangan",
+      "title": "Dari Kelok Menuju Peluang, Potret Investasi APBN di Sitinjau Lauik",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTDB3amN3SXJOc0duclBza1pIQU14azRGMXF0V2lZejBkSXhpek1HdWRqbmR6MnJFWDd2ME5fRGdwUk51Q1hmTUNGV1kzWTg2Z2R5TjdDb1Q5eHpQVnY3UUtVVU1BVmhJTUkyXy1aYTZhZU5yR0dPY0U5UGJrSklSaVBWV29CODNlTHM5VTRSTXJXRElVeXBHRnhEY3RvX2xBcm9EMHlTYlc4cFpxVlBaTURHZUJKdw?oc=5"
+    },
+    {
+      "date": "2026-12-17T06:22:22+00:00",
+      "host": "www.hukumonline.com",
+      "outlet": "Hukumonline",
+      "title": "RUU Pelaksanaan Pidana Mati Resmi Jadi UU, DPR Klaim Indonesia Abolisionis De Facto",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc202WmNHeFIzVG9ISVRIYXc5T3FwNXRadjNFS3ZhRncyNUZLNzEwVGlsUDFMR3FlUUxDOGJ1MVQ5R1V6YjhwYVlNQ2RjWTI4UzRwMENtYzhwY1R5OFIxNGxzcnBkOWh5RzJIZjJMbkJRNU1ZZmYxcUVrOTBCdHpMc1NfRGJnZ0hyMW9JUjYwazROakVULVl4SUVEVGt0ZTVuc0FkY3FjN0F6cUU3N0Nyc0xzb2Z5RXh1eS15SzZCWUo2WmZJMWQ2RkQyUkVkcklNYlFN?oc=5"
+    },
+    {
+      "date": "2026-12-17T03:48:04+00:00",
+      "host": "www.pajak.go.id",
+      "outlet": "Direktorat Jenderal Pajak",
+      "title": "PAJAK PENGHASILAN PASAL 21 ATAS PENGHASILAN YANG DITERIMA DAN/ATAU DIPEROLEH PESERTA PEMAGANGAN LULUSAN PERGURUAN TINGGI YANG DITANGGUNG PEMERINTAH TAHUN ANGGARAN 2026",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RZy0xU3lJdmhVZzJwaU9QMEtrNGVheGVwSWNxMUhyRUx2VjJiTkpKZF9scW13dEFibU85alBBdGJtVDZlTE85ZlhEM2NtMU5fLVZyaTVPcGRXUmFZLTE0UGQzU3VLSjdKVkpBNDNHNA?oc=5"
     },
     {
       "date": "2026-12-17T03:43:03+00:00",
@@ -886,25 +1012,32 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLUdjNXJNU0dGTFdLVGhuUVNfMEJ6SEVvUzg4Q2VpeHFfcWdtMFhiTnZFdzlsTFZLVFRUNVdNVzVPZm81dEgyS0s1eEVjTzZvTl9BaXc3WXVRcTBvN2FjdkhnTW0ydnZmM1BrNXhxZzA3eWttZVNyaTAxRERDTXlWWG53T0M5QnlKUzJWZkNB0gGTAUFVX3lxTE02QTU5ZlZ5U2gxVDRBMGU3NklYZW9CUHdjV2NfcDl3MmRPMFc0UzQtMjNGaDJqNzhTd2hDSER3a19OcEg2VmRuTHExMHNwNEtSVHJwZEJJSDE0UFc1VE1scEdvUm9FeXNPcTR4aURhUTltN1RPbFB2S0Q0NTFUc2dlYmktQnN0c0hnRENNT0gtN3RLMA?oc=5"
     },
     {
-      "date": "2026-12-13T06:00:33+00:00",
-      "host": "finance.detik.com",
-      "outlet": "detikFinance",
-      "title": "Perdana! DJP Tarik Pajak dari MBG",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSHhJYjJLbDRSSHJtWnhiWTRGUXpIYkdSOURhZ0hULTl3dmZXTERaeU8xZy1vMVBiV01KbjF6STVremVMN1hyelZwbmh4TWlHTGUwQ0Y4c01LTG96cW9ZTEdqbHRnM3JPNE1jNVVpbkdYUG1SdDdmUnBvRkdWZXdhMGxPVG5yUnZQVWxGazlsczVSMnk30gGaAUFVX3lxTE0wYWNKZUQyTlpLQ05iOFdRM1J1ajc0NmhWcklvVmI5REViaUlLczRKM09ZeHdVb21vWXo2VjFYTzRaUjRTZUhzTU1mcXF2bVNvaEZoLXUzNU5obEp0ejBfek8tX19QNGRDc2x3VU5lWFdkaGpkdG5jNFhJeXJzVDkyMnVZLUt3dlhhTVBMXzFmS3F2YTBtb3BYc2c?oc=5"
+      "date": "2026-12-17T01:26:44+00:00",
+      "host": "www.hukumonline.com",
+      "outlet": "Hukumonline",
+      "title": "Pro dan Kontra Insentif Pajak dalam Restrukturisasi BUMN",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcVhJNmo5eUdKY2lMNkpwTHFIcmFoQVVlRHFJcERmdEZqbWhrSHIyN2JmeFhoOVVoVXBzMXFzVmwzTm5LXzFNZV9GQW55WUtqQkhFbndxOEdIVHU3c2pRaGlZZ2pOdkpYT0JvcVBld1pKRk1vYU5NS1htU1pLcHNkcDgxaWFOMmotMjF4LUNHNVF1VU85X1ZNa3NxNUd5REdWdHpwLTNNZzZvbGZyMUFVMXhzWE5iNE1Y?oc=5"
     },
     {
-      "date": "2026-12-11T08:00:00+00:00",
-      "host": "finance.detik.com",
-      "outlet": "detikFinance",
-      "title": "Menkeu Suahasil Buka Suara soal Kabar PTKP Mau Dihapus",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHV4X2JQWW1PTXI0MlhqLXBwQzBsMWdxYXd3cy1VX2wyc2w4QkdnRl9RbEJucVViSHVVS2pGMG91MElLSjA2SGJwZmJTZlU3dVd0UHRfNWN4MWJxS1p0cFRpT1lDalhZcHNDeEtEa2JXSjlXczVlYmt3VEc3Tll6OW1hdXRBNUZwVnZOYkRjMXVHZ0VUWGVWd1VqV25vXzV0SW91RFp6SnBZYVkzMHJZUXd30gG3AUFVX3lxTE0tR2tYMENCNk91RllxQlQzeHhsUW1IcW5vV0JWOEpoTmZhVHBhb09sUE93QTRnWG1kcjdhb0dtUTZCTm9Id202SThRYVFoSXNfWkhtQzQ4eS05ODRiMnduSGJaNHFHU21sTTY5U0YxY1ZuQTh3NjdYVEt6YlVsRllNUXJyLUM5amJ5VHdHN3FUbkRtUURKVUFqYWFaWUdOS1hjX1hKQ2VQTF9yU1ZPTlFtQndHV1JCZw?oc=5"
+      "date": "2026-12-16T09:45:00+00:00",
+      "host": "news.ddtc.co.id",
+      "outlet": "DDTCNews",
+      "title": "Pemerintah Terbitkan UU APBN 2027, Segini Target Perpajakannya",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzFab1FISjk1RHp6Y2lTLWpGSDgyOXRrSXpkQXdhZTJPTkhPTHF4STI0QmFrSEFLVE9QRWl2NkF4RmlOVkQ2QW5tMUpVdFR2YkFtczM0cUJzVVJ6OE1IQlQxT1FxVWlhc25hTDRKN0VvaVBsck5ObVd4cEVLV1V3WHpxNFZicWotWGdvRl92ZGROVlFDM1JpR1huVHloWnpuVDZwWE0zb0hPMXQtRHc?oc=5"
     },
     {
-      "date": "2026-12-09T08:00:00+00:00",
-      "host": "news.detik.com",
-      "outlet": "detikNews",
-      "title": "MK Tolak Gugatan agar Pembalut Bebas Pajak",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU21DSGg3UzI1TXYxUk9PZ2hiM1YwWmZkcUl4ZXBfdHdaRUxIMnFORGk3ai1NWnJDeDBXM2s1YTVsU3RPNUVSZnp1TTJia0hsdkZVLWFpTVNLTVhXMTlMaVBua1o0bjROLVhOR094dlJJZGRnck1WRUFiR1ZJRVpDT3hVNnc4b2VyU1HSAY8BQVVfeXFMTkhpTXR4RGMwb2ZHY2NpZktoZkszdFlZM2NIdmJpWlVpRklweUJtZk9FWUk4UlRTSzhLZGVUdnRUdFI5SUFfVHVzU18tajlCRGptS0JiS2FnMWhRbnZSMEgxSHlCbWxNZHhwYi1iRHNPWmRvMThIOUNaYkhxa0NrZW9GMnpFUW9qYmFtNHlJd2M?oc=5"
+      "date": "2026-12-16T07:25:00+00:00",
+      "host": "www.kemenkeu.go.id",
+      "outlet": "Kementerian Keuangan",
+      "title": "Menkeu Suahasil: APBN Kredibel Jaga Kepercayaan dan Buka Peluang Pertumbuhan Ekonomi",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUm5Fam1uSU5WX3B2bURtUl9rX1lGamk5SkxGUm45MWpBVzB5WkYwWlNPOUJteFpaV3ItaWs2RWpWN29UUjRUcERYUkpTYTdyWnkwZjRsTnpxR2kyT2Qzd2FBZVVVWGlDME5YdjlxLVE3Rmg0UFFkWFd4SjNJWnRHeGNYY1FTUnpySnNmSmZwQXV2Q0xuUlJGVTItbzF0dw?oc=5"
+    },
+    {
+      "date": "2026-12-16T06:00:00+00:00",
+      "host": "news.ddtc.co.id",
+      "outlet": "DDTCNews",
+      "title": "Meninjau Kembali Fasilitas Pajak bagi Pejabat Negara",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd1Rzcm5MN01RVDB6Y3VLYmpIQlV1V3hNdGsyUGhJUGVUY1RuQ3lvbmRoUl9STDRSc3FKYmgyUW1ldjQyTlVpZlVJNkxPVlpyejlXcERETzNveWNfSjRHbmJ3bDFvRjkweldpTEZSSWIzVTJHbndhRXdGNXlxcVBzLWlHSTFWcElmMzRBNEt0XzcyQ1BsU01XOVM1b2tNZw?oc=5"
     }
   ],
   "world": [
@@ -970,13 +1103,6 @@
       "outlet": "CNBC",
       "title": "Bank Indonesia likely to follow Fed hikes to keep rupiah assets attractive: Economist",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU2l3YlZ2Z01MVnNfdDFYNUJOYmY3LVZMZDRmRkpid1VWUWZpdlg1TU9WaXlfclNmV2IyOVEweVh6VThKcDU2MEFoSTI5cnVyM19PUF9DWDNmZGxjZ1NFZDctYVAwb0daVTlWZjdUWEZteDE3U3kxbFVlem1NSkpZc0F5VnFQeU1sQjQ4ell2OUhrVkFtMUtiTGhZWjB6YkhoQTQ2bEYzQ2s5b1k?oc=5"
-    },
-    {
-      "date": "2026-12-17T01:14:00+00:00",
-      "host": "sports.yahoo.com",
-      "outlet": "Yahoo Sports",
-      "title": "Basketballer 'grateful' for US return after release from Indonesia jail",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjdFbWJqTUw1SWl3RHk0THVwb2ZXeXZFcW9YN25pa3JRZW4zWTQwYUk1Z3dqeWs2WmdvMWNPXy1UOTdmcG5hMmUwOVBDbjVlaF8zN0RnSHJHX0lpRWtDM2p6aFNObDloa2FEQ2RyOFlhR0VSQWtvRHpEaHdpMFlxRHA3Ylo5SUJWVEQwRTNrVDZTbzYtRmRRcFBKZnJ1dGZwS1VvSE1aVWszZ1lrMlplcmpn?oc=5"
     },
     {
       "date": "2026-12-16T13:29:28+00:00",
@@ -1058,7 +1184,7 @@
     {
       "date": "2026-12-15T00:13:00+00:00",
       "host": "www.bloomberg.com",
-      "outlet": "Bloomberg",
+      "outlet": "Bloomberg.com",
       "title": "Indonesian Bond Yields at 8% Are Luring More Global Investors",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLTFKcXY2SkMydi0xMDZhMTlTbGdudC10aXhpNkVRdjNDNXRKNGt2UFU4S0RNR09FZWZBUVJQa05FempRUGN6QURVZXZsdWpTUGxKMHhreEp5OVNGR3NVck9SMlZPbEVlRWdlMHlud2M5bFVHZDQwMDFmRFo5NDVMcDBSTW1XaW1oRlNaekJfakQweEVLVDY5amgzaGxiQzItN0lPY0NtTVJDdmVSSFpsZQ?oc=5"
     },
@@ -1075,6 +1201,13 @@
       "outlet": "Al Jazeera",
       "title": "Indonesia picks agriculture minister Amran Sulaiman as new vice president",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUjBNUmpoeUUxUVRzaThfdnNCZFBoakxDTDBWdjNnMGIzczA2emVGMzRpUDlDdWJIWXI0ZC1INFREbWRqZk0xdHBxQmJLd2hvNmtuY2tDQlB1WU04LUVPRnJERnY0ZEJ1bG4wM2N5MHZQeF9kcHlsUThnQ2o3SU8tUFlCeHFsU1Nuc0szNVFkTDFTMjM3dTR5U3F0VWZKaHc3MDB0Y05oQTBHTmRzSnFtTGc5ZTRCUdIBuwFBVV95cUxQd2QzeWxaQXBfWUluOXNmd2dXSDk4QjQ4RlY3Q2hCLTNXZkNTWEZ1UjVZVGZ2MlN6aDk2V1lzMWY1VVFaT0VQOEN2VXBMTDltTHM1Zl9aZWcxakgyd05zQ1NqTEZrTjFQM0Mycl9BM24xNEl6VTNLT2EwQ0pEN1JuVHFIRzB1NGNxZGhybko2RUkwOEN6UnJtYTJWVVFWZDN4bmkzdjZQS0pRdUtEd1F4RHc0RXZXX3hXSWNZ?oc=5"
+    },
+    {
+      "date": "2026-12-11T08:00:00+00:00",
+      "host": "www.channelnewsasia.com",
+      "outlet": "CNA",
+      "title": "Indonesia’s new VP Amran brings business clout and policy experience, but faces political hurdles",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOek9YeHNoSFFaa2FJR0JBOVZVQ1BmV0hocHZ4UXJzVS1oc182WFlQZzR4Y0M0WF9aWkRBMGVUUlZ1RXZMOFpwSjVWUEs1cmtZeXZ1MGYxMmctYXVzYzFEcnlvYllFX2xrUFlfemwxay1IYVNtLUdXNVYyVGY4d2lKTVBDbEZsUGtnRE9oMQ?oc=5"
     }
   ]
 }

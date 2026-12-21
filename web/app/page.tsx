@@ -67,10 +67,11 @@ export default function Home() {
             <small className="kicker">
               Analisis ekonomi &nbsp; / &nbsp; {year}
             </small>
-            <h1>Di balik pertumbuhan ekonomi Indonesia sebesar {at(0)}</h1>
+            <h1>Apa yang mendorong ekonomi RI tumbuh {at(0)}?</h1>
             <p>
-              Belanja rumah tangga, investasi, dan ekspor bergerak dengan laju
-              berbeda. Apa artinya bagi ekonomi Indonesia?
+              Konsumsi rumah tangga tumbuh {at(3)}, sementara ekspor tumbuh{" "}
+              {at(5)}. Mengapa laju yang lebih tinggi belum tentu berarti
+              sumbangan yang lebih besar?
             </p>
             <button
               className="read"
@@ -105,12 +106,12 @@ export default function Home() {
             <summary>Bagaimana liputan dipilih?</summary>
             <p>
               Pulse memeriksa Google News tiap enam jam untuk dua pencarian
-              dalam rentang 14 hari. Judul dari domain terpilih diurutkan
-              menurut waktu terbit. Tiap rubrik menyimpan maksimal 24 judul
-              berbeda. Sorotan dunia menampilkan satu artikel terbaru per domain
-              hingga tiga domain. Seleksi otomatis bisa melewatkan berita atau
-              salah topik. Judul mencerminkan pilihan redaksi masing-masing dan
-              tidak mengukur opini masyarakat.
+              dalam rentang 14 hari. Judul dari media dan situs lembaga publik
+              terpilih diurutkan menurut waktu terbit. Tiap rubrik menyimpan
+              maksimal 24 judul berbeda. Sorotan dunia menampilkan satu artikel
+              terbaru per domain hingga tiga domain. Seleksi otomatis bisa
+              melewatkan berita atau salah topik. Judul mencerminkan pilihan
+              redaksi masing-masing dan tidak mengukur opini masyarakat.
             </p>
             <a href="https://github.com/Vkzapple/ri-watch/blob/main/pulse/press.py">
               Daftar media dan kata kunci ↗
