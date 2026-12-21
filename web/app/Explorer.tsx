@@ -1,6 +1,11 @@
+import dynamic from "next/dynamic";
 import { useEdition } from "../lib/locale";
 import { series, source } from "../lib/data";
 import { useState } from "react";
+const Trend = dynamic(() => import("./Trend"), {
+  ssr: false,
+  loading: () => <div className="canvas" aria-busy="true" />,
+});
 export default function Explorer({
   index,
   setIndex,
@@ -11,19 +16,10 @@ export default function Explorer({
   const { t, pct, indicators: metrics, names: countries } = useEdition();
   const [peer, compare] = useState("VNM"),
     [range, period] = useState(10),
-    [cursor, move] = useState<number | null>(null),
     [table, toggle] = useState(false);
   const values = series(index),
     years = Object.keys(values.IDN).slice(-range),
     keys = ["IDN", peer];
-  const numbers = keys
-    .flatMap((k) => years.map((y) => values[k][y]))
-    .filter(Number.isFinite);
-  const low = Math.floor(Math.min(0, ...numbers)),
-    high = Math.ceil(Math.max(...numbers, 1));
-  const x = (i: number) => 48 + (i * 728) / (years.length - 1),
-    y = (v: number) => 236 - ((v - low) * 215) / (high - low);
-  const j = Math.min(cursor ?? years.length - 1, years.length - 1);
   const csv = [
     "year,IDN," + peer,
     ...years.map((t) => [t, ...keys.map((k) => values[k][t])].join(",")),
@@ -77,7 +73,6 @@ export default function Explorer({
                 aria-pressed={range === n}
                 onClick={() => {
                   period(n);
-                  move(null);
                 }}
               >
                 {n === 30 ? t("Semua", "All") : n + t(" tahun", " years")}
@@ -111,104 +106,12 @@ export default function Explorer({
               </table>
             </div>
           ) : (
-            <>
-              <div className="legend">
-                <b>{years[j]}</b>
-                {keys.map((k) => (
-                  <span key={k}>
-                    {countries[k]} <b>{pct(values[k][years[j]])}</b>
-                  </span>
-                ))}
-              </div>
-              <svg
-                viewBox="0 0 810 274"
-                role="img"
-                aria-label={
-                  metrics[index][1] +
-                  t(" per tahun dalam persen", " by year, percent")
-                }
-                onPointerMove={(e) => {
-                  const rect = e.currentTarget.getBoundingClientRect();
-                  move(
-                    Math.max(
-                      0,
-                      Math.round(
-                        ((((e.clientX - rect.left) / rect.width) * 810 - 48) /
-                          728) *
-                          (years.length - 1),
-                      ),
-                    ),
-                  );
-                }}
-                onPointerLeave={() => move(null)}
-              >
-                {Array.from(
-                  { length: 5 },
-                  (_, i) => low + ((high - low) * i) / 4,
-                ).map((v) => (
-                  <g key={v}>
-                    <path d={"M48 " + y(v) + "h728"} stroke="#ccc" />
-                    <text x="39" y={y(v) + 5} textAnchor="end">
-                      {+v.toFixed(2)}%
-                    </text>
-                  </g>
-                ))}
-                {years.map((t, i) =>
-                  i % Math.ceil(years.length / 6) === 0 ||
-                  i === years.length - 1 ? (
-                    <text key={t} x={x(i)} y={264} textAnchor="middle">
-                      {t}
-                    </text>
-                  ) : null,
-                )}
-                <path
-                  d={"M" + x(j) + " 15V236"}
-                  stroke="#999"
-                  strokeDasharray="4 4"
-                />
-                {keys.map((k, n) => (
-                  <g
-                    key={k}
-                    stroke={n ? "#05f" : "#111111"}
-                    fill={n ? "#05f" : "#111111"}
-                  >
-                    <path
-                      strokeWidth="3.4"
-                      fill="none"
-                      d={years
-                        .map((t, i) =>
-                          values[k][t] == null
-                            ? ""
-                            : (values[k][years[i - 1]] == null ? "M" : "L") +
-                              x(i) +
-                              " " +
-                              y(values[k][t]),
-                        )
-                        .join(" ")}
-                    />
-                    {years.map(
-                      (t, i) =>
-                        values[k][t] != null && (
-                          <circle
-                            key={t}
-                            cx={x(i)}
-                            cy={y(values[k][t])}
-                            r={i === j ? 6 : 3}
-                          />
-                        ),
-                    )}
-                  </g>
-                ))}
-              </svg>
-              <input
-                type="range"
-                aria-label={t("Tahun pengamatan", "Selected year")}
-                min={0}
-                max={years.length - 1}
-                value={j}
-                onChange={(e) => move(+e.target.value)}
-              />
-            </>
+            <Trend
+              key={[index, peer, range].join("-")}
+              index={index}
+              peer={peer}
+              years={years}
+            />
           )}
         </div>
       </div>
