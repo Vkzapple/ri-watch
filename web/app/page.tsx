@@ -1,15 +1,43 @@
 "use client";
-import { useState, useRef } from "react";
-import { articles, edition, shortDate, series, pct, source } from "../lib/data";
-import { Press, Headline, Desk } from "./Press";
+import { useEffect, useState } from "react";
+import { edition } from "../lib/data";
+import { English, useEdition } from "../lib/locale";
 import { Archive } from "./Archive";
-import Skyline from "./Skyline";
-import Explorer, { Strip } from "./Explorer";
+import Explorer from "./Explorer";
+import { Press, Desk } from "./Press";
+import Front from "./Front";
 
 export default function Home() {
+  const [en, switchTo] = useState(false);
+  useEffect(() => {
+    try {
+      switchTo(localStorage.getItem("ri-watch.lang") === "en");
+    } catch {}
+  }, []);
+  useEffect(() => {
+    document.documentElement.lang = en ? "en" : "id";
+    document.title = en
+      ? "RI Watch — Indonesian economics and politics"
+      : "RI Watch — Ekonomi dan politik Indonesia";
+  }, [en]);
+  return (
+    <English.Provider value={en}>
+      <Edition
+        change={(next) => {
+          switchTo(next);
+          try {
+            localStorage.setItem("ri-watch.lang", next ? "en" : "id");
+          } catch {}
+        }}
+      />
+    </English.Provider>
+  );
+}
+
+function Edition({ change }: { change: (english: boolean) => void }) {
+  const { en, t, date } = useEdition();
   const [index, setIndex] = useState(0),
     [desk, setDesk] = useState<Desk>("world");
-  const dialog = useRef<HTMLDialogElement>(null);
   const pick = (i: number) => {
     setIndex(i);
     document.getElementById("ekonomi")?.scrollIntoView();
@@ -18,176 +46,113 @@ export default function Home() {
     setDesk(k);
     document.getElementById("pers")?.scrollIntoView();
   };
-  const year = Object.keys(series(0).IDN)
-    .filter((t) => [3, 4, 5].every((i) => series(i).IDN[t] != null))
-    .at(-1)!;
-  const at = (i: number, offset = 0) => pct(series(i).IDN[+year + offset]);
-  const top = articles.world
-    .filter((a, i, rows) => rows.findIndex((x) => x.host === a.host) === i)
-    .slice(0, 3);
   return (
     <>
       <header>
         <div className="bar">
           <a className="logo" href="#">
-            RI<span>Watch</span>
+            RI Watch
           </a>
-          <nav>
-            <a href="#utama">Utama</a>
-            <a href="#ekonomi">Ekonomi</a>
-            <button onClick={() => open("policy")}>Politik</button>
-            <button onClick={() => open("world")}>Media asing</button>
-            <a href="#metode">Metode</a>
-          </nav>
+          <div className="edition">
+            {t("Edisi Indonesia", "Indonesia Edition")}
+          </div>
+          <div className="language">
+            <button lang="id" aria-pressed={!en} onClick={() => change(false)}>
+              ID
+            </button>
+            <span>/</span>
+            <button lang="en" aria-pressed={en} onClick={() => change(true)}>
+              EN
+            </button>
+          </div>
           <button
             className="search"
-            aria-label="Cari liputan"
+            aria-label={t("Cari liputan", "Search coverage")}
             onClick={() => {
               document.getElementById("search")?.focus();
               document.getElementById("pers")?.scrollIntoView();
             }}
           >
             <svg
-              width="23"
-              height="23"
+              width="22"
+              height="22"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
-              strokeWidth="2"
+              strokeWidth="1.9"
             >
-              <circle cx="10" cy="10" r="7" />
+              <circle cx="10" cy="10" r="7.5" />
               <path d="m15 15 6 6" />
             </svg>
           </button>
         </div>
       </header>
       <main id="utama">
-        <Strip choose={pick} />
-        <div className="cover">
-          <article>
-            <small className="kicker">
-              Analisis ekonomi &nbsp; / &nbsp; {year}
-            </small>
-            <h1>Apa yang mendorong ekonomi RI tumbuh {at(0)}?</h1>
-            <p>
-              Konsumsi rumah tangga tumbuh {at(3)}, sementara ekspor tumbuh{" "}
-              {at(5)}. Mengapa laju yang lebih tinggi belum tentu berarti
-              sumbangan yang lebih besar?
-            </p>
-            <button
-              className="read"
-              onClick={() => dialog.current?.showModal()}
-            >
-              Baca analisis <span>→</span>
-            </button>
-          </article>
-          <Skyline />
-          <aside>
-            <h2>Sorotan dunia</h2>
-            {top.map((item) => (
-              <Headline item={item} key={item.url} />
-            ))}
-            <button onClick={() => open("world")}>Semua liputan asing →</button>
-          </aside>
-        </div>
+        <nav>
+          <a href="#utama">{t("Utama", "Home")}</a>
+          <a href="#ekonomi">{t("Ekonomi", "Economics")}</a>
+          <button onClick={() => open("policy")}>
+            {t("Politik", "Politics")}
+          </button>
+          <button onClick={() => open("world")}>
+            {t("Media Asing", "World Press")}
+          </button>
+          <a href="#metode">{t("Metode", "Methods")}</a>
+          <time>
+            {t("Berita terakhir", "Latest story")} · {date(edition)}
+          </time>
+        </nav>
+        <Front open={open} pick={pick} />
         <Explorer index={index} setIndex={setIndex} />
         <Press key={desk} desk={desk} change={setDesk} />
         {process.env.NEXT_PUBLIC_ARCHIVE === "1" && <Archive />}
         <section id="metode">
-          <h2>Sumber & metode</h2>
+          <h2>{t("Sumber & metode", "Sources & methods")}</h2>
           <details>
-            <summary>Dari mana angka ekonomi berasal?</summary>
+            <summary>
+              {t("Membaca data ekonomi", "Reading the indicators")}
+            </summary>
             <p>
-              World Development Indicators dari Bank Dunia. Angka tahunan
-              tersedia sejak 2000 sesuai cakupan tiap seri. Grafik memakai tahun
-              yang tersedia untuk Indonesia. Tanda — berarti angka pembanding
-              belum tersedia. Setiap grafik menautkan definisi aslinya.
+              {t(
+                "Angka tahunan berasal dari World Development Indicators, Bank Dunia. Panah menunjukkan arah perubahan sejak observasi sebelumnya. Grafik mengikuti tahun yang tersedia untuk Indonesia sejak 2000. Tanda — berarti data pembanding belum tersedia.",
+                "Annual data comes from the World Bank’s World Development Indicators. Arrows show the direction of change since the previous observation. Charts use available Indonesian observations since 2000. A dash indicates a missing value.",
+              )}
             </p>
           </details>
           <details>
-            <summary>Bagaimana liputan dipilih?</summary>
+            <summary>
+              {t("Pilihan berita dan bahasa", "News selection and language")}
+            </summary>
             <p>
-              Pulse memeriksa Google News tiap enam jam untuk dua pencarian
-              dalam rentang 14 hari. Judul dari media dan situs lembaga publik
-              terpilih diurutkan menurut waktu terbit. Tiap rubrik menyimpan
-              maksimal 24 judul berbeda. Sorotan dunia menampilkan satu artikel
-              terbaru per domain hingga tiga domain. Seleksi otomatis bisa
-              melewatkan berita atau salah topik. Judul mencerminkan pilihan
-              redaksi masing-masing dan tidak mengukur opini masyarakat.
+              {t(
+                "Setiap enam jam, Pulse memeriksa dua pencarian Google News untuk 14 hari terakhir. Setiap rubrik memuat hingga 24 judul berbeda. Sorotan Dunia mengambil satu judul per domain, hingga empat domain. Judul mengikuti bahasa penerbit. Pilihan media tidak mewakili opini publik. Waktu mengikuti WIB.",
+                "Every six hours, Pulse checks two Google News searches covering the last 14 days. Each section includes up to 24 distinct headlines. World Press highlights one story per domain from up to four domains. Headlines retain their original language. Coverage does not measure public opinion. Dates use Jakarta time.",
+              )}
             </p>
             <a href="https://github.com/Vkzapple/ri-watch/blob/main/pulse/press.py">
-              Daftar media dan kata kunci ↗
+              {t("Lihat daftar sumber", "See source list")} ↗
             </a>
           </details>
           <details>
-            <summary>Seberapa baru datanya?</summary>
+            <summary>{t("Tentang foto", "About the photographs")}</summary>
             <p>
-              Berita termutakhir dalam edisi ini terbit pada{" "}
-              {shortDate(edition)} WIB. Data ekonomi mengikuti jadwal revisi
-              Bank Dunia. Jika sumber gagal diakses, edisi terakhir tetap
-              tersedia.
+              {t(
+                "Foto arsip dari Wikimedia Commons menggambarkan lokasi dan topik terkait. Foto dikonversi ke WebP dan ditampilkan sesuai ukuran layar dengan lisensi CC BY-SA 4.0. Klik nama fotografer untuk membuka foto asli.",
+                "Archive photographs from Wikimedia Commons illustrate the locations and topics covered. Images are resized, converted to WebP and displayed under CC BY-SA 4.0. Select a photographer’s name for the original file.",
+              )}
             </p>
           </details>
         </section>
         <footer>
           <a className="logo" href="#">
-            RI<span>Watch</span>
+            RI Watch
           </a>
           <a href="https://github.com/Vkzapple/ri-watch">GitHub ↗</a>
           <a href="https://github.com/Vkzapple/ri-watch/issues">
-            Kirim koreksi ↗
+            {t("Kirim koreksi", "Send corrections")} ↗
           </a>
         </footer>
       </main>
-      <dialog ref={dialog} aria-label="Analisis ekonomi">
-        <button
-          className="close"
-          aria-label="Tutup"
-          onClick={() => dialog.current?.close()}
-        >
-          ×
-        </button>
-        <small className="kicker">Analisis ekonomi / {year}</small>
-        <h2>Membaca pertumbuhan dari sisi belanja</h2>
-        <p>
-          PDB riil Indonesia tumbuh {at(0)} pada {year}, setelah tumbuh{" "}
-          {at(0, -1)} setahun sebelumnya. Angka ini merangkum produksi seluruh
-          negeri. Pengalaman satu keluarga bisa sangat berbeda.
-        </p>
-        <h3>Apa yang dibeli rumah tangga?</h3>
-        <p>
-          Konsumsi rumah tangga dan lembaga nonprofit tumbuh {at(3)}, dibanding{" "}
-          {at(3, -1)} pada {+year - 1}. Belanja untuk makanan, transportasi, dan
-          layanan ikut tercatat di sini. Karena sudah disesuaikan dengan
-          perubahan harga, kenaikan biaya belanja saja tidak cukup untuk
-          menjelaskan pertumbuhan riil.
-        </p>
-        <h3>Mesin, bangunan, dan pasar luar negeri</h3>
-        <p>
-          Investasi tetap tumbuh {at(4)} dan ekspor tumbuh {at(5)}. Dua angka
-          ini tidak bisa langsung dijumlahkan. Besar sumbangan masing-masing
-          bergantung pada porsinya dalam ekonomi. Barang impor juga harus
-          dikurangi agar produksi negara lain tidak ikut dihitung.
-        </p>
-        <p>
-          Untuk menilai apakah pertumbuhan terasa merata, kita masih perlu
-          melihat upah riil dan sebaran pendapatan. Data ini juga belum cukup
-          untuk mengaitkan perubahan dengan satu kebijakan tertentu.
-        </p>
-        <a href={source(0)} target="_blank" rel="noreferrer">
-          Definisi PDB · Bank Dunia ↗
-        </a>
-        <br />
-        <button
-          className="read"
-          onClick={() => {
-            dialog.current?.close();
-            pick(3);
-          }}
-        >
-          Telusuri konsumsi →
-        </button>
-      </dialog>
     </>
   );
 }

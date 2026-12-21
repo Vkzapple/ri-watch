@@ -36,19 +36,10 @@ export const countries: Record<string, string> = {
 };
 export const series = (i: number): Record<string, Record<string, number>> =>
   raw.economy[metrics[i][0]].values;
-export const pct = (n: number | undefined) =>
-  n == null ? "—" : n.toFixed(2).replace(".", ",") + "%";
 export const source = (i: number) =>
   "https://data.worldbank.org/indicator/" + metrics[i][0] + "?locations=ID";
 export const articles = { world: raw.world, policy: raw.policy };
 export type Article = (typeof raw.world)[number];
-export const shortDate = (date: string) =>
-  new Date(date).toLocaleDateString("id-ID", {
-    day: "numeric",
-    month: "short",
-    year: "numeric",
-    timeZone: "Asia/Jakarta",
-  });
 export const edition = [...raw.world, ...raw.policy]
   .map((x) => x.date)
   .sort()

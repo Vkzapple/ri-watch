@@ -1,43 +1,6 @@
+import { useEdition } from "../lib/locale";
+import { series, source } from "../lib/data";
 import { useState } from "react";
-import { countries, series, pct, metrics, source } from "../lib/data";
-
-export function Strip({ choose }: { choose: (i: number) => void }) {
-  return (
-    <div className="strip">
-      {metrics.slice(0, 5).map(([, name], i) => {
-        const rows = Object.entries(series(i).IDN).slice(-12),
-          [year, value] = rows.at(-1)!;
-        const v = rows.map((r) => r[1]),
-          low = Math.min(...v),
-          span = Math.max(...v) - low || 1;
-        return (
-          <button key={name} onClick={() => choose(i)}>
-            <small>{name}</small>
-            <span>
-              {pct(value)} <em>{year}</em>
-            </span>
-            <svg viewBox="0 0 82 32" aria-hidden="true">
-              <polyline
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.8"
-                points={v
-                  .map((p, j) =>
-                    [
-                      (j * 80) / (v.length - 1) + 1,
-                      29 - ((p - low) / span) * 25,
-                    ].join(","),
-                  )
-                  .join(" ")}
-              />
-            </svg>
-          </button>
-        );
-      })}
-    </div>
-  );
-}
-
 export default function Explorer({
   index,
   setIndex,
@@ -45,6 +8,7 @@ export default function Explorer({
   index: number;
   setIndex: (i: number) => void;
 }) {
+  const { t, pct, indicators: metrics, names: countries } = useEdition();
   const [peer, compare] = useState("VNM"),
     [range, period] = useState(10),
     [cursor, move] = useState<number | null>(null),
@@ -67,18 +31,18 @@ export default function Explorer({
   return (
     <section id="ekonomi">
       <div className="title">
-        <h2>Data ekonomi</h2>
+        <h2>{t("Data ekonomi", "Economic data")}</h2>
         <a
           download={metrics[index][0] + ".csv"}
           href={"data:text/csv;charset=utf-8," + encodeURIComponent(csv)}
         >
-          Unduh CSV ↓
+          {t("Unduh CSV ↓", "Download CSV ↓")}
         </a>
       </div>
       <div className="explore">
         <div>
           <select
-            aria-label="Indikator"
+            aria-label={t("Indikator", "Indicator")}
             value={index}
             onChange={(e) => setIndex(+e.target.value)}
           >
@@ -90,7 +54,7 @@ export default function Explorer({
           </select>
           <p>{metrics[index][2]}</p>
           <label>
-            Bandingkan Indonesia dengan
+            {t("Bandingkan Indonesia dengan", "Compare Indonesia with")}
             <select value={peer} onChange={(e) => compare(e.target.value)}>
               {Object.keys(countries)
                 .slice(1)
@@ -116,11 +80,11 @@ export default function Explorer({
                   move(null);
                 }}
               >
-                {n === 30 ? "Semua" : n + " tahun"}
+                {n === 30 ? t("Semua", "All") : n + t(" tahun", " years")}
               </button>
             ))}
             <button onClick={() => toggle(!table)}>
-              {table ? "Grafik" : "Tabel"}
+              {table ? t("Grafik", "Chart") : t("Tabel", "Table")}
             </button>
           </div>
           {table ? (
@@ -128,7 +92,7 @@ export default function Explorer({
               <table>
                 <thead>
                   <tr>
-                    <th>Tahun</th>
+                    <th>{t("Tahun", "Year")}</th>
                     {keys.map((k) => (
                       <th key={k}>{countries[k]}</th>
                     ))}
@@ -159,7 +123,10 @@ export default function Explorer({
               <svg
                 viewBox="0 0 810 274"
                 role="img"
-                aria-label={metrics[index][1] + " per tahun dalam persen"}
+                aria-label={
+                  metrics[index][1] +
+                  t(" per tahun dalam persen", " by year, percent")
+                }
                 onPointerMove={(e) => {
                   const rect = e.currentTarget.getBoundingClientRect();
                   move(
@@ -202,8 +169,8 @@ export default function Explorer({
                 {keys.map((k, n) => (
                   <g
                     key={k}
-                    stroke={n ? "#1b6793" : "#c53320"}
-                    fill={n ? "#1b6793" : "#c53320"}
+                    stroke={n ? "#05f" : "#111111"}
+                    fill={n ? "#05f" : "#111111"}
                   >
                     <path
                       strokeWidth="3.4"
@@ -235,7 +202,7 @@ export default function Explorer({
               </svg>
               <input
                 type="range"
-                aria-label="Tahun pengamatan"
+                aria-label={t("Tahun pengamatan", "Selected year")}
                 min={0}
                 max={years.length - 1}
                 value={j}

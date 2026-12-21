@@ -1,8 +1,10 @@
+import { useEdition } from "../lib/locale";
 import { useState } from "react";
 import { Headline } from "./Press";
 import type { Article } from "../lib/data";
 
 export function Archive() {
+  const { t } = useEdition();
   const [rows, setRows] = useState<Article[]>([]);
   const [state, change] = useState("idle");
   async function search(form: FormData) {
@@ -30,28 +32,35 @@ export function Archive() {
   }
   return (
     <section id="arsip">
-      <h2>Arsip lintas edisi</h2>
+      <h2>{t("Arsip lintas edisi", "Search the archive")}</h2>
       <p>
-        Cari judul serupa dari edisi yang pernah diimpor ke server ini. Hasil
-        diurutkan berdasarkan kemiripan kata.
+        {t(
+          "Telusuri edisi terdahulu berdasarkan kemiripan kata.",
+          "Search past editions by word similarity.",
+        )}
       </p>
       <form action={search}>
         <input
           type="search"
           name="q"
-          aria-label="Kata kunci arsip"
+          aria-label={t("Kata kunci arsip", "Archive keywords")}
           maxLength={100}
           required
         />{" "}
         <button disabled={state === "loading"} className="read">
-          {state === "loading" ? "Mencari…" : "Cari arsip"}
+          {state === "loading"
+            ? t("Mencari…", "Searching…")
+            : t("Cari arsip", "Search archive")}
         </button>
       </form>
       <div role="status">
         {state === "error"
-          ? "Pencarian gagal. Coba lagi dengan kata lain."
+          ? t(
+              "Pencarian gagal. Coba lagi dengan kata lain.",
+              "Search failed. Try another query.",
+            )
           : state === "ready" && !rows.length
-            ? "Tidak ada hasil."
+            ? t("Tidak ada hasil.", "No results.")
             : ""}
       </div>
       <div className="list">

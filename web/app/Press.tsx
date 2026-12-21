@@ -1,7 +1,9 @@
+import { useEdition } from "../lib/locale";
 import { useState } from "react";
-import { Article, articles, shortDate } from "../lib/data";
+import { Article, articles } from "../lib/data";
 export type Desk = keyof typeof articles;
 export function Headline({ item }: { item: Article }) {
+  const { date: shortDate, t } = useEdition();
   return (
     <a
       className="headline"
@@ -10,7 +12,8 @@ export function Headline({ item }: { item: Article }) {
       href={item.url}
     >
       <small>
-        {item.host.endsWith(".go.id") && "Rilis lembaga · "}
+        {item.host.endsWith(".go.id") &&
+          t("Rilis lembaga · ", "Official release · ")}
         {item.outlet.replace(/\.com$/, "")} <time>{shortDate(item.date)}</time>
       </small>
       <strong>
@@ -28,6 +31,7 @@ export function Press({
   desk: Desk;
   change: (k: Desk) => void;
 }) {
+  const { t } = useEdition();
   const [query, search] = useState(""),
     [limit, more] = useState(6);
   const matches = articles[desk].filter((row) =>
@@ -38,8 +42,10 @@ export function Press({
   return (
     <section id="pers">
       <div className="title">
-        <h2>Ruang pers</h2>
-        <small>{matches.length} judul</small>
+        <h2>{t("Ruang pers", "Press coverage")}</h2>
+        <small>
+          {matches.length} {t("judul", "headlines")}
+        </small>
       </div>
       <div className="filters">
         <div className="tools">
@@ -53,7 +59,9 @@ export function Press({
                 search("");
               }}
             >
-              {k === "world" ? "Media asing" : "Politik Indonesia"}
+              {k === "world"
+                ? t("Media asing", "World press")
+                : t("Politik Indonesia", "Indonesian politics")}
             </button>
           ))}
         </div>
@@ -61,8 +69,11 @@ export function Press({
           id="search"
           type="search"
           value={query}
-          placeholder="Cari judul atau media"
-          aria-label="Cari judul atau media"
+          placeholder={t(
+            "Cari judul atau media",
+            "Search headlines or outlets",
+          )}
+          aria-label={t("Cari judul atau media", "Search headlines or outlets")}
           onChange={(e) => {
             search(e.target.value);
             more(6);
@@ -76,13 +87,15 @@ export function Press({
       </div>
       {!matches.length && (
         <p>
-          Judul tidak ditemukan.{" "}
-          <button onClick={() => search("")}>Hapus pencarian</button>
+          {t("Judul tidak ditemukan.", "No headlines found.")}{" "}
+          <button onClick={() => search("")}>
+            {t("Hapus pencarian", "Clear search")}
+          </button>
         </p>
       )}
       {matches.length > limit && (
         <button className="more" onClick={() => more(limit + 6)}>
-          Tampilkan lebih banyak ↓
+          {t("Tampilkan lebih banyak ↓", "Show more ↓")}
         </button>
       )}
     </section>

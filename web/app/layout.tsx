@@ -1,5 +1,5 @@
 import "@fontsource-variable/public-sans/index.css";
-import "@fontsource-variable/source-serif-4/index.css";
+
 import "./style.css";
 export const metadata = {
   title: "RI Watch — Ekonomi dan politik Indonesia",
