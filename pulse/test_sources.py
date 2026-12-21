@@ -33,3 +33,17 @@ class SourceTests(unittest.TestCase):
         rows.append(dict(rows[0], title="Other", url="other", host="setneg.go.id"))
         self.assertEqual(len(select(rows, domestic=True)), 5)
         self.assertEqual(len(select(rows, domestic=False)), 8)
+
+    @patch("watch.search")
+    def test_watch_filters_unrelated_items(self, fetch):
+        from watch import by_topic
+        fetch.return_value = [
+            dict(title=title, host="tempo.co", url=str(i), date="2026-12-20")
+            for i, title in enumerate(["Target utama penyelundupan", "Janji Prabowo untuk Papua"])
+        ]
+        self.assertEqual([r["url"] for r in by_topic("promises")], ["1"])
+
+    @patch("watch.search", side_effect=TimeoutError)
+    def test_missing_watch_feed_does_not_break_the_edition(self, fetch):
+        from watch import by_topic
+        self.assertEqual(by_topic("rights"), [])

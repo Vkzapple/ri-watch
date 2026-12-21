@@ -10,11 +10,17 @@ Saat pertumbuhan ekonomi Indonesia diberitakan, angka yang paling sering muncul 
 
 Pilih **ID** atau **EN** di kanan atas. Browser menyimpan pilihan bahasa. Analisis dan antarmuka tersedia dalam dua bahasa. Judul dari media luar tetap mengikuti versi penerbit.
 
-Pilih **Konsumsi rumah tangga** di deretan indikator, lalu ganti negara pembanding. Geser penanda tahun untuk melihat nilai kedua negara pada periode yang sama. Tampilan tabel dan unduhan CSV mengikuti periode yang dipilih. Untuk mencari liputan, buka **Politik** atau **Media asing**, lalu ketik nama media atau potongan judul.
+Pilih **Konsumsi rumah tangga** di deretan indikator, lalu ganti negara pembanding. Pilih grafik garis atau batang. Tekan **Putar** untuk mengikuti perubahan tiap tahun, pilih nama negara untuk menyembunyikan serinya, atau arahkan penunjuk ke titik data. **Unduh PNG** menyimpan grafik saat ini. Grafik menggunakan Chart.js dan mengikuti preferensi pengurangan gerak pada perangkat. Tampilan tabel dan unduhan CSV mengikuti periode yang dipilih. Untuk mencari liputan, buka **Politik** atau **Media asing**, lalu ketik nama media atau potongan judul.
 
 Enam seri tahunan berasal dari [World Development Indicators](https://databank.worldbank.org/source/world-development-indicators). Cakupannya Indonesia, Malaysia, Filipina, Thailand, dan Vietnam sejak 2000. Angka pengangguran memakai estimasi model ILO dan dapat berbeda dari publikasi statistik nasional. [Daftar kode dan definisi indikator](web/lib/data.ts) memuat acuan grafik.
 
 Pulse menelusuri Google News dalam jendela 14 hari. Pencarian khusus menelusuri liputan Tempo tentang pemerintahan Prabowo dan rilis Sekretariat Negara. Rubrik politik membatasi tiap domain penerbit hingga empat judul. Filter **Tempo** dan **Rilis resmi** memisahkan kedua jenis sumber. Setiap rubrik menampilkan hingga 24 judul berbeda dari [domain terpilih](pulse/press.py). Tanggal di situs mengikuti WIB. Rilis pemerintah diberi penanda. Redaksi asal memegang hak atas artikel masing-masing. Urutan hasil pencarian dan pilihan media memengaruhi isi edisi, sehingga jumlah judul tidak bisa dipakai untuk menaksir opini publik.
+
+## Pantau Pemerintah
+
+[Buka rubrik pengawasan](https://vkzapple.github.io/ri-watch/#watch). Di tiap rubrik, angka disertai periode dan tautan publikasi. Sasaran RPJMN dipisahkan dari janji kampanye. Data APBN, MBG, kemerdekaan pers dan penanganan perkara merupakan catatan bertanggal di [watch.ts](web/lib/watch.ts). Perbarui angka beserta sumber dan periode ketika ada rilis baru.
+
+[Pulse](pulse/watch.py) memilih hingga delapan judul terkait per topik dalam negeri dengan kata kunci. Pers asing memakai umpan internasional. Jika satu pencarian tambahan gagal, bagian itu bisa kosong sampai pembaruan berikutnya. Pencarian bukan penilaian atas kebenaran suatu berita. Periksa dokumen primer sebelum mengutip.
 
 ## Foto
 
