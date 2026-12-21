@@ -13,7 +13,9 @@ export function Headline({ item }: { item: Article }) {
         {item.outlet.replace(/\.com$/, "")} <time>{shortDate(item.date)}</time>
       </small>
       <strong>
-        {item.title} <span>↗</span>
+        {item.title}
+        {"\u00a0"}
+        <span>↗</span>
       </strong>
     </a>
   );

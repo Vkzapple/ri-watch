@@ -3,6 +3,7 @@ export default function Skyline() {
   return (
     <svg
       className="sky"
+      preserveAspectRatio="xMidYMid slice"
       viewBox="0 0 540 490"
       role="img"
       aria-label="Ilustrasi Monas dan gedung Jakarta di depan matahari merah"

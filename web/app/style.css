@@ -512,3 +512,16 @@ dialog::backdrop {
     font-size: 22px;
   }
 }
+h1 {
+  text-wrap: balance;
+}
+@media (max-width: 650px) {
+  .sky {
+    height: 78vw;
+  }
+}
+@media (max-width: 360px) {
+  nav {
+    font-size: 12px;
+  }
+}

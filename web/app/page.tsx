@@ -67,7 +67,7 @@ export default function Home() {
             <small className="kicker">
               Analisis ekonomi &nbsp; / &nbsp; {year}
             </small>
-            <h1>Ekonomi tumbuh {at(0)}. Apa yang menggerakkannya?</h1>
+            <h1>Di balik pertumbuhan ekonomi Indonesia sebesar {at(0)}</h1>
             <p>
               Belanja rumah tangga, investasi, dan ekspor bergerak dengan laju
               berbeda. Apa artinya bagi ekonomi Indonesia?
@@ -89,7 +89,7 @@ export default function Home() {
           </aside>
         </div>
         <Explorer index={index} setIndex={setIndex} />
-        <Press desk={desk} change={setDesk} />
+        <Press key={desk} desk={desk} change={setDesk} />
         <section id="metode">
           <h2>Sumber & metode</h2>
           <details>

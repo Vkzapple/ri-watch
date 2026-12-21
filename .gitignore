@@ -11,3 +11,4 @@ api/riwatch
 .DS_Store
 *.pem
 *.key
+web/next-env.d.ts
