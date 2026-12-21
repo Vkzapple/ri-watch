@@ -132,7 +132,7 @@ export function briefs(en: boolean): Record<Topic, Brief> {
         "Kebebasan pers dalam survei Dewan Pers",
         "Press freedom in the Press Council survey",
       ),
-      period: "2025",
+      period: "IKP 2025",
       stats: [
         [
           t("Indeks Kemerdekaan Pers", "Press Freedom Index"),
@@ -144,35 +144,40 @@ export function briefs(en: boolean): Record<Topic, Brief> {
         ],
       ],
       notes: t(
-        "Indeks ini mengukur kondisi kerja pers. Untuk menelaah ruang sipil lebih luas, ikuti liputan tentang kebebasan berpendapat, demonstrasi, dan proses pembentukan undang-undang.",
-        "This index measures conditions for journalism. Reporting on free expression, protests and lawmaking offers other perspectives on civic space.",
+        "Per 14 Desember, Dewan Pers belum menggelar survei 2026. Skor di atas berasal dari 2025. Untuk menelaah ruang sipil lebih luas, ikuti liputan tentang kebebasan berpendapat, demonstrasi, dan proses pembentukan undang-undang.",
+        "As of 14 December, the Press Council had yet to conduct its 2026 survey. The score shown is for 2025. Reporting on free expression, protests and lawmaking offers other perspectives on civic space.",
       ),
-      sources: [["Dewan Pers · IKP", "https://data.dewanpers.or.id/"]],
+      sources: [
+        [
+          "Dewan Pers · 14/12/2026",
+          "https://dewanpers.or.id/read/news/14-12-2026-menjaga-kemerdekaan-pers-di-tengah-tantangan-anggaran-dan-penguatan-sinergi-kemitraan",
+        ],
+        ["Dewan Pers · IKP", "https://data.dewanpers.or.id/"],
+      ],
     },
     integrity: {
       label: t("Antikorupsi", "Anti-corruption"),
       headline: t(
-        "Membaca tahapan penanganan perkara KPK",
-        "Following cases through the KPK",
+        "Seberapa sering KPK melapor tepat waktu ke Dewan Pengawas?",
+        "How often did the KPK notify its supervisory board on time?",
       ),
-      period: "2025",
+      period: t("Semester I 2026", "H1 2026"),
       stats: [
-        [t("Surat penyidikan baru", "New investigation orders"), "116"],
-        [t("Perkara ke tahap penuntutan", "Cases sent for prosecution"), "109"],
-        [t("Penyidikan dihentikan", "Investigations discontinued"), "7"],
+        [t("Penggeledahan", "Searches"), t("65,5%", "65.5%")],
+        [t("Penyitaan", "Seizures"), t("81,7%", "81.7%")],
+        [
+          t("Penghentian penyidikan (SP3)", "Discontinued investigations"),
+          t("66,7%", "66.7%"),
+        ],
       ],
       notes: t(
-        "KPK menghitung surat dan perkara dalam satu tahun pelaporan. Angka tiap tahap bisa berasal dari perkara berbeda. Penetapan tersangka belum membuktikan kesalahan. Periksa putusan dan status upaya hukum sebelum menarik kesimpulan.",
-        "The KPK counts orders and cases in a reporting year. The stages can involve different cases. Suspect status does not establish guilt. Check court decisions and appeals before drawing conclusions.",
+        "Persentase menunjukkan porsi pemberitahuan tepat waktu untuk tiap jenis tindakan. Dewan Pengawas meminta KPK memperbaiki kepatuhan terhadap tenggat pelaporan.",
+        "Each percentage measures the share of timely notifications for that action. The supervisory board called for better compliance with reporting deadlines.",
       ),
       sources: [
         [
-          "KPK · LAKIP 2025",
-          "https://cms.kpk.go.id/storage/9383/LAKIP-KPK-2025.pdf#page=78",
-        ],
-        [
-          t("Direktori putusan MA", "Court decisions"),
-          "https://putusan3.mahkamahagung.go.id/",
+          "Dewas KPK · 03/08/2026",
+          "https://dewas.kpk.go.id/konferensi-pers-kinerja-dewas-semester-1-tahun-2026/",
         ],
       ],
     },

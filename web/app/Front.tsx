@@ -1,5 +1,5 @@
 import { useRef } from "react";
-import { articles, series, source } from "../lib/data";
+import { articles, series } from "../lib/data";
 import { useEdition } from "../lib/locale";
 import Photo from "./Photo";
 import { Headline, type Desk } from "./Press";
@@ -13,14 +13,10 @@ export default function Front({
 }) {
   const { t, pct, indicators } = useEdition();
   const story = useRef<HTMLDialogElement>(null);
-  const year = Object.keys(series(0).IDN)
-    .filter((y) =>
-      [0, 1, 3, 4, 5].every(
-        (i) => series(i).IDN[y] != null && series(i).IDN[+y - 1] != null,
-      ),
-    )
-    .at(-1)!;
-  const at = (i: number, offset = 0) => pct(series(i).IDN[+year + offset]);
+  const period = t("Triwulan III 2026", "Q3 2026");
+  const growth = pct(5.47),
+    consumption = pct(5.04),
+    exportsGrowth = pct(4.59);
   const top = articles.world
     .filter((a, i, all) => all.findIndex((x) => x.host === a.host) === i)
     .slice(0, 4);
@@ -28,8 +24,8 @@ export default function Front({
     (a, i, all) => all.findIndex((x) => x.host === a.host) === i,
   );
   const headline = t(
-    `Ekonomi RI Tumbuh ${at(0)}, Bagaimana dengan Belanja Rumah Tangga?`,
-    `Indonesia’s Economy Grew ${at(0)}. Did Household Spending Keep Up?`,
+    `Ekonomi RI Tumbuh ${growth}, Bagaimana dengan Belanja Rumah Tangga?`,
+    `Indonesia’s Economy Grew ${growth}. Did Household Spending Keep Up?`,
   );
   const read = () => story.current?.showModal();
   return (
@@ -41,7 +37,7 @@ export default function Front({
           const diff = value - rows.at(-2)![1];
           return (
             <button title={label} onClick={() => pick(i)} key={code}>
-              {name} <b>{pct(value)}</b>
+              {name} {label} <b>{pct(value)}</b>
               <span
                 className={diff < 0 ? "down" : "up"}
                 aria-label={diff < 0 ? t("Turun", "Down") : t("Naik", "Up")}
@@ -57,15 +53,15 @@ export default function Front({
           <article>
             <div className="lead">
               <small>
-                {t("Ekonomi", "Economics")} / {year}
+                {t("Ekonomi", "Economics")} / {period}
               </small>
               <h1>
                 <button onClick={read}>{headline}</button>
               </h1>
               <p>
                 {t(
-                  `Konsumsi tumbuh ${at(3)}, dibandingkan dengan ${at(3, -1)} setahun sebelumnya. Ekspor naik ${at(5)}.`,
-                  `Household spending rose ${at(3)}, compared with ${at(3, -1)} a year earlier. Exports grew ${at(5)}.`,
+                  `Belanja rumah tangga tumbuh ${consumption} dibandingkan triwulan yang sama tahun lalu. Investasi naik ${pct(6.06)} dan ekspor naik ${exportsGrowth}.`,
+                  `Household spending rose ${consumption} from a year earlier. Investment grew ${pct(6.06)} and exports rose ${exportsGrowth}.`,
                 )}
               </p>
               <button className="read" onClick={read}>
@@ -87,8 +83,8 @@ export default function Front({
               <small>{t("Harga konsumen", "Consumer prices")}</small>
               <button onClick={() => pick(1)}>
                 {t(
-                  `Inflasi Indonesia ${at(1)} pada ${year}. Bandingkan dengan negara tetangga`,
-                  `Indonesia’s inflation hit ${at(1)} in ${year}. How does the region compare?`,
+                  `Inflasi tahunan turun ke 3,01% pada November 2026. Lihat tren jangka panjang`,
+                  `Annual inflation eased to 3.01% in November 2026. Explore the long-term trend`,
                 )}
               </button>
             </div>
@@ -107,8 +103,8 @@ export default function Front({
               <small>{t("Perdagangan", "Trade")}</small>
               <button onClick={() => pick(5)}>
                 {t(
-                  `Ekspor tumbuh ${at(5)}. Telusuri perubahannya sejak 2000`,
-                  `Exports grew ${at(5)}. Track what has changed since 2000`,
+                  `Ekspor tumbuh ${exportsGrowth}. Telusuri perubahannya sejak 2000`,
+                  `Exports grew ${exportsGrowth}. Track what has changed since 2000`,
                 )}
               </button>
             </div>
@@ -137,17 +133,13 @@ export default function Front({
           ×
         </button>
         <small>
-          {t("Ekonomi", "Economics")} / {year}
+          {t("Ekonomi", "Economics")} / {period}
         </small>
         <h2>{headline}</h2>
         <p>
           {t(
-            `PDB riil Indonesia tumbuh ${at(0)} pada ${year}, setelah tumbuh ${at(0, -1)} setahun sebelumnya. Konsumsi rumah tangga dan lembaga nonprofit tumbuh ${at(3)}. Selisih kedua laju pertumbuhan itu sebesar ${Math.abs(
-              series(0).IDN[year] - series(3).IDN[year],
-            )
-              .toFixed(2)
-              .replace(".", ",")} poin persentase.`,
-            `Indonesia’s real GDP grew ${at(0)} in ${year}, following growth of ${at(0, -1)} a year earlier. Household and nonprofit consumption grew ${at(3)}, a gap of ${Math.abs(series(0).IDN[year] - series(3).IDN[year]).toFixed(2)} percentage points.`,
+            `Pertumbuhan ekonomi naik dari 5,29% pada triwulan II ke 5,47% pada triwulan III 2026. Keduanya dibandingkan periode yang sama tahun lalu. Pertumbuhan belanja rumah tangga tertinggal 0,43 poin persentase dari pertumbuhan PDB pada triwulan III.`,
+            `GDP growth climbed from 5.29% in Q2 to 5.47% in Q3 2026, both measured against the same quarter a year earlier. Household spending growth trailed GDP growth by 0.43 percentage points in Q3.`,
           )}
         </p>
         <h3>{t("Apa yang dibeli keluarga?", "What do families buy?")}</h3>
@@ -165,8 +157,8 @@ export default function Front({
         </h3>
         <p>
           {t(
-            `Ekspor tumbuh ${at(5)} dan investasi tetap tumbuh ${at(4)}. Untuk menghitung sumbangan keduanya terhadap pertumbuhan, kita perlu tahu porsi masing-masing dalam PDB. Nilai impor juga harus dikurangi agar barang buatan luar negeri tidak ikut dihitung sebagai produksi Indonesia.`,
-            `Exports grew ${at(5)} and fixed investment rose ${at(4)}. Their contributions to growth depend on their shares of GDP. Imports must also be deducted to exclude goods produced elsewhere.`,
+            `Ekspor tumbuh ${exportsGrowth} dan investasi tetap tumbuh ${pct(6.06)}. Untuk menghitung sumbangan keduanya terhadap pertumbuhan, kita perlu tahu porsi masing-masing dalam PDB. Nilai impor juga harus dikurangi agar barang buatan luar negeri tidak ikut dihitung sebagai produksi Indonesia.`,
+            `Exports grew ${exportsGrowth} and fixed investment rose ${pct(6.06)}. Their contributions to growth depend on their shares of GDP. Imports must also be deducted to exclude goods produced elsewhere.`,
           )}
         </p>
         <p>
@@ -175,8 +167,12 @@ export default function Front({
             "Real wages and income distribution would help show which households benefitted from growth.",
           )}
         </p>
-        <a href={source(0)} target="_blank" rel="noreferrer">
-          World Bank · WDI ↗
+        <a
+          href="https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2824126.aspx"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Bank Indonesia · {period} ↗
         </a>
         <br />
         <button
@@ -186,7 +182,7 @@ export default function Front({
             pick(3);
           }}
         >
-          {t("Lihat data konsumsi", "Explore spending data")} →
+          {t("Tren tahunan Bank Dunia", "World Bank annual trends")} →
         </button>
       </dialog>
     </>

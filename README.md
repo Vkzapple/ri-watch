@@ -75,3 +75,5 @@ python -m unittest discover -s pulse
 ```
 
 Tes API memerlukan Go 1.27. [Tes integrasi](.github/workflows/database.yml) menjalankan Compose, mengimpor edisi yang sama dua kali dan memeriksa respons API. Untuk koreksi data, sertakan indikator, negara, tahun, dan tautan sumber di [Issues](https://github.com/Vkzapple/ri-watch/issues). Laporan kerentanan mengikuti [panduan keamanan](SECURITY.md).
+
+Sumber ekonomi 2026 untuk halaman utama mencakup [PDB triwulan III](https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2824126.aspx) dan [inflasi November](https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826226.aspx). Grafik perbandingan antarnegara memakai tahun penuh yang tersedia dari Bank Dunia.
