@@ -49,7 +49,7 @@ export function Press({
       </div>
       <div className="filters">
         <div className="tools desks">
-          {(["world", "policy", "tempo", "official"] as const).map((k) => (
+          {(["world", "policy", "official"] as const).map((k) => (
             <button
               key={k}
               aria-pressed={desk === k}
@@ -61,11 +61,9 @@ export function Press({
             >
               {k === "world"
                 ? t("Media asing", "World press")
-                : k === "tempo"
-                  ? "Tempo"
-                  : k === "official"
-                    ? t("Rilis resmi", "Official releases")
-                    : t("Politik Indonesia", "Indonesian politics")}
+                : k === "official"
+                  ? t("Rilis resmi", "Official releases")
+                  : t("Politik Indonesia", "Indonesian politics")}
             </button>
           ))}
         </div>

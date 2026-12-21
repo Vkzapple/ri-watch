@@ -41,9 +41,6 @@ export const source = (i: number) =>
 export const articles = {
   world: raw.world,
   policy: raw.policy,
-  tempo: raw.policy.filter(
-    (a) => a.host === "tempo.co" || a.host.endsWith(".tempo.co"),
-  ),
   official: raw.policy.filter((a) => a.host.endsWith(".go.id")),
 };
 export type Article = (typeof raw.world)[number];
