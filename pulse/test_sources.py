@@ -25,3 +25,11 @@ class SourceTests(unittest.TestCase):
     def test_empty_release(self, _):
         with self.assertRaises(ValueError):
             indicator("NY.GDP.MKTP.KD.ZG")
+
+    def test_publisher_limit_includes_subdomains(self):
+        from press import select
+        rows = [dict(title=str(i), url=str(i), date="2026-12-20",
+                     host=f"{i}.tempo.co") for i in range(7)]
+        rows.append(dict(rows[0], title="Other", url="other", host="setneg.go.id"))
+        self.assertEqual(len(select(rows, domestic=True)), 5)
+        self.assertEqual(len(select(rows, domestic=False)), 8)

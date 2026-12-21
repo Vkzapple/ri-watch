@@ -1,5 +1,6 @@
 """Keep article metadata only. Never fetch a URL supplied by a feed."""
 import re
+from collections import Counter
 import xml.etree.ElementTree as ET
 from datetime import timezone
 from email.utils import parsedate_to_datetime
@@ -12,7 +13,7 @@ FOREIGN = ("reuters.com bloomberg.com cnbc.com economist.com ft.com bbc.com "
            "nikkei.com theguardian.com abc.net.au apnews.com dw.com "
            "theedgemalaysia.com businesstimes.com.sg thediplomat.com "
            "asia.nikkei.com yahoo.com investing.com trtworld.com").split()
-LOCAL = "antaranews.com kompas.com tempo.co detik.com tirto.id cnbcindonesia.com bisnis.com kontan.co.id katadata.co.id kompas.id cnnindonesia.com liputan6.com mediaindonesia.com republika.co.id kumparan.com tvonenews.com hukumonline.com ddtc.co.id kemenkeu.go.id dpr.go.id komdigi.go.id pajak.go.id mahkamahagung.go.id ombudsman.go.id".split()
+LOCAL = "antaranews.com kompas.com tempo.co detik.com tirto.id cnbcindonesia.com bisnis.com kontan.co.id katadata.co.id kompas.id cnnindonesia.com liputan6.com mediaindonesia.com republika.co.id kumparan.com tvonenews.com hukumonline.com ddtc.co.id kemenkeu.go.id dpr.go.id komdigi.go.id pajak.go.id mahkamahagung.go.id ombudsman.go.id setneg.go.id".split()
 
 
 def parse(body, domains):
@@ -38,18 +39,56 @@ def parse(body, domains):
         yield dict(title=title, outlet=name, host=host, url=url, date=stamp.isoformat())
 
 
-def headlines(international):
-    query, locale, domains = (
-        ("Indonesia (economy OR policy OR Prabowo OR trade OR government OR rupiah)", "en-US", FOREIGN)
-        if international else
-        ("DPR OR APBN OR kebijakan OR subsidi OR pajak", "id-ID", LOCAL))
+def search(query, locale, domains):
     lang, region = locale.split("-")
     url = (f"https://news.google.com/rss/search?q={quote(query + ' when:14d')}"
-           f"&hl={locale if international else lang}&gl={region}&ceid={region}:{lang}")
-    items = sorted(parse(download(url), domains), key=lambda row: row["date"], reverse=True)
-    unique = {}
-    for item in items:
-        unique.setdefault(item["title"].casefold(), item)
-    if len(unique) < 3:
-        raise ValueError(f"Too few headlines for {locale}: {len(unique)}")
-    return list(unique.values())[:24]
+           f"&hl={locale if lang == 'en' else lang}&gl={region}&ceid={region}:{lang}")
+    return list(parse(download(url), domains))
+
+
+def select(rows, domestic):
+    chosen = []
+    counts = Counter()
+    seen = set()
+    links = set()
+    for row in sorted(rows, key=lambda r: r["date"], reverse=True):
+        host = row["host"]
+        publisher = next((d for d in LOCAL if host == d or host.endswith("." + d)), host)
+        title = row["title"].casefold()
+        if title in seen or row["url"] in links:
+            continue
+        if domestic and counts[publisher] >= 4:
+            continue
+        counts[publisher] += 1
+        seen.add(title)
+        links.add(row["url"])
+        chosen.append(row)
+        if len(chosen) == 24:
+            break
+    return chosen
+
+
+def headlines(international):
+    if international:
+        rows = search("Indonesia (economy OR policy OR Prabowo OR trade OR government OR rupiah)",
+                      "en-US", FOREIGN)
+    else:
+        rows = search("DPR OR APBN OR kebijakan OR subsidi OR pajak", "id-ID", LOCAL)
+        # Search both editorial coverage and official responses without scoring tone.
+        for query, domains in [
+            ("site:tempo.co Prabowo", ["tempo.co"]),
+            ("Prabowo (kebijakan OR anggaran OR pemerintah OR MBG)", LOCAL),
+            ("site:setneg.go.id Prabowo", ["setneg.go.id"]),
+        ]:
+            try:
+                extra = search(query, "id-ID", domains)
+                if domains == ["tempo.co"]:
+                    extra = [r for r in extra if re.search(
+                        r"\b(Prabowo|Presiden|MBG|Kabinet)\b", r["title"], re.I)]
+                rows.extend(extra)
+            except (OSError, ET.ParseError, ValueError, TypeError):
+                print(f"Supplement unavailable: {query}")
+    result = select(rows, domestic=not international)
+    if len(result) < 3:
+        raise ValueError("Too few headlines")
+    return result

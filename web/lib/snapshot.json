@@ -872,6 +872,13 @@
   },
   "policy": [
     {
+      "date": "2026-12-21T05:00:00+00:00",
+      "host": "news.ddtc.co.id",
+      "outlet": "DDTCNews",
+      "title": "Dari Pajak, Pembayaran Bunga Utang 2027 Naik 11,7% Jadi Rp650,31 T",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQkQzRGFXdVJ4RGVyYUtLdlFHVXhiQlVoR3hTVkVGaFpYY0R5V29NQkNfdHBvWEU0M1hFa3YwN0MyVDJDZkVqdWF2WFBsYUFPb0lZcTFrY1ZfdFphUVh4Y2FxSFRYVUo5SEtaamNpOGl5b0ZzWGE0OEJYUThWbzRsclBhNFdIZ2dLRjVpUzFaTHJyVXBicXR4cE1XOTNYMERCeWNEM1lUQmtuZG1idWxF?oc=5"
+    },
+    {
       "date": "2026-12-21T04:00:00+00:00",
       "host": "news.ddtc.co.id",
       "outlet": "DDTCNews",
@@ -893,25 +900,18 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc2hKcDlaZkxwZ0k5YVRXbjFybE5JMVdBbFFPaW1FbWdXUVYyNHR3MnkzN0lWUVdpb3FiUWxVQVhTWnNPbWkwRzBYQ3ZvUWt6U2xKM0pWSktJNGZrWXhIUWNIekVKYTFRTkhNWVBHYWVESUN2dG8tN3FBckJSMmZYQUh0anZYSlY0d01GX1Q1SjFFQlVGY21Hd2VoaDByU3Ixb2xtaDFRSGJhSldtZzBnU0JGNURUeDVR?oc=5"
     },
     {
-      "date": "2026-12-20T08:30:00+00:00",
-      "host": "news.ddtc.co.id",
-      "outlet": "DDTCNews",
-      "title": "Optimalkan Pemungutan Pajak pada Tahun Depan, Begini Strategi DJP",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbEZqY1RDX1Rqc3h1dGhhOHlpbG9UZUNfX0EzZEdndmt4V1RrTjlTQUxYNV9FZWg0anZqUUhRamdDcndQUmVEb0R3ZldibF93WGV6SGFNT2M4NXpIcmlpQjkwZjdhMG9IWmdlU21IcVA3ZHc5aWNLZXFUalBqSkZyeV9fOV9xR1FqU0dpZWpxSnVfajlrUmI5ck4tenVkOTFsY080ZEJoUlZETXdKOERsZGJ3?oc=5"
+      "date": "2026-12-21T00:14:45+00:00",
+      "host": "setneg.go.id",
+      "outlet": "Kementerian Sekretariat Negara",
+      "title": "Rapat di Hambalang, Presiden Prabowo Pastikan Kesiapan Pasokan Energi Jelang Natal dan Tahun Baru",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVnRmeUdaeWNNZm1PWF9QSmJLYnlyaG5hcENhY3FTVmtUc1VfdUZjZDFPNDZ3ZHY1cElzQTBSUExoWkVwcUFCVUk4V3VXUmNDNnpQTE1TM1FvdjlTc2tDSWRYZzhEbDFjMjRrNzkzcG1MN25xS0x0MkEzMVNzYjFSRFJrZ2hXMlRTNDNwM0FjSGtzZTZJbG5JM05jUEZoMV9NUERZZ28xcE1VUVA2LVo5SDdmN0ZobWN1eVhjN29BWmFIN3hycElr?oc=5"
     },
     {
-      "date": "2026-12-20T05:30:00+00:00",
-      "host": "news.ddtc.co.id",
-      "outlet": "DDTCNews",
-      "title": "Rupiah Melemah, Belanja Subsidi dan Kompensasi Bengkak Jadi Rp475,3 T",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTzdneFlpaW1BMWREZUNxUHVJX29yZWUyeDZkcEhPQ1BDamFzTElxRkpjbkZzWUJzVVJIZU5VcHMxSk5pQTAwdHJKSzNHdFUzSmZaNVY4eEFZSDZ6aTdnd2Y5WjNyNEtvNmY0ZGptOVdPSGlFaWVlU2h5WnZKNF9WN2lpQjZqUXFXRGFoZTdrbTVyRVVtVUNkd0NQV2g5c0Z5Ti1tdEVGMnFLMXRiRHRwMW1zSGM0dw?oc=5"
-    },
-    {
-      "date": "2026-12-20T04:00:00+00:00",
-      "host": "news.ddtc.co.id",
-      "outlet": "DDTCNews",
-      "title": "Potret Setoran PPh Orang Pribadi Berdasarkan Lapisan Tarif",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT3RveW92dmpQS0Z4NWM4MEVrVUJoeFhITVRRRHBkYWMtVmp3b2dlenJ2T3hhUjcwYTRQVEY3WllOaDVRSW1nektHNE1kbEUtVVU5UUJUWnM0cWtBNDVxb0hoOXZ6LTRfckpmXy1URTJVb0U3N1FkNWJCekRaR2psck9HaEhhVWV5ZUd3UDJCUGF0cW1qWlJqWGpta0I3S3RjUUFDd3JFN3ZDV0xG?oc=5"
+      "date": "2026-12-20T11:12:17+00:00",
+      "host": "www.antaranews.com",
+      "outlet": "ANTARA News",
+      "title": "Hoaks! Prabowo disebut siap hentikan program MBG",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNnBvQ0UxdVg2Q1FnaGRtOUdHZUVnbTRsNjhZX1J3WGFHUDFJQ0RONjFmLVN6Ry1haUEtaHZZemJMVXFtTkVhanFndmN5SnFvQ3N4TUxfaGdXd2Z2STdiNm9oTDJoRG85NkZ5U2MtZ1N6M3dxZ0xlUDlwS0liSzE4TUg3ZlJKdkVqZUNSN3IxRjhDT2vSAZYBQVVfeXFMTk5EWV9CcGY3b0w0YUVhM191Qlh2WV9kMFhiTkJTVmVOVVQxb1hYV0FlOFlWUXZFeldkdEwzWXBLUEI5cGg1WDBUWXpaR0YxQmlLSGRDWjVGbUhpRjlvLTJSTlpiTVhzSHZ4U19mejRmTFczekMzaVlJbDF4YmtEejdBNjJMNkoyTGtLemtHdV9jd1hBb3hB?oc=5"
     },
     {
       "date": "2026-12-20T03:37:17+00:00",
@@ -921,11 +921,46 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUEY4OTlsdG9aLXdqWE1IcFUzdzZ3b19sQnZJaHpyMExSODM1WlpVb3lrZG1HTDJEWlJXclg4TlUxQ09FZ29fVUNEMV9udmhjWXZHdGNQcUkyOExiSjJka1RzbWdoYkJ6bm51TEtpalRKcXBXZTVPMmNwM2tmekZNcHlQUFBmajAyOVZNSWNtUVNIM2tYUkp6MmpxOE1taDd0cV9kQmhpMTlCc1NBTHhMZkJYY3FvenYzQVk3MkpCUWlVUm40?oc=5"
     },
     {
-      "date": "2026-12-19T06:00:00+00:00",
-      "host": "news.ddtc.co.id",
-      "outlet": "DDTCNews",
-      "title": "Dukung Penagihan Pajak, Ditjen AHU Blokir 300 Akses SABH",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcURrU1VmbFA2Ym01Ujc5bjZaNDF4SVdieTVnaHNyMjBxQW9vNzZ5Q1lib0cweGNPenl4LXBSUVVMSUV5bXFuVGhUVWxLUDZsM3lhclZKRktwSUc2aTVJLWZFTHQ1Zlg5dTlnZ29RSmdUT3JnLTlPamdLS1N1M3J0UTdVY001T29JUXQxYTJtZzJtYjg5eGFmUGNZT1VqVE9tajloajhn?oc=5"
+      "date": "2026-12-20T03:12:19+00:00",
+      "host": "setneg.go.id",
+      "outlet": "Kementerian Sekretariat Negara",
+      "title": "Panggil Sejumlah Tokoh, Presiden Prabowo Pastikan Persiapan Nataru Berjalan Optimal",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU21LWlVzekxyZS05NU94ZkszU25EVmxhbm1qeUJ2LUtZaFVQMzhlZmVWUE5BZDl1WElYdFZIZ1gyaU9WRDRPbXhCQVhEYmZqZW1hQ25UY3lOOUVhVkZDUzVJS2lhOVNlRHluT2pMRU4tc1JRZUp3NlkxUEc3LWlYWlZ4YVVlT0dXbGxLY3BoZ0RxQmZudzZtdGJCUnhEaDBrT1AwOTlIZnB0TmhRWFNMdEhpc3A?oc=5"
+    },
+    {
+      "date": "2026-12-20T03:06:35+00:00",
+      "host": "sulteng.antaranews.com",
+      "outlet": "ANTARA News Sulteng",
+      "title": "Prabowo tekankan keselamatan rakyat hadapi cuaca ekstrem jelang Nataru",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYUtncDI4NVF2Qi1vbEUwVUJfNk9YcEkxNGw0MVZnMG5PVEtNYmpyNmZtb011T01yM0V3SFBPTURRaTNRM3dpQ25aakpoQkxjdWJYZEs1OGNpWFVDa1F5U2cyUUNQTVM0MGxHbVJvZF8xWmtLZkt1bEIxYVN6OUprQ3BLZ19QTlVkdG1IQjA0T1FGek5admNLRFZyRlNrSmUxcklibU1sUGNBcG1VdU1YVEhuRUhEQQ?oc=5"
+    },
+    {
+      "date": "2026-12-19T16:02:00+00:00",
+      "host": "www.komdigi.go.id",
+      "outlet": "Kementerian Komunikasi dan Digital",
+      "title": "[HOAKS] Presiden Prabowo Menyatakan Siap Menghentikan Program MBG",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeHQ2TjdkckI2QVAzei01TmhqM05mQ1pMOTJDMXE2eUtTUE9GZjkzR3ZZV295eVdkbndkcjJoMVBjWHcxRTdFa3lRdEVjaWExZGoxREdiUHlwODRCd2xwQXZLQTQ3eHJRemhKZnNjc0xMMkQ1cVl2OXJtSlRuRkxYbVpHek9pOUEtVFZfX0c2OVVfNFI2MXdqeFRZYldtZGJrNl9LQ19idnVZTzFzRmhmU05ubHczaGc?oc=5"
+    },
+    {
+      "date": "2026-12-19T13:00:00+00:00",
+      "host": "www.tempo.co",
+      "outlet": "Tempo.co",
+      "title": "Ke Mana Arah Janji Prabowo untuk Papua?",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNGhvOGFvU1hKOVBhTzhZSEk3ZS1ZWUxpRW5NVUhMNmFkbEdmSnI4eXRVXzg0dURDVXlwWGZHNHRlQll2bE15X1V0OGxlMGpVbVk3cjNIOUx4WXFQNWZXQkFJSC1UVVRNTzFTd1VoZ19OVFBZWV9ocGJfSEVtQmY2MTB3?oc=5"
+    },
+    {
+      "date": "2026-12-19T12:55:00+00:00",
+      "host": "www.tempo.co",
+      "outlet": "Tempo.co",
+      "title": "Sudaryono Bicara Dugaan Sabotase MBG",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTMHU0VS1Uc2ZDczdKRmF6bEo5SnktZWNtbDZnX0NlSjBwdU0wZlZQWXBxRlNIZnVoR1N5Y0Y4NzhiUFhOWGJSZGtjOHpLTUxQWDZaMW9FY1liZUpQeFpIalJuSGd3WVJxUFhJdmhWaUlYMVRfcFh4NTljN0hvUQ?oc=5"
+    },
+    {
+      "date": "2026-12-19T07:15:18+00:00",
+      "host": "news.detik.com",
+      "outlet": "detikNews",
+      "title": "Andre Rosiade Kawal Perbaikan Jalan ke Kampus Unand, Prabowo Kucurkan Rp 42,8 M",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYU8walFQVFNKWTZKLWk0eGlNX3ZST3QzMWZNSFpjZnZpdFA5RGJxWk5xSDQ1a3NCMDhzWUJld2dBVUI1SW5ldFlOOElGRGkwT2dUWmEyM21lbXNzREh4OTVROTVBdU9tdGh4VnA4ZkN6VHNSdGEycVAyVUhKSThwa0R0dnJuNnFYZW95N0tCM2t4UUdDOHBQQkVXbXpNbHpTSGVpQ28xYzBFbHplUjVPUnRmOXhmczJZTWfSAb8BQVVfeXFMT0RoQUN3dHZBekR5T2UzT19icFVoUEdUQUR4SnZ1Z1FsZlhMbGpfSVpSZXNfZGg3TDVrTmJrSVd2algxdEdVcDFnRm9YZnIwbWk3aVF1UzQwbG1WMkliQnd4d21QS1U1Qy1EaGpMVTJZOG9aNllHOGFkVUpQaWRHdzlHRHZDZ1VrUE5HQ3dodng2UWpzVkYwWVlGUlJnekxfSlRfNEpqd3ZjUWtSSDFxYjBoSGx6NlEyZGduelpvUm8?oc=5"
     },
     {
       "date": "2026-12-18T16:02:00+00:00",
@@ -935,11 +970,60 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNjF6TE0xUTBZNmxacjJTS2t5OEZ3SDItWHdUMTlaR2toemtYd3U2MXNNTVlvdWljWnJ6aWVGVk9HU2MyLUVWVDMxc01FV0hGTHNPaDFhdThlcWhWSkU3V3RKVEpnN3A0dGlqQUVkdWZ3d3hNdGlFeXhZblIzcnBabU1UREo3Y1daaExsNV9qOUtYdUkyTTBnT19pMVBVNk1kbG9IMUZDVXpiQnJ3cXp5Mg?oc=5"
     },
     {
+      "date": "2026-12-18T13:15:39+00:00",
+      "host": "kl.antaranews.com",
+      "outlet": "ANTARA News",
+      "title": "Bakom: Prabowo perintahkan percepat pemulihan Sumatera dan Aceh",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRmp4SElwd0dGZlBSd3dpTEw3czNET3lJdElSbFY0a2w0VkRoM3oxSG9LZTl3NXlpQ0kxaWwyb0VleGxKR3dMUmJtTC1wVThkMFdYRTA4VVJlUEFJNW8tSmFlRmNuU3FMSE82T3dOT2tnejkyckM2ZXUwRms2Ujd4dWYwOF94OVFTSm8tWUcydHBTWWF0LUQtaUVQSW96Q281Q2F3?oc=5"
+    },
+    {
       "date": "2026-12-18T11:05:00+00:00",
       "host": "www.mahkamahagung.go.id",
       "outlet": "Mahkamah Agung",
       "title": "Mahkamah Agung Republik Indonesia",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOT2RvN0NFR29fYktmYnNhRnV3SUJpdk1uXzBXeVpPQVpsYS00dkNwb2IwVVA0aW8tMTQzNlVCNXVsNkNhNUpHY3lnR2ZPTDU0VjR2ZHUwdUpvYTgyR29yVTUyNl9xME5ZU0FDd2c5M28yNzlFTVgzSjJESl96QTdMRzZtLU8zLVEtOFZWV0EtQXFJckxHaU9rOXlYZmxKQkdKbXNBbExQVG1pV1E1YTZ2ZHFaNzdlZ080WWgzUWtla1cwb19HeXgxeUZORzN5TzNtUWdSNUVSZjJtSm10M1p1YVdMYTR2ZzllVkU4ZnBR?oc=5"
+    },
+    {
+      "date": "2026-12-18T11:00:00+00:00",
+      "host": "www.tempo.co",
+      "outlet": "Tempo.co",
+      "title": "Krisis Kepercayaan kepada Presiden",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42RzEzclFpVzZzSU9NTVhxd1J0SWU0M2t6VERDdEh2d1lKc3FiaWk0RFRVTURBQS1TWmQyRVMyc0xiNjJmMUF2NTFJVnJ5RWdHSmRMa2NQY1JXTVJqVXFkQzlCRlBQRFUtNWlhZG5Jb09pVmZNN055RQ?oc=5"
+    },
+    {
+      "date": "2026-12-18T09:48:00+00:00",
+      "host": "www.kompas.com",
+      "outlet": "Kompas.com",
+      "title": "[HOAKS] Prabowo Menyatakan Siap Menghentikan Program MBG",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTkpEVUU1WDdkN1NTc3UwaHg4eUNiM2ZETkNyOXZodHNLX0U2WW1FWkNLcDlPaHFKTGpacy1ocFZtd3JnclFFMzFHMnByY0hPNV9HdVBvcE9PampwRkhTWHBPdi1lVXRYQjgteDhzU0JUcl8za0E2UGZqamRuRTdFX3NUVHQ3MHNyX0E4SDFIUzY5cGgtcy1YY3FSUE9XcExIOW9oS2ZPQWkwQXZnVTRsMGhUbGtoaVhyN3lnQndJbw?oc=5"
+    },
+    {
+      "date": "2026-12-18T09:36:00+00:00",
+      "host": "www.tempo.co",
+      "outlet": "Tempo.co",
+      "title": "Apa Hasil Kunjungan Prabowo ke Miami?",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yb3ZJeGRsdXItblZRZEEwMnZ6MV8yTExaLXktUlBiOXdOZHR0amN2XzlKQkdTMElja3BYM1ppLXNWQUplN1c0eUdmN1FLOTJnU1IyUUJkLUdLZUZULXQyamp6aEd5anlxNlJZTlpnZ2xlMHl2RlE3T3I1YXZUR2M?oc=5"
+    },
+    {
+      "date": "2026-12-18T08:00:00+00:00",
+      "host": "setneg.go.id",
+      "outlet": "Kementerian Sekretariat Negara",
+      "title": "Menilik Kesiapan Ibu Kota Nusantara, Komisi XIII DPR RI Kunjungi Berbagai Fasilitas Kesekretariatan Negara",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObmZEYmplSzBJRnMzNEJyZFVHUGxFaHVNcU1HMVJpbC02RjQtdkNxcm1UeUl2S0FVUGl4a0ZGVUZNQkQxRkprc2RCUWJxbWZnczE3em5tbWkwWEZ3VUtCeXA0alA2RmpsVkVMeW1wNl9ZZTVTZTc5NHVhOUdIZWRhMi1yOVFvYXZRSjRaVS1VTXZxV2kyLWFWaHBudE9uWXMtMUczaEZZMU9rTDY1QnVyTzhMUTZ6X09XbHpZM29SMjRQSDlxcTBKS3RnRG9zeHo5Mm9J?oc=5"
+    },
+    {
+      "date": "2026-12-18T08:00:00+00:00",
+      "host": "setneg.go.id",
+      "outlet": "Kementerian Sekretariat Negara",
+      "title": "Kemensetneg Paparkan Kesiapan Dukungan Kesekretariatan Negara di IKN Dalam Kunjungan Kerja Masa Reses Komisi XIII DPR RI",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQnBzVlZOSE00TlFRUC04aVZMM2RYaDJpTnlXRjBETzZtTVBlbUJXWFVZWGdELWdTazViMC04ZFVTS0pFalA1QkRqX2c3NXMzbUZUY2oyeC1wSjlIYWQ4TTJfQ28zd3VhazZJVjItdHBXNFJicVNlMWZMM0Y3WFJ5LVhnNWJNWU1hd3pTODFnMVViYzBPOGxTRWxDWDNoTDFuc3N6MlVrRFRpQzdvRlNzcU0wUzFEMHFkQVFRM1JjSkdrd1lFSlllcnVEWDVlMGU3NlM5dTk3dTlOLVF4TGQwOE1rbEtLRFU?oc=5"
+    },
+    {
+      "date": "2026-12-18T07:31:36+00:00",
+      "host": "sultra.antaranews.com",
+      "outlet": "ANTARA News Sultra",
+      "title": "Mensesneg: Prabowo kembali ke Indonesia hari ini dari AS",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeUlBRXdtN0JkWVVkNlVrOTRsb0ppbFhfQ3UweXJ0TG93MDBXa2xVZmpiYWNVbjRtck03UzFCcHF4eUNRS3hQcmtsbGZoRkN4UUJlQUJmWW9mcTREZ0cwTGExaFFHQ2JucVptbDBINXFBNjVDaUQ5MUJrcElZWldkRHB3S1I4ZFNfN3I1RF94YmZPdFBWc3ljMFgxdlNMUjEt?oc=5"
     },
     {
       "date": "2026-12-18T01:33:00+00:00",
@@ -954,90 +1038,6 @@
       "outlet": "Hukumonline",
       "title": "Utak-Atik Beban Pajak Perusahaan dengan Firm Splitting",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb0pDSlR4SENqcWdSdmpQWGluOHlkTjRnUGx5WDBuTVZoOTQxVG5pUXhJeElrdzZaTVN0QXhxUldwUkx6M3JxZjktZkcyTXJTRTRVNk9mWklRZmRWbm9tSmFIZXNicXNlc2ExV3g0OUFVWkQ4UFJ1UHJvWkJwYW9BQU9ueGR2VUhtR2kzcGlHZkFtMnVtUnVJV1J6SUJ2eXc5MDZuU3RmbHF4bVp4SW1aMW54Mm0zUQ?oc=5"
-    },
-    {
-      "date": "2026-12-17T11:25:55+00:00",
-      "host": "news.detik.com",
-      "outlet": "detikNews",
-      "title": "Wacana Kursi DPR Bertambah Jadi 662, Ini 2 Skema Pengisiannya",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbFVqeDhFYzBNRElDR0V1RFdYYUJHOEpIZFhRV2JHb2hocHNJd2pKZG15UmZYVEpPVEVsaVRCZ2FlZFRVaXV6YnB5OE1ZZ0lyZzVSZ2VuSFBQTXVEUUNUTlViUkI5Y0ZRVEtteDNwQm1YMlRCYWtwSF8yalpIVUhQV0thUy04VE42cVk3d1ZLM0l2RUNUVW5MbTZzNS1kdFNucUHSAacBQVVfeXFMUEhYTk1GVVc1TlEwUnhRQm4tVDVxaVZ4RW5CdjF3bHBaUHRQTUVzOUR6MzB3VUkxQy1FcUtPSTBwNDgzSE9rMlVCbUJ3d3RMTk1UaXdILVNueFo5TnFZWFNIZlVsc3c0UVEyMGtIRVFIaTZPRkFveXlocVc1cUFLQUctOVQwcEFVWHc5d3o0SFJMRlJLUllaSkt2SWRVaGtmT3QxWG8teVk?oc=5"
-    },
-    {
-      "date": "2026-12-17T09:30:00+00:00",
-      "host": "news.ddtc.co.id",
-      "outlet": "DDTCNews",
-      "title": "Ada Audit Restitusi Pajak di UU APBN 2027, Ini Penjelasan DJP",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWG9xZFlUMVRJLVJPWUVrLWVVY2JSX1Zoc19WU2VOZ3JSOFVfTXVYY2FsQno5MXFrM3RHR0dFSllfdWRDUWxEb0Y5QWJpTC15cUYxSFJpeG9Gc2owdnlQSGd5OHREWnJwS0I4WDRWR1BDeFFhOHpiWDVTd2RVaUJwU2g1eUpTNF9Oek1Nay0xRHRaWkt0eGQtems5TmF4cnZoY2hXOS1zREZPVmpW?oc=5"
-    },
-    {
-      "date": "2026-12-17T09:00:00+00:00",
-      "host": "news.ddtc.co.id",
-      "outlet": "DDTCNews",
-      "title": "Hapus Bukti Potong, Puluhan Ribu WP Sudah Betulkan SPT Tahunan",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQVZSQXdCTHhTQmpYTC14ZUpJSGp4WEZnVDBhN1ZWVjNzRmpPMWJZd2tsWXZXbVR2ZDdxaXhRX0UwSEFxVGJfT2JXekdzYW9sRWxDbF9FNXRzSzhzenBfSGlwcG5hanN5MW5oY01EUjNqTnVqYlhmQnhkdmtOUDhoS0dXMnhGSldvV3hvT2UzV3BOSk8tTXZoZUZraDRUXzQxMzdzVDZGTGFTYTZ4Ync?oc=5"
-    },
-    {
-      "date": "2026-12-17T08:30:00+00:00",
-      "host": "news.ddtc.co.id",
-      "outlet": "DDTCNews",
-      "title": "Restitusi Pajak Tembus Rp252,6 Triliun, Naik 14,98% dalam 2 Pekan",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUHBKS2Q0T3lyZGs5aDZTTk5rVkJ5R3Z0V2xhODhuWktGMFNjeldFdnUxaTlVVHZOUGVBNzBsMkdkcFBvY2RONWxjZFNmbGhaaTBOcWkxWjFub0JfQXVmWFFoUDJNZFZLZmwxLWgxUEYtZ2xXdEtxdzVLWHBjakx1T0NLMFl4NDNvSWRKOHVVR0g1R1N0RGVqRkR5LUV0aGNoQjlBMS0wRE90dU1tU2c?oc=5"
-    },
-    {
-      "date": "2026-12-17T08:00:00+00:00",
-      "host": "mediakeuangan.kemenkeu.go.id",
-      "outlet": "Kementerian Keuangan",
-      "title": "Dari Kelok Menuju Peluang, Potret Investasi APBN di Sitinjau Lauik",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTDB3amN3SXJOc0duclBza1pIQU14azRGMXF0V2lZejBkSXhpek1HdWRqbmR6MnJFWDd2ME5fRGdwUk51Q1hmTUNGV1kzWTg2Z2R5TjdDb1Q5eHpQVnY3UUtVVU1BVmhJTUkyXy1aYTZhZU5yR0dPY0U5UGJrSklSaVBWV29CODNlTHM5VTRSTXJXRElVeXBHRnhEY3RvX2xBcm9EMHlTYlc4cFpxVlBaTURHZUJKdw?oc=5"
-    },
-    {
-      "date": "2026-12-17T06:22:22+00:00",
-      "host": "www.hukumonline.com",
-      "outlet": "Hukumonline",
-      "title": "RUU Pelaksanaan Pidana Mati Resmi Jadi UU, DPR Klaim Indonesia Abolisionis De Facto",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOc202WmNHeFIzVG9ISVRIYXc5T3FwNXRadjNFS3ZhRncyNUZLNzEwVGlsUDFMR3FlUUxDOGJ1MVQ5R1V6YjhwYVlNQ2RjWTI4UzRwMENtYzhwY1R5OFIxNGxzcnBkOWh5RzJIZjJMbkJRNU1ZZmYxcUVrOTBCdHpMc1NfRGJnZ0hyMW9JUjYwazROakVULVl4SUVEVGt0ZTVuc0FkY3FjN0F6cUU3N0Nyc0xzb2Z5RXh1eS15SzZCWUo2WmZJMWQ2RkQyUkVkcklNYlFN?oc=5"
-    },
-    {
-      "date": "2026-12-17T03:48:04+00:00",
-      "host": "www.pajak.go.id",
-      "outlet": "Direktorat Jenderal Pajak",
-      "title": "PAJAK PENGHASILAN PASAL 21 ATAS PENGHASILAN YANG DITERIMA DAN/ATAU DIPEROLEH PESERTA PEMAGANGAN LULUSAN PERGURUAN TINGGI YANG DITANGGUNG PEMERINTAH TAHUN ANGGARAN 2026",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RZy0xU3lJdmhVZzJwaU9QMEtrNGVheGVwSWNxMUhyRUx2VjJiTkpKZF9scW13dEFibU85alBBdGJtVDZlTE85ZlhEM2NtMU5fLVZyaTVPcGRXUmFZLTE0UGQzU3VLSjdKVkpBNDNHNA?oc=5"
-    },
-    {
-      "date": "2026-12-17T03:43:03+00:00",
-      "host": "news.detik.com",
-      "outlet": "detikNews",
-      "title": "DPR Sahkan RUU Pidana Mati Jadi Undang-Undang",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLUdjNXJNU0dGTFdLVGhuUVNfMEJ6SEVvUzg4Q2VpeHFfcWdtMFhiTnZFdzlsTFZLVFRUNVdNVzVPZm81dEgyS0s1eEVjTzZvTl9BaXc3WXVRcTBvN2FjdkhnTW0ydnZmM1BrNXhxZzA3eWttZVNyaTAxRERDTXlWWG53T0M5QnlKUzJWZkNB0gGTAUFVX3lxTE02QTU5ZlZ5U2gxVDRBMGU3NklYZW9CUHdjV2NfcDl3MmRPMFc0UzQtMjNGaDJqNzhTd2hDSER3a19OcEg2VmRuTHExMHNwNEtSVHJwZEJJSDE0UFc1VE1scEdvUm9FeXNPcTR4aURhUTltN1RPbFB2S0Q0NTFUc2dlYmktQnN0c0hnRENNT0gtN3RLMA?oc=5"
-    },
-    {
-      "date": "2026-12-17T01:26:44+00:00",
-      "host": "www.hukumonline.com",
-      "outlet": "Hukumonline",
-      "title": "Pro dan Kontra Insentif Pajak dalam Restrukturisasi BUMN",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcVhJNmo5eUdKY2lMNkpwTHFIcmFoQVVlRHFJcERmdEZqbWhrSHIyN2JmeFhoOVVoVXBzMXFzVmwzTm5LXzFNZV9GQW55WUtqQkhFbndxOEdIVHU3c2pRaGlZZ2pOdkpYT0JvcVBld1pKRk1vYU5NS1htU1pLcHNkcDgxaWFOMmotMjF4LUNHNVF1VU85X1ZNa3NxNUd5REdWdHpwLTNNZzZvbGZyMUFVMXhzWE5iNE1Y?oc=5"
-    },
-    {
-      "date": "2026-12-16T09:45:00+00:00",
-      "host": "news.ddtc.co.id",
-      "outlet": "DDTCNews",
-      "title": "Pemerintah Terbitkan UU APBN 2027, Segini Target Perpajakannya",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzFab1FISjk1RHp6Y2lTLWpGSDgyOXRrSXpkQXdhZTJPTkhPTHF4STI0QmFrSEFLVE9QRWl2NkF4RmlOVkQ2QW5tMUpVdFR2YkFtczM0cUJzVVJ6OE1IQlQxT1FxVWlhc25hTDRKN0VvaVBsck5ObVd4cEVLV1V3WHpxNFZicWotWGdvRl92ZGROVlFDM1JpR1huVHloWnpuVDZwWE0zb0hPMXQtRHc?oc=5"
-    },
-    {
-      "date": "2026-12-16T07:25:00+00:00",
-      "host": "www.kemenkeu.go.id",
-      "outlet": "Kementerian Keuangan",
-      "title": "Menkeu Suahasil: APBN Kredibel Jaga Kepercayaan dan Buka Peluang Pertumbuhan Ekonomi",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUm5Fam1uSU5WX3B2bURtUl9rX1lGamk5SkxGUm45MWpBVzB5WkYwWlNPOUJteFpaV3ItaWs2RWpWN29UUjRUcERYUkpTYTdyWnkwZjRsTnpxR2kyT2Qzd2FBZVVVWGlDME5YdjlxLVE3Rmg0UFFkWFd4SjNJWnRHeGNYY1FTUnpySnNmSmZwQXV2Q0xuUlJGVTItbzF0dw?oc=5"
-    },
-    {
-      "date": "2026-12-16T06:00:00+00:00",
-      "host": "news.ddtc.co.id",
-      "outlet": "DDTCNews",
-      "title": "Meninjau Kembali Fasilitas Pajak bagi Pejabat Negara",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd1Rzcm5MN01RVDB6Y3VLYmpIQlV1V3hNdGsyUGhJUGVUY1RuQ3lvbmRoUl9STDRSc3FKYmgyUW1ldjQyTlVpZlVJNkxPVlpyejlXcERETzNveWNfSjRHbmJ3bDFvRjkweldpTEZSSWIzVTJHbndhRXdGNXlxcVBzLWlHSTFWcElmMzRBNEt0XzcyQ1BsU01XOVM1b2tNZw?oc=5"
     }
   ],
   "world": [
