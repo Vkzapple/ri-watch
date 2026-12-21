@@ -1,3 +1,4 @@
+import { Indicator } from "./Indicator";
 import Meals from "./Meals";
 import { useEffect, useState } from "react";
 import { useEdition } from "../lib/locale";
@@ -5,12 +6,19 @@ import { briefs, feeds, topics, Topic } from "../lib/watch";
 import { Headline } from "./Press";
 
 export default function Watch() {
-  const { t, en } = useEdition();
-  const [topic, set] = useState<Topic>("promises");
+  const { t, en, date } = useEdition();
+  const [topic, set] = useState<Topic>("poverty");
   const [limit, more] = useState(3);
   const sections = briefs(en);
   const current = sections[topic];
-  const rows = feeds[topic];
+  const items = feeds[topic];
+  const firstByHost = items.filter(
+    (item, i) => items.findIndex((x) => x.host === item.host) === i,
+  );
+  const rows = [
+    ...firstByHost,
+    ...items.filter((item) => !firstByHost.includes(item)),
+  ];
   useEffect(() => {
     const follow = () => {
       const key = topics.find((k) => location.hash === "#watch-" + k);
@@ -59,6 +67,22 @@ export default function Watch() {
             ))}
           </dl>
           <p>{current.notes}</p>
+          {topic === "poverty" && (
+            <div className="deciles">
+              <b>
+                {t(
+                  "Kalau desilnya salah, siapa yang rugi?",
+                  "Who loses out when a family is misclassified?",
+                )}
+              </b>
+              <p>
+                {t(
+                  "Bayangkan 100 keluarga diurutkan menurut kesejahteraan. Enam desil pertama selalu berisi 60 keluarga, berapa pun penghasilan mereka. Peringkat ini dipakai untuk menyasar bantuan. Keluarga yang keliru ditempatkan di desil atas bisa kehilangan akses. Ekonom CELIOS meminta penggunaan data ditunda sampai akurasinya diperiksa. BPS membantah memakai desil untuk menekan angka kemiskinan.",
+                  "Rank 100 families by welfare. The first six deciles always contain 60 families, regardless of income. These rankings guide aid. An incorrectly high rank could cost a family access to benefits. A CELIOS economist called for a pause pending accuracy checks. BPS denied using deciles to lower the poverty rate.",
+                )}
+              </p>
+            </div>
+          )}
           <div className="citations">
             {current.sources.map(([label, link]) => (
               <a key={link} href={link} target="_blank" rel="noreferrer">
@@ -68,7 +92,16 @@ export default function Watch() {
           </div>
         </div>
         <div>
-          <b>{t("Liputan terkait", "Related reporting")}</b>
+          <Indicator topic={topic} />
+          <div className="newsLabel">
+            <b>{t("Liputan terkait", "Related reporting")}</b>
+            {rows.length > 0 && (
+              <small>
+                {date(rows[0].date)} · {new Set(rows.map((r) => r.host)).size}{" "}
+                {t("domain", "domains")}
+              </small>
+            )}
+          </div>
           {rows.slice(0, limit).map((item) => (
             <Headline key={item.url} item={item} />
           ))}

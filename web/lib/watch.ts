@@ -1,9 +1,11 @@
 import snapshot from "./snapshot.json";
 import { articles, series, source } from "./data";
 
-export const feeds = { ...snapshot.watch, foreign: articles.world };
+export const { president, ...coverage } = snapshot.watch;
+export const feeds = { ...coverage, foreign: articles.world };
 export type Topic = keyof typeof feeds;
 export const topics: Topic[] = [
+  "poverty",
   "promises",
   "budget",
   "meals",
@@ -31,6 +33,55 @@ export function briefs(en: boolean): Record<Topic, Brief> {
   ];
   const outlets = new Set(articles.world.map((a) => a.host)).size;
   return {
+    poverty: {
+      label: t("Kemiskinan", "Poverty"),
+      period: t(
+        "Cek fakta · 9–12 September 2026",
+        "Fact check · 9–12 September 2026",
+      ),
+      headline: t(
+        "8,07% atau 64,1%? Siapa yang terhitung miskin di Indonesia?",
+        "8.07% or 64.1%? Who counts as poor in Indonesia?",
+      ),
+      stats: [
+        [t("BPS · Maret 2026", "BPS · March 2026"), t("8,07%", "8.07%")],
+        [
+          t("Perubahan sejak Maret 2025", "Change since March 2025"),
+          t("↓ 0,40 poin", "↓ 0.40 pp"),
+        ],
+        [
+          t("Bank Dunia · estimasi 2025", "World Bank · 2025 estimate"),
+          t("64,1%", "64.1%"),
+        ],
+      ],
+      notes: t(
+        "BPS menghitung kebutuhan dasar menurut wilayah. Pada Maret 2026, rata-rata garis kemiskinan nasional Rp669.235 per orang per bulan. Bank Dunia memakai ambang lebih tinggi untuk membandingkan negara berpendapatan menengah atas, setara US$8,30 per orang per hari menurut paritas daya beli. Membandingkan dua angka itu saja tidak membuktikan adanya rekayasa statistik di era Prabowo.",
+        "BPS prices basic needs by region. In March 2026, the national poverty line averaged Rp669,235 per person a month. The World Bank uses a higher benchmark for upper-middle-income economies, $8.30 per person a day at purchasing power parity. This comparison alone is no evidence of statistical manipulation under Prabowo.",
+      ),
+      sources: [
+        [
+          "BPS · 05/08/2026",
+          "https://www.bps.go.id/id/pressrelease/2026/08/05/2594/persentase-penduduk-miskin-maret-2026-turun-menjadi-8-07-persen-.html",
+        ],
+        [
+          "BPS × World Bank",
+          "https://www.worldbank.org/en/news/statement/2026/09/09/joint-statement-bps-wb-on-indonesia-poverty-figures",
+        ],
+        ["Kemensos", "https://cekbansos.kemensos.go.id/"],
+        [
+          t("CNN · Jawaban BPS", "CNN · BPS response"),
+          "https://www.cnnindonesia.com/ekonomi/20260908185904-532-1401641/bps-bersuara-soal-tuduhan-manipulasi-desil-demi-turunkan-kemiskinan",
+        ],
+        [
+          t("Tempo · Masalah data", "Tempo · Data issues"),
+          "https://www.tempo.co/ekonomi/bps-ungkap-polemik-desil-karena-data-belum-sesuai-2286760",
+        ],
+        [
+          t("Kritik CELIOS", "CELIOS critique"),
+          "https://www.bloombergtechnoz.com/detail-news/121312/ekonom-minta-dtsen-dihentikan-sementara-pastikan-akurasi",
+        ],
+      ],
+    },
     promises: {
       label: t("Janji & realisasi", "Pledges"),
       headline: t(

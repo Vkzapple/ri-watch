@@ -1,3 +1,4 @@
+import { Direction } from "./Indicator";
 import { useEffect, useRef, useState } from "react";
 import { useEdition } from "../lib/locale";
 import { spending, yearDays, yearTotal, reports } from "../lib/meals";
@@ -111,6 +112,16 @@ export default function Meals() {
         />
         <span className="spoken">{describe(index)}</span>
       </div>
+      {index > 0 && mode !== "total" && (
+        <div className="mealDelta">
+          <Direction
+            key={mode}
+            delta={spending[index][mode] - spending[index - 1][mode]}
+            unit={(v) => fmt(v, daily)}
+          />{" "}
+          {t("dibanding", "vs")} {month(index - 1)}
+        </div>
+      )}
       <div className="months">
         {spending.map((row, i) => (
           <button

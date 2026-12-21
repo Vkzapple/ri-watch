@@ -1,3 +1,4 @@
+import { Change } from "./Indicator";
 import dynamic from "next/dynamic";
 import { useEdition } from "../lib/locale";
 import { series, source } from "../lib/data";
@@ -49,6 +50,19 @@ export default function Explorer({
             ))}
           </select>
           <p>{metrics[index][2]}</p>
+          <div className="comparison" key={index + peer}>
+            {keys.map((k) => (
+              <div key={k}>
+                <b>{countries[k]}</b>
+                <Change
+                  points={Object.entries(values[k]).map(([year, value]) => [
+                    +year,
+                    value,
+                  ])}
+                />
+              </div>
+            ))}
+          </div>
           <label>
             {t("Bandingkan Indonesia dengan", "Compare Indonesia with")}
             <select value={peer} onChange={(e) => compare(e.target.value)}>
