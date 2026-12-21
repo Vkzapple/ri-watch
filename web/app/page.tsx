@@ -5,6 +5,7 @@ import { English, useEdition } from "../lib/locale";
 import { Archive } from "./Archive";
 import Explorer from "./Explorer";
 import { Press, Desk } from "./Press";
+import Watch from "./Watch";
 import Front from "./Front";
 
 export default function Home() {
@@ -108,6 +109,7 @@ function Edition({ change }: { change: (english: boolean) => void }) {
       <main id="utama">
         <nav>
           <a href="#utama">{t("Utama", "Home")}</a>
+          <a href="#watch">{t("Pantau", "Watch")}</a>
           <a href="#ekonomi">{t("Ekonomi", "Economics")}</a>
           <button onClick={() => open("policy")}>
             {t("Politik", "Politics")}
@@ -122,6 +124,7 @@ function Edition({ change }: { change: (english: boolean) => void }) {
           </time>
         </nav>
         <Front open={open} pick={pick} />
+        <Watch />
         <Explorer index={index} setIndex={setIndex} />
         <Press key={desk} desk={desk} change={open} />
         {process.env.NEXT_PUBLIC_ARCHIVE === "1" && <Archive />}
@@ -144,8 +147,8 @@ function Edition({ change }: { change: (english: boolean) => void }) {
             </summary>
             <p>
               {t(
-                "Setiap enam jam, Pulse memeriksa Google News untuk 14 hari terakhir. Pencarian tambahan mencakup pemerintahan Prabowo, Tempo dan Sekretariat Negara. Rubrik politik memuat maksimal empat berita per domain penerbit. Sorotan dalam negeri menampilkan satu berita Tempo bila tersedia, disusul berita dari sumber lain. Setiap rubrik memuat hingga 24 judul berbeda. Sorotan Dunia mengambil satu judul per domain, hingga empat domain. Judul mengikuti bahasa penerbit. Pilihan media tidak mewakili opini publik. Waktu mengikuti WIB.",
-                "Every six hours, Pulse checks Google News for the last 14 days, including dedicated searches for Prabowo’s administration, Tempo and the State Secretariat. Politics includes up to four stories per publisher domain. National highlights feature one Tempo headline when available, followed by a different source. Each section includes up to 24 distinct headlines. World Press highlights one story per domain from up to four domains. Headlines retain their original language. Coverage does not measure public opinion. Dates use Jakarta time.",
+                "Setiap enam jam, Pulse memeriksa Google News untuk 14 hari terakhir. Pencarian tambahan mencakup pemerintahan Prabowo, Tempo dan Sekretariat Negara. Rubrik politik memuat maksimal empat berita per domain penerbit. Sorotan dalam negeri menampilkan satu berita Tempo bila tersedia, disusul berita dari sumber lain. Setiap rubrik memuat hingga 24 judul berbeda. Sorotan Dunia mengambil satu judul per domain, hingga empat domain. Judul mengikuti bahasa penerbit. Pilihan media tidak mewakili opini publik. Liputan Pantau dipilih dengan kata kunci dan bisa salah topik. Angka APBN, MBG, IKP, dan KPK diperiksa manual sesuai periode tertulis. Waktu mengikuti WIB.",
+                "Every six hours, Pulse checks Google News for the last 14 days, including dedicated searches for Prabowo’s administration, Tempo and the State Secretariat. Politics includes up to four stories per publisher domain. National highlights feature one Tempo headline when available, followed by a different source. Each section includes up to 24 distinct headlines. World Press highlights one story per domain from up to four domains. Headlines retain their original language. Coverage does not measure public opinion. Watch coverage uses keyword filters that can miss or misclassify stories. Budget, meals, press freedom and KPK figures are manually checked for the periods shown. Dates use Jakarta time.",
               )}
             </p>
             <a href="https://github.com/Vkzapple/ri-watch/blob/main/pulse/press.py">
