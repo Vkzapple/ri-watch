@@ -112,7 +112,9 @@ nav time {
 h1,
 h2,
 h3,
-p,
+p {
+  margin: 0;
+}
 h1 {
   font-size: clamp(32px, 3vw, 44px);
   line-height: 1.04;
@@ -508,6 +510,11 @@ dialog::backdrop {
   line-height: 1.15;
   margin-top: 8px;
 }
+.brief p {
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: normal;
+}
 .brief > div:last-child {
   border-left: 1px solid #ccc;
   padding-left: 26px;
@@ -605,9 +612,6 @@ dialog::backdrop {
   }
   .brief dd {
     max-width: 54%;
-  }
-  .brief p {
-    font-size: 15px;
   }
 }
 @keyframes draw {
