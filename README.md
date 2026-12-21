@@ -14,6 +14,10 @@ Pilih **Konsumsi rumah tangga** di deretan indikator, lalu ganti negara pembandi
 
 Enam seri tahunan berasal dari [World Development Indicators](https://databank.worldbank.org/source/world-development-indicators). Cakupannya Indonesia, Malaysia, Filipina, Thailand, dan Vietnam sejak 2000. Angka pengangguran memakai estimasi model ILO dan dapat berbeda dari publikasi statistik nasional. [Daftar kode dan definisi indikator](web/lib/data.ts) memuat acuan grafik.
 
+Sumber ekonomi 2026 untuk halaman utama mencakup [PDB triwulan III](https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2824126.aspx) dan [inflasi November](https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826226.aspx). Grafik perbandingan antarnegara memakai tahun penuh yang tersedia dari Bank Dunia.
+
+[Belanja MBG](https://vkzapple.github.io/ri-watch/#watch-meals) menggunakan total kumulatif dari APBN KiTa. Saat rilis baru terbit, perbarui `web/lib/meals.ts` dalam miliar rupiah, tautan laporan dan tanggal batas di panel. Selisih dua total berurutan mencakup pembulatan dan kemungkinan revisi. Rata-rata harian menggunakan seluruh hari kalender.
+
 Pulse menelusuri Google News dalam jendela 14 hari. Pencarian khusus menelusuri liputan Tempo tentang pemerintahan Prabowo dan rilis Sekretariat Negara. Rubrik politik membatasi tiap domain penerbit hingga empat judul. Liputan Tempo masuk ke Politik Indonesia bersama media lain. Filter **Rilis resmi** menampilkan sumber pemerintah. Setiap rubrik menampilkan hingga 24 judul berbeda dari [domain terpilih](pulse/press.py). Tanggal di situs mengikuti WIB. Rilis pemerintah diberi penanda. Redaksi asal memegang hak atas artikel masing-masing. Urutan hasil pencarian dan pilihan media memengaruhi isi edisi, sehingga jumlah judul tidak bisa dipakai untuk menaksir opini publik.
 
 ## Pantau Pemerintah
@@ -70,10 +74,9 @@ TimescaleDB menyimpan satu observasi per tahun, negara dan indikator. Impor beri
 
 ```sh
 python -m unittest discover -s pulse
+node --test web/meals.test.mjs
 (cd api && go test ./...)
 (cd web && npm ci && npm run build)
 ```
 
 Tes API memerlukan Go 1.27. [Tes integrasi](.github/workflows/database.yml) menjalankan Compose, mengimpor edisi yang sama dua kali dan memeriksa respons API. Untuk koreksi data, sertakan indikator, negara, tahun, dan tautan sumber di [Issues](https://github.com/Vkzapple/ri-watch/issues). Laporan kerentanan mengikuti [panduan keamanan](SECURITY.md).
-
-Sumber ekonomi 2026 untuk halaman utama mencakup [PDB triwulan III](https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2824126.aspx) dan [inflasi November](https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826226.aspx). Grafik perbandingan antarnegara memakai tahun penuh yang tersedia dari Bank Dunia.
