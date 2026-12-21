@@ -1,0 +1,27 @@
+import unittest
+from unittest.mock import patch
+
+from press import parse
+from sources import indicator
+
+
+class SourceTests(unittest.TestCase):
+    def test_allowlist(self):
+        feed = b"""<rss><channel><item><source url="https://www.reuters.com">Reuters</source>
+        <link>https://news.google.com/rss/articles/0123456789</link>
+        <title>Article about Indonesia - Reuters</title>
+        <pubDate>Wed, 01 Jul 2026 01:10:00 GMT</pubDate></item></channel></rss>"""
+        domains = ["reuters.com"]
+        self.assertEqual(next(parse(feed, domains))["title"], "Article about Indonesia")
+        for bad in (feed.replace(b"reuters.com", b"reuters.com.invalid"),
+                    feed.replace(b"news.google.com", b"example.org")):
+            self.assertFalse(list(parse(bad, domains)))
+
+    def test_reject_entities(self):
+        with self.assertRaises(ValueError):
+            list(parse(b"<!DOCTYPE foo><rss/>", []))
+
+    @patch("sources.download", return_value=b'[{"pages":1}, []]')
+    def test_empty_release(self, _):
+        with self.assertRaises(ValueError):
+            indicator("NY.GDP.MKTP.KD.ZG")

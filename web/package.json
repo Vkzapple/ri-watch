@@ -4,7 +4,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build --webpack",
-    "check": "tsc --noEmit"
+    "check": "tsc --noEmit",
+    "postbuild": "node protect.mjs"
   },
   "dependencies": {
     "@fontsource-variable/public-sans": "5.3.1",
