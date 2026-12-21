@@ -8,11 +8,22 @@ Saat pertumbuhan ekonomi Indonesia diberitakan, angka yang paling sering muncul 
 
 ## Membaca satu edisi
 
+Pilih **ID** atau **EN** di kanan atas. Browser menyimpan pilihan bahasa. Analisis dan antarmuka tersedia dalam dua bahasa. Judul dari media luar tetap mengikuti versi penerbit.
+
 Pilih **Konsumsi rumah tangga** di deretan indikator, lalu ganti negara pembanding. Geser penanda tahun untuk melihat nilai kedua negara pada periode yang sama. Tampilan tabel dan unduhan CSV mengikuti periode yang dipilih. Untuk mencari liputan, buka **Politik** atau **Media asing**, lalu ketik nama media atau potongan judul.
 
 Enam seri tahunan berasal dari [World Development Indicators](https://databank.worldbank.org/source/world-development-indicators). Cakupannya Indonesia, Malaysia, Filipina, Thailand, dan Vietnam sejak 2000. Angka pengangguran memakai estimasi model ILO dan dapat berbeda dari publikasi statistik nasional. [Daftar kode dan definisi indikator](web/lib/data.ts) memuat acuan grafik.
 
 Pulse menelusuri dua umpan Google News dalam jendela 14 hari. Setiap rubrik menampilkan hingga 24 judul berbeda dari [domain terpilih](pulse/press.py). Tanggal di situs mengikuti WIB. Rilis pemerintah diberi penanda. Redaksi asal memegang hak atas artikel masing-masing. Urutan hasil pencarian dan pilihan media memengaruhi isi edisi, sehingga jumlah judul tidak bisa dipakai untuk menaksir opini publik.
+
+## Foto
+
+Foto arsip di halaman utama berasal dari Wikimedia Commons. Setiap gambar ditautkan ke berkas asli. Versi web diperkecil dan dikonversi ke WebP dengan lisensi [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+- [SCBD Jakarta](https://commons.wikimedia.org/wiki/File:SCBD_Jakarta.jpg) oleh Rantemario
+- [Pasar Raya Padang](https://commons.wikimedia.org/wiki/File:Suasana_Pasar_Raya_Padang.jpg) oleh Undeka 11
+- [Kompleks DPR dan MPR](https://commons.wikimedia.org/wiki/File:DPR-MPR_building_complex.jpg) oleh Puspita Nasution
+- [Tanjung Priok, 2006](https://commons.wikimedia.org/wiki/File:Tanjung_Priok_container_terminal_2006.jpg) oleh Niels Johannes
 
 ## Menjalankan situs
 
