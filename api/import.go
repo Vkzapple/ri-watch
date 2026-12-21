@@ -39,7 +39,7 @@ func vector(text string) string {
 	return string(b)
 }
 
-var safeLink = regexp.MustCompile(`^https://news\.google\.com/rss/articles/[A-Za-z0-9_?=&%-]{10,2500}$`)
+var safeLink = regexp.MustCompile(`^https://news\.google\.com/rss/articles/[A-Za-z0-9_?=&%-]{10,}$`)
 
 func ingest(ctx context.Context, pool *pgxpool.Pool, path string) error {
 	body, err := os.ReadFile(path)
@@ -72,7 +72,7 @@ func ingest(ctx context.Context, pool *pgxpool.Pool, path string) error {
 	}
 	for section, articles := range map[string][]Article{"world": snapshot.World, "policy": snapshot.Policy} {
 		for _, a := range articles {
-			if !safeLink.MatchString(a.URL) {
+			if len(a.URL) > 2537 || !safeLink.MatchString(a.URL) {
 				return fmt.Errorf("invalid article URL")
 			}
 			id := fmt.Sprintf("%x", sha256.Sum256([]byte(a.URL)))
