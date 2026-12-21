@@ -1,3 +1,4 @@
+import Meals from "./Meals";
 import { useEffect, useState } from "react";
 import { useEdition } from "../lib/locale";
 import { briefs, feeds, topics, Topic } from "../lib/watch";
@@ -48,6 +49,7 @@ export default function Watch() {
         <div>
           <small>{current.period}</small>
           <h3>{current.headline}</h3>
+          {topic === "meals" && <Meals />}
           <dl>
             {current.stats.map(([name, value]) => (
               <div key={name}>

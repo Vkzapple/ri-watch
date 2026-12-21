@@ -96,10 +96,10 @@ export function briefs(en: boolean): Record<Topic, Brief> {
     meals: {
       label: t("Makan Bergizi Gratis", "School meals"),
       headline: t(
-        "Seberapa luas jangkauan MBG?",
-        "How far has the meals programme reached?",
+        "Berapa biaya Makan Bergizi Gratis?",
+        "How much has Indonesia spent on free meals?",
       ),
-      period: "Nov 2026",
+      period: "Jan–Nov 2026",
       stats: [
         [
           t("Sasaran awal BGN 2026", "Initial BGN target for 2026"),
@@ -108,10 +108,6 @@ export function briefs(en: boolean): Record<Topic, Brief> {
         [
           t("Penerima dilaporkan", "Reported recipients"),
           t("58,6 juta", "58.6 million"),
-        ],
-        [
-          t("Realisasi anggaran", "Spending to date"),
-          t("Rp194,3 T", "Rp194.3 tn"),
         ],
       ],
       notes: t(

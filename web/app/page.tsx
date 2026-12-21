@@ -135,6 +135,14 @@ function Edition({ change }: { change: (english: boolean) => void }) {
                 "Annual data comes from the World Bank’s World Development Indicators. Arrows show the direction of change since the previous observation. Charts use available Indonesian observations since 2000. A dash indicates a missing value.",
               )}
             </p>
+            <div className="citations">
+              <a href="https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2824126.aspx">
+                BI · {t("PDB", "GDP")} Q3 2026 ↗
+              </a>
+              <a href="https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826226.aspx">
+                BI · {t("Inflasi", "Inflation")} Nov 2026 ↗
+              </a>
+            </div>
           </details>
           <details>
             <summary>
