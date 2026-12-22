@@ -1084,116 +1084,123 @@
   },
   "photos": [
     {
+      "date": "2026-12-22T23:15:55+00:00",
+      "host": "www.cnnindonesia.com",
+      "image": "https://akcdn.detik.net.id/visual/2020/04/27/36df2852-794c-4245-b562-4a7096691a03_169.jpeg?w=360&q=90",
+      "outlet": "CNN Indonesia",
+      "title": "IHSG Diperkirakan Lunglai Jelang Libur Panjang",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261223055507-92-1442078/ihsg-diperkirakan-lunglai-jelang-libur-panjang"
+    },
+    {
+      "date": "2026-12-22T23:04:17+00:00",
+      "host": "news.detik.com",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/polisi-prarekonstruksi-kasus-tewasnya-bos-showroom-steven-stefanus-26-di-rumah-enji-baskoro-38-di-kota-depok-enji-dihadirkan-s-1797828833322_169.jpeg?w=360&q=90",
+      "outlet": "detikNews",
+      "title": "Perkara Enji Melebar hingga Kapolres Diadukan ke Propam",
+      "url": "https://news.detik.com/berita/d-8810093/perkara-enji-melebar-hingga-kapolres-diadukan-ke-propam"
+    },
+    {
+      "date": "2026-12-22T21:20:28+00:00",
+      "host": "www.cnnindonesia.com",
+      "image": "https://akcdn.detik.net.id/visual/2026/10/31/agrowisata-di-kawasan-geopark-ngarai-sianok-1793442720257_169.jpeg?w=360&q=90",
+      "outlet": "CNN Indonesia",
+      "title": "Pemerintah Perketat Pengawasan 202 Kawasan Wisata Alam di Libur Nataru",
+      "url": "https://www.cnnindonesia.com/nasional/20261222203916-20-1442046/pemerintah-perketat-pengawasan-202-kawasan-wisata-alam-di-libur-nataru"
+    },
+    {
+      "date": "2026-12-22T23:00:58+00:00",
+      "host": "news.detik.com",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/wajah-baru-jpo-ciracas-ada-lift-hingga-lantai-antipencurian-1797938374387_169.jpeg?w=360&q=90",
+      "outlet": "detikNews",
+      "title": "Wajah Baru JPO Ciracas, Ada Lift hingga Lantai Antipencurian",
+      "url": "https://news.detik.com/foto-news/d-8809801/wajah-baru-jpo-ciracas-ada-lift-hingga-lantai-antipencurian"
+    },
+    {
+      "date": "2026-12-22T21:45:30+00:00",
+      "host": "www.cnnindonesia.com",
+      "image": "https://akcdn.detik.net.id/visual/2026/03/04/wakil-menteri-perdagangan-dyah-roro-esti-widya-putri-1772626380428_169.jpeg?w=360&q=90",
+      "outlet": "CNN Indonesia",
+      "title": "Wamendag Blak-blakan Mayoritas Pelaku Usaha Langgar Perizinan Dagang",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261221211247-92-1441599/wamendag-blak-blakan-mayoritas-pelaku-usaha-langgar-perizinan-dagang"
+    },
+    {
+      "date": "2026-12-22T20:15:15+00:00",
+      "host": "www.cnnindonesia.com",
+      "image": "https://akcdn.detik.net.id/visual/2026/06/12/kejagung-tahan-komisaris-vendor-motor-listrik-mbg-1781269951259_169.jpeg?w=360&q=90",
+      "outlet": "CNN Indonesia",
+      "title": "Bos PT YAT Keberatan dengan Dakwaan Jaksa soal Motor Listrik MBG",
+      "url": "https://www.cnnindonesia.com/nasional/20261222233715-12-1442069/bos-pt-yat-keberatan-dengan-dakwaan-jaksa-soal-motor-listrik-mbg"
+    },
+    {
+      "date": "2026-12-22T22:33:21+00:00",
+      "host": "news.detik.com",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/presiden-amerika-serikat-donald-trump-menyambut-perdana-menteri-israel-gadi-eisenkot-di-mar-a-lago-palm-beach-florida-as-pada--1797978768990_169.jpeg?w=360&q=90",
+      "outlet": "detikNews",
+      "title": "Trump Sambut PM Baru Israel: Tampak Seperti Orang Baik",
+      "url": "https://news.detik.com/internasional/d-8810081/trump-sambut-pm-baru-israel-tampak-seperti-orang-baik"
+    },
+    {
+      "date": "2026-12-22T20:45:13+00:00",
+      "host": "www.cnnindonesia.com",
+      "image": "https://akcdn.detik.net.id/visual/2021/10/08/ilustrasi-kulit-durian_169.jpeg?w=360&q=90",
+      "outlet": "CNN Indonesia",
+      "title": "Barantin Buka Akses Ekspor Durian Segar RI ke China",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261221210322-92-1441597/barantin-buka-akses-ekspor-durian-segar-ri-ke-china"
+    },
+    {
+      "date": "2026-12-22T18:10:34+00:00",
+      "host": "www.cnnindonesia.com",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/14/ilustrasi-ai-1794651561876_169.jpeg?w=360&q=90",
+      "outlet": "CNN Indonesia",
+      "title": "Komisi I DPR: Indonesia Harus Segera Punya UU Kecerdasan Buatan",
+      "url": "https://www.cnnindonesia.com/nasional/20261222215633-32-1442061/komisi-i-dpr-indonesia-harus-segera-punya-uu-kecerdasan-buatan"
+    },
+    {
+      "date": "2026-12-22T22:08:01+00:00",
+      "host": "news.detik.com",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/23/tim-sar-mencari-pria-hilang-usai-melompat-di-pelabuhan-merak-1797977250015_169.jpeg?w=360&q=90",
+      "outlet": "detikNews",
+      "title": "Pria Hilang Usai Melompat dari Kapal di Pelabuhan Merak Cilegon",
+      "url": "https://news.detik.com/berita/d-8810077/pria-hilang-usai-melompat-dari-kapal-di-pelabuhan-merak-cilegon"
+    },
+    {
+      "date": "2026-12-22T17:17:05+00:00",
+      "host": "www.cnnindonesia.com",
+      "image": "https://akcdn.detik.net.id/visual/2015/07/24/0676200f-0af8-4c87-a754-bff6467e55d7_169.jpg?w=360&q=90",
+      "outlet": "CNN Indonesia",
+      "title": "Eks Kapolresta Banda Aceh Segera Disidang Kasus Narkoba",
+      "url": "https://www.cnnindonesia.com/nasional/20261222224604-12-1442064/eks-kapolresta-banda-aceh-segera-disidang-kasus-narkoba"
+    },
+    {
       "date": "2026-12-22T14:20:10+00:00",
       "host": "www.cnnindonesia.com",
       "image": "https://akcdn.detik.net.id/visual/2026/12/17/the-big-idea-forum-1797490793619_169.jpeg?w=360&q=90",
       "outlet": "CNN Indonesia",
       "title": "Wamen Ekraf: Wanita Bisa Buat Efek Ekonomi dari Lingkungan Terkecil",
       "url": "https://www.cnnindonesia.com/ekonomi/20261211073016-92-1437471/wamen-ekraf-wanita-bisa-buat-efek-ekonomi-dari-lingkungan-terkecil"
-    },
-    {
-      "date": "2026-12-22T14:15:56+00:00",
-      "host": "www.cnnindonesia.com",
-      "image": "https://akcdn.detik.net.id/visual/2024/03/30/ilustrasi-ledakan-3_169.jpeg?w=360&q=90",
-      "outlet": "CNN Indonesia",
-      "title": "Gardu di Sentul Terbakar, PLN Alihkan Jalur Listrik secara Bertahap",
-      "url": "https://www.cnnindonesia.com/nasional/20261222210308-20-1442048/gardu-di-sentul-terbakar-pln-alihkan-jalur-listrik-secara-bertahap"
-    },
-    {
-      "date": "2026-12-22T14:13:44+00:00",
-      "host": "news.detik.com",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/adv-yenny-wahid-1797948770965.jpeg?w=360&q=90",
-      "outlet": "detikNews",
-      "title": "Peringati Hari Ibu, BEI Ganden Kowani Gelar Edukasi Investasi Pasar Modal",
-      "url": "https://news.detik.com/adv-nhl-detikcom/d-8809931/peringati-hari-ibu-bei-ganden-kowani-gelar-edukasi-investasi-pasar-modal"
-    },
-    {
-      "date": "2026-12-22T14:10:22+00:00",
-      "host": "news.detik.com",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/21/kemendagri-terima-pendaftaran-front-persaudaraan-islam-sebagai-ormas-1797854895374_169.jpeg?w=360&q=90",
-      "outlet": "detikNews",
-      "title": "Asa Front Persaudaraan Islam Daftar Ormas",
-      "url": "https://news.detik.com/berita/d-8809928/asa-front-persaudaraan-islam-daftar-ormas"
-    },
-    {
-      "date": "2026-12-22T14:01:33+00:00",
-      "host": "www.cnnindonesia.com",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/21/tersangka-enji-dihadirkan-dalam-kasus-kematian-ss-1797829236272_169.jpeg?w=360&q=90",
-      "outlet": "CNN Indonesia",
-      "title": "Enji Buka Suara Usai Bos Showroom Tewas di Rumahnya",
-      "url": "https://www.cnnindonesia.com/nasional/20261222204848-12-1442044/enji-buka-suara-usai-bos-showroom-tewas-di-rumahnya"
-    },
-    {
-      "date": "2026-12-22T14:00:42+00:00",
-      "host": "www.cnnindonesia.com",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/14/menteri-perindustrian-menperin-muhammad-sarmuji-1797222473908_169.jpeg?w=360&q=90",
-      "outlet": "CNN Indonesia",
-      "title": "Menperin Sarmuji Respons soal Pelonggaran Pembatasan Truk saat Nataru",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261222182921-92-1441988/menperin-sarmuji-respons-soal-pelonggaran-pembatasan-truk-saat-nataru"
-    },
-    {
-      "date": "2026-12-22T14:07:09+00:00",
-      "host": "news.detik.com",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/gardu-listrik-1797948281399_169.jpeg?w=360&q=90",
-      "outlet": "detikNews",
-      "title": "Kesaksian Warga soal Ledakan Gardu Listrik Sentul: Api Membubung Tinggi",
-      "url": "https://news.detik.com/berita/d-8809925/kesaksian-warga-soal-ledakan-gardu-listrik-sentul-api-membubung-tinggi"
-    },
-    {
-      "date": "2026-12-22T14:00:21+00:00",
-      "host": "www.cnnindonesia.com",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/22/the-big-idea-forum-1797928374400_169.jpeg?w=360&q=90",
-      "outlet": "CNN Indonesia",
-      "title": "OJK: 55,5 Persen Korban Scam yang Dilaporkan ke IASC Perempuan",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261222205541-78-1442047/ojk-555-persen-korban-scam-yang-dilaporkan-ke-iasc-perempuan"
-    },
-    {
-      "date": "2026-12-22T13:51:15+00:00",
-      "host": "www.cnnindonesia.com",
-      "image": "https://akcdn.detik.net.id/visual/2026/01/07/jonathan-frizzy-bebas-dari-penjara-1767767223448_169.jpeg?w=360&q=90",
-      "outlet": "CNN Indonesia",
-      "title": "Artis Jonathan Frizzy Resmi Ditahan Terkait Kasus Narkoba",
-      "url": "https://www.cnnindonesia.com/nasional/20261222203243-12-1442035/artis-jonathan-frizzy-resmi-ditahan-terkait-kasus-narkoba"
-    },
-    {
-      "date": "2026-12-22T14:03:43+00:00",
-      "host": "news.detik.com",
-      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/22/menteri-pu-dody-hanggodo-1797948205516.jpeg?w=360&q=90",
-      "outlet": "detikNews",
-      "title": "Jurus Menteri PU Mitigasi Banjir di KM 38 &amp; KM 50 Tol Tangerang-Merak",
-      "url": "https://news.detik.com/berita/d-8809923/jurus-menteri-pu-mitigasi-banjir-di-km-38-km-50-tol-tangerang-merak"
-    },
-    {
-      "date": "2026-12-22T13:53:26+00:00",
-      "host": "www.cnnindonesia.com",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/22/the-big-idea-forum-1797928374319_169.jpeg?w=360&q=90",
-      "outlet": "CNN Indonesia",
-      "title": "OJK Beberkan 4 Kunci Kesejahteraan Keuangan Perempuan",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261222204922-78-1442043/ojk-beberkan-4-kunci-kesejahteraan-keuangan-perempuan"
-    },
-    {
-      "date": "2026-12-22T13:42:42+00:00",
-      "host": "www.cnnindonesia.com",
-      "image": "https://akcdn.detik.net.id/visual/2023/05/30/ilustrasi-kebakaran_169.jpeg?w=360&q=90",
-      "outlet": "CNN Indonesia",
-      "title": "Gardu Listrik di Sentul Meledak dan Terbakar, Api Masih Berkobar",
-      "url": "https://www.cnnindonesia.com/nasional/20261222203743-20-1442039/gardu-listrik-di-sentul-meledak-dan-terbakar-api-masih-berkobar"
     }
   ],
   "policy": [
+    {
+      "date": "2026-12-22T15:02:29+00:00",
+      "host": "scloud.setneg.go.id",
+      "outlet": "Kementerian Sekretariat Negara",
+      "title": "- Kementerian Sekretariat Negara",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGaElSTGV5Mzk2QmVzdjVCTVpwWmxrdGpXNEo2b09rdG8tenRkcW43Ti1JdXRPOUVYTjc1RTk1UTllam41d0VGSHdDUDMyaW10WVQ3Tm1wRHQ?oc=5"
+    },
+    {
+      "date": "2026-12-22T14:31:27+00:00",
+      "host": "mediakeuangan.kemenkeu.go.id",
+      "outlet": "Kementerian Keuangan",
+      "title": "Realisasi Belanja Negara Rp3.383,7 T, APBN Tetap Jadi Peredam Guncangan",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDNQVlZoRkF5cmlQZjh5LVl6OEY1YmlubjdmQ004WlBPT0Znc3pmNWtQVjBScXlBWXBCbW9KSDVaVERIWjBaajNwNFZBSmlRZEMtSjVpNzUwdFZ1dTdsYUhJN2pDLTBMTTVOUXBwZXItX2tFcmFGUTRkYzNWcDhCclQxRWFOUzZwUTJFekJFbm1Uck56eGs0Z2duMHJfNkNXRF9mUnhSS1JWeVRhNWUzR3VLMFk3ZDRwTFE?oc=5"
+    },
     {
       "date": "2026-12-22T12:56:00+00:00",
       "host": "www.tempo.co",
       "outlet": "Tempo.co",
       "title": "Prabowo Saksikan Satgas PKH Setor Rp 23,97 T ke Negara",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeEo5UTRydklRTUo2RER2dFNuSUY2QVRoMnZkQXRPU2Y5WlVieG04cERHWUQ1ODJGV2g0bXlkQUdEbWNjRk9Qd192ZWVBOE1BNFRPYldfcDF5UXFCT09Ub0I3MmZBSnJfa3JUaWlkVm50Z3B1elp5M0tkdUU3QktzcUNjNk9reHI0V2V6eTRCR1FFTEk?oc=5"
-    },
-    {
-      "date": "2026-12-22T12:00:14+00:00",
-      "host": "scloud.setneg.go.id",
-      "outlet": "Kementerian Sekretariat Negara",
-      "title": "- Kementerian Sekretariat Negara",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGaElSTGV5Mzk2QmVzdjVCTVpwWmxrdGpXNEo2b09rdG8tenRkcW43Ti1JdXRPOUVYTjc1RTk1UTllam41d0VGSHdDUDMyaW10WVQ3Tm1wRHQ?oc=5"
     },
     {
       "date": "2026-12-22T09:25:00+00:00",
@@ -1217,13 +1224,6 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOXzhkSFZmb1locTFwZDF6UHZlNlZyOTAzM0pmWEowTUxIQmpyRUh1bFBpMkJtY3FLTkFOTnZDY3pycWJqYmRvRWlTWUdRSEpCZTBiQlVnMUNOVzlCQzhNcGJCaTFRaDdnZjc0QW10WkltOTdvNmEyMUJ2OTg2QzNVYl80OU1YSnF5bFlLWTZObnNSUlJZdElKSWQ5RGNmVFlSbjh3VVRmYk9HT1Nmcy1tc2gxREx6bHd4Wjk1SDhR?oc=5"
     },
     {
-      "date": "2026-12-22T08:42:16+00:00",
-      "host": "www.pajak.go.id",
-      "outlet": "Direktorat Jenderal Pajak",
-      "title": "Dorong Optimalisasi Penerimaan Negara dan Daerah, DJP Kalselteng Perkuat Sinergi Pengawasan dengan Inspektorat Daerah Kalsel dan BPKP",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd01RcEc1Ml9aRzAzTUtIRmEzUkk1ODhNczl4TXcyeVJuTjNmd21hTENxOXZxYV8tM0tweW1RTHhyc01JamVZN2VJTFpVeDF6YmlvOEFEUFRxc1VsS0tDX2o0MDFpVkloWjdvVGhrQ1pEeHdvQ3FJbTVEb0IyV0dLR0dsY1lacG9uWXZBV05ROGt2c1JyblVWdERrZjR4c0pLLURtS3pBcmZmNUNDbkc5c0ZqdGVqRVhiUmJHN1N1bXVFLWFZNkh1T2NuTFYtdDIzN0ctOVhqR1ZCNWlXTU5FVkJucG9CYzhvVE1LM3NHVDNIUHBmc0h5WlZBSWY?oc=5"
-    },
-    {
       "date": "2026-12-22T08:10:43+00:00",
       "host": "www.pajak.go.id",
       "outlet": "Direktorat Jenderal Pajak",
@@ -1231,18 +1231,18 @@
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRExsNUtjVjNPTXlvOGQtOUJnLURUc09XQ2VCTnVtZll6Njd5YnhVZjYtSktYaFpnczh5d0RXUnZuQXRqTEFEM09JNlkxU250Y0xzTlNmRHNrVk1sY2k0YUN5NWl4eEFYT0VHVGE2SHdzT3ZvX3F5ZTZyNlNwb3hoUGgtZW9wVmp5QTM1dGU4dmEtSkpoYWpwTEVPODN2RVM2eE8zQ3BLdHBlb2NIcXdBQjhJRFpLeTdPNVhBek90MjhPNXkyOHV5Tmt5Yw?oc=5"
     },
     {
+      "date": "2026-12-22T08:03:45+00:00",
+      "host": "www.pajak.go.id",
+      "outlet": "Direktorat Jenderal Pajak",
+      "title": "Peringati Hakordia 2026, Kanwil DJP Jakarta Pusat Gandeng Wajib Pajak Perkuat Integritas dan Cegah Korupsi",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQnFka2FmbnBMT1FZN3hUVEozNjVKb3J4SjlhaUM5dHRLcVRsZ195RVhKT254WndCR3BqbVpJc2dZWDZGTlU3WUEwN2ZESk9VRmx2M05vcGpBM0N1Z0hRNEQzZzVxTEIydkdkVDNoNHF5bk1GVzVGUHBPRmpheTVFbDkybTVZa0lKYXc1eF9lWkIwbDdkU2QwOFlyS0ZEekJucW55WjdwVmlTb2YtUmUzMHZlV2E2aDlrTnJUT3UxM2ZOR1dyUS1YN250M1M5bUlyQ1BYaDZoalM?oc=5"
+    },
+    {
       "date": "2026-12-22T07:00:00+00:00",
       "host": "news.ddtc.co.id",
       "outlet": "DDTCNews",
       "title": "DPR Dorong Zakat Jadi Pengurang Kewajiban Pajak",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNHZzYml6WjZIcllmZGdiSWlweFBobmFmSUxERWozaWxtalRGUjBZcmUzV2pzcGNUZGJqdl9iU2pFTXdUbDZlWXJtaE03SFBZMDJpWlVGUld0Q2Zubl9pT1lacVRCbDJlNTR2NGEydENXOVZLMGh0OGlibTdzTUxuY3ZYRTZrWnRlc0tsRl91am5YYS1qNWRKckZGRQ?oc=5"
-    },
-    {
-      "date": "2026-12-22T06:31:54+00:00",
-      "host": "setneg.go.id",
-      "outlet": "Kementerian Sekretariat Negara",
-      "title": "Upacara Peringatan Hari Ibu ke-98 Tahun 2026",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT0djY1pseVd3aDBEV293ZGJRbUVHZjZUSF9HWWM1RXpac3RqY2lFZ3NtRjdVcDZLSUg0WTgxdnRjUnZMZDR4U1VBb2lZbk82cGR2MXJsOGtVVmVPTFJtV2Iwd3ZEaUljM0pWTHh0RjU5UzhTSmxqRG85anAxWFpvbzNR?oc=5"
     },
     {
       "date": "2026-12-22T05:30:00+00:00",
@@ -1259,6 +1259,13 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRUo5SEZHaTluMGUzZ2Zkdm0tTVlhamVnSW1XWHVsejhnVG5ZMGRnd0l4VkJJU2Z4d0t1eHJiOWFLTURKbFh0VmY1LVJiNjJyNWxtVFJBMG1kRGhYNlozZGdheG9SUUd2VEJtNl9kcEliNXNxNlJfdEVIblcxUjBiMFV1UU1fZVhsR3UzeVp5X3YyZUUyVDJ3X1IwMnBXWkliX0J6NmRCMGdscms?oc=5"
     },
     {
+      "date": "2026-12-22T05:01:00+00:00",
+      "host": "www.kemenkeu.go.id",
+      "outlet": "Kementerian Keuangan",
+      "title": "Siaran Pers Bersama: Koordinasi Kebijakan Fiskal dan Moneter Antara Kementerian Keuangan dan Bank Indonesia Tahun 2027",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRlZ6cjh6TGtLeWJ2MmZKMHlWZ3VmUlRjU0J5OXppSFZCODNReDdxeDNmMnFFSmZkZHNhWENXbGlwb1FROVRNeEJsSDlmMjVuUlRKcURtRzg0bjlJYTZmOTVrWUg4elN4SEV0REQwUEZSRVZjYjdRVmpFaVA5d2FRQ1dWeC1LLTVmY2d6Snp5QlhyLVozNS1ibm1Id1Nnc3dnanZnOGhXRTQ?oc=5"
+    },
+    {
       "date": "2026-12-22T04:00:12+00:00",
       "host": "www.cnbcindonesia.com",
       "outlet": "CNBC Indonesia",
@@ -1266,11 +1273,11 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWnVwS1huQ1ZGVlVnTlJ1elZqMkJocndzeVNSMDl1ckItTDBGZnNIZzdkNklySUVXVkUyd3VpeU4zMGxvd250QjRoRUc5SE14OWVsSlhUZ240b2p2amZEUU84QmxBZUFkQ01maFZIUTJ2a0pjYmVSZDJRUEhVTVhhMVFaaUpscGN6N0VLSG9acW5ZSnljYjB2bEJuU0NUcmc4NDhVVUtrX1B4Zw?oc=5"
     },
     {
-      "date": "2026-12-22T02:30:00+00:00",
-      "host": "mediakeuangan.kemenkeu.go.id",
-      "outlet": "Kementerian Keuangan",
-      "title": "Realisasi Belanja Negara Rp3.383,7 T, APBN Tetap Jadi Peredam Guncangan",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDNQVlZoRkF5cmlQZjh5LVl6OEY1YmlubjdmQ004WlBPT0Znc3pmNWtQVjBScXlBWXBCbW9KSDVaVERIWjBaajNwNFZBSmlRZEMtSjVpNzUwdFZ1dTdsYUhJN2pDLTBMTTVOUXBwZXItX2tFcmFGUTRkYzNWcDhCclQxRWFOUzZwUTJFekJFbm1Uck56eGs0Z2duMHJfNkNXRF9mUnhSS1JWeVRhNWUzR3VLMFk3ZDRwTFE?oc=5"
+      "date": "2026-12-22T03:00:00+00:00",
+      "host": "news.ddtc.co.id",
+      "outlet": "DDTCNews",
+      "title": "Dana Revitalisasi Sekolah, Apa Saja Kewajiban Pajaknya?",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMmNRRGFISmNwazNMeHF2UXNHeDAxaEgwNHpYTlFYdTJVSjl3NU82OGlqZDFyRERidVd6OHVjcDZsSXhnbjB4V255NjlLVUplV3FoNThCUXJRSm9KSjd0YWV1Yk5iOGtOSzJPTVNmc2ZiRkpGQjZWQVN3Z0lOaHF4RXUyb3V2THhTcmtPVG4taGdNOWNLbzIwaWR0aE1scDc1dHJKV3dYSmxRaEk?oc=5"
     },
     {
       "date": "2026-12-22T01:03:00+00:00",
@@ -1287,6 +1294,13 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWQ5NXVJRUlacHM0XzhtM3hJTGpRWExNQVYwSFNMR3ZydTMtbERqWEFNblpNczN0WGdXQzJZTEFLc0xvOG9QV2VoMTVIdEZ3UThTc08ybUNCbjU5ZGZxWDdQdDIwaGppV2wzclV2d0hEd2lGWnFUZUU3U2lUQ19tckN4U2F1VEhDblFkRkM2dVdSTFh4d1hhZTB2Qnp4R1R0aHdtUnpwc0c0ZXfSAaQBQVVfeXFMT3h4cy1wcVp0OTFHbC0tT2JRUTRFUU5jUWk3Q0dKN3pJSnJMcHNyYjJFMlE4eUpKeHFDel93SkZUVDE0ZVkxdnp0N1lPVDFtZ2RISzV1X1h2QmNGVGZNZFU1ajFGQ01iei1ILUJsaTZjX090Y2VBaGt2ME1aX1EwTFhkbm5XMzhwc3p6bnlKWHB4S1pkOHhyeWltQndhaVVBMlhoLTM?oc=5"
     },
     {
+      "date": "2026-12-22T00:26:01+00:00",
+      "host": "www.setneg.go.id",
+      "outlet": "Kementerian Sekretariat Negara",
+      "title": "Rapat di Hambalang, Presiden Prabowo Tekankan Stabilitas Ekonomi dan Kesiapan Kebijakan 2027",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSzQ1cGprWGhyLTZfWUVibHZrY29fR3VjNG1TZVJLVkxaM3YwLTNyZVJGb1NjeGpmTThUTnpwVnBVNEZzZi1uNEY5UHgtRnBaMWZyOEV0bm5qQVE1QVV6Q1VCNmE0QVBrYy1UYnU3ZkhNMmVsOExmeGhtUEZoSjhWZm94YmlQV0dtRERJWTh3R1U1UTEwVWxjak1QaHNBTHNkSW50N1hJN3FpZTNEYTlKNlNhZE0tbWg4Rl9VaEhlTG0yV0FPLXc?oc=5"
+    },
+    {
       "date": "2026-12-22T00:25:31+00:00",
       "host": "www.setneg.go.id",
       "outlet": "Kementerian Sekretariat Negara",
@@ -1294,11 +1308,11 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLXlmWFJ2b25pSnk5dFUtS2ZLMmVMWElkemFJR3dIZmliVEM5c3FSYzdDWHZ2QnZCcGh1TWNsdzJPZjdLclgyWWxKMjB2SXpob3NIc0ZTbFlHSHdETldudnIybHotd21SU3kyaVh0bTVGX2Z6SHpNSjRYWkZoZlp5MUtiQXBnbXpPRTV0SG8xZzM3TFZQZFlLbUJmd1hFcGN4R0syVFN2Z05XbTY3NF9ZYmw5a0dVR0NEcFBvLVBCdVN4blJjUTNfWFNWNlUzVDFUT3gzZG8tWENwWGV1OEE?oc=5"
     },
     {
-      "date": "2026-12-22T00:10:22+00:00",
+      "date": "2026-12-22T00:05:47+00:00",
       "host": "setneg.go.id",
       "outlet": "Kementerian Sekretariat Negara",
-      "title": "Rapat di Hambalang, Presiden Prabowo Tekankan Stabilitas Ekonomi dan Kesiapan Kebijakan 2027",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa1UwUXB0bUxVRDUwVXJ5N3ExZ3hEMEVscFJIMWpYZUhLUndYTWFhdElPQm5nY3BTRjA1dThQdnYwckE2dkFTSDZmTXZfUnktRzNDVDZJN0V1U3YySnBLb2p5U2ZkUGtrT29WZ0dELXdTMlR2SHBld2pERGRiN0hXdlVoLWo3dHdES2JsQVVvMGVPOW1idWRneWZBNGlHTDFzYWFFNkFjQkhJdmxvQzlTQk92aG4xbXk5OHN0aFBjejQ?oc=5"
+      "title": "Wapres Dorong Bulog Tampung Pangan Lokal Papua, Pastikan Hasil Produksi Masyarakat Terserap",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdU9mMUhxdXBkNDRWLUx1VUNXbktpMGJJMFBpXzRPQzFJemo4RGZIQXh0azBlMVkwOEhWakNtM0FBOW43YW1VbjI3NFlOX3NpTjNHWEttV3VpVmlZSk9qaVk2cDJYdUN4cmJZUzFqeURZc2FTR1ZJN2w1SG9yUFlFZkRLT0c4TVp1QWZuS2xUMzhLLUFSSjZqcUJXZHhqemVLYTczWDBtdWViNEstYnhUNU5aWms4bW1VV3VyUXhLNA?oc=5"
     },
     {
       "date": "2026-12-21T11:00:00+00:00",
@@ -1306,13 +1320,6 @@
       "outlet": "DDTCNews",
       "title": "Pajak Ekonomi Digital Januari-November 2026 Tembus Rp15,81 Triliun",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaVBVNjRmQl9EZ2NuY0J0STVoTEgyNFk4MUtVQS1ZYVZqVGhhN1ZnREkweFBWMjE5SGt2SExaaTBXN0ZYbnBxSUNPaEFUQzl1RjlER3pOVnpIZkphZVBGTHpuYmMzVlNDbUdhWVNhSmUzdk0yMzFsVy1ubVJOVlVQNERCcnRubVduNnAtUGxITG5RZWstNERrUHh6djdjOF9XdmN3MFJ2TGM1ZWE3clF3eTdPbw?oc=5"
-    },
-    {
-      "date": "2026-12-21T09:00:00+00:00",
-      "host": "news.ddtc.co.id",
-      "outlet": "DDTCNews",
-      "title": "Bertambah Terus, Hampir 49.000 Wajib Pajak Ikut Program PSA dari DJP",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS1pub1Rvcm1nOGk5QUE5X1FaUFQ3eFB3MW5DTEZpQXJGLXRPT3dmazltVVNNdVNkTmxVRVFraUZVajZQT2hsTm9kTmRfQXNnZEFwOVA1MlZEMDNfTmlZMHF2MzRnYVhHcnhnYXN6WE1DMWNmOXY1Vl9RYlZISzZlN1BwZWhiQTdpZkNuc08tcFFoZjVxUjlwNHJRU0tvMUxZQjhPaFlSZ0RvS0t4dUk2TXpqMk0?oc=5"
     },
     {
       "date": "2026-12-20T11:12:17+00:00",
@@ -1341,17 +1348,31 @@
       "outlet": "Kementerian Komunikasi dan Digital",
       "title": "[HOAKS] Presiden Prabowo Menyatakan Siap Menghentikan Program MBG",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeHQ2TjdkckI2QVAzei01TmhqM05mQ1pMOTJDMXE2eUtTUE9GZjkzR3ZZV295eVdkbndkcjJoMVBjWHcxRTdFa3lRdEVjaWExZGoxREdiUHlwODRCd2xwQXZLQTQ3eHJRemhKZnNjc0xMMkQ1cVl2OXJtSlRuRkxYbVpHek9pOUEtVFZfX0c2OVVfNFI2MXdqeFRZYldtZGJrNl9LQ19idnVZTzFzRmhmU05ubHczaGc?oc=5"
-    },
-    {
-      "date": "2026-12-19T13:00:00+00:00",
-      "host": "www.tempo.co",
-      "outlet": "Tempo.co",
-      "title": "Ke Mana Arah Janji Prabowo untuk Papua?",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNGhvOGFvU1hKOVBhTzhZSEk3ZS1ZWUxpRW5NVUhMNmFkbEdmSnI4eXRVXzg0dURDVXlwWGZHNHRlQll2bE15X1V0OGxlMGpVbVk3cjNIOUx4WXFQNWZXQkFJSC1UVVRNTzFTd1VoZ19OVFBZWV9ocGJfSEVtQmY2MTB3?oc=5"
     }
   ],
   "watch": {
     "budget": [
+      {
+        "date": "2026-12-22T22:55:17+00:00",
+        "host": "nasional.kontan.co.id",
+        "outlet": "kontan.co.id",
+        "title": "APBN Makin Terbebani Utang, 19% Pendapatan Negara untuk Bayar Bunga Utang",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT2s3SjA4MGVSdWk3aFlnN1BFYUNtMlVyU1hXNS1Vd3NnWUFQY2x3ekFzZXpEaVJibEFTRHBiem5XeWlyai1qTWI4cFRnZ0tYNEZGM29zSGFoNWl2QVM3bl9DR19sU0J1YldTcUlkQ0dTcFpzbmFDUXV1Zl9MUC1iaVNneFpMc05oNDNEVG9YMjNRX1d5UHN3T1JFOXdFcU4ybFdtY09wcTNhUdIBowFBVV95cUxObG1TXzBrM2tzd3pCWnFfSWU1TFVTMk9qVEltNlJjcUpmRU5vVHl1QTlKYm5yMWk0NlZ0SlN6NVBqQzBQYnd5NHJTZHVyMzk2TVFYZFlJOS1VVzJMWVJLTTFkOHV0dG16RkZLYUpZUkZib1R1dTRBSTRRaHZmVEpDQmxWWWlKMGtsQlNMd0U0ZDV0Y0ZURE1nSWcxSzB1UUxLTEhz?oc=5"
+      },
+      {
+        "date": "2026-12-22T14:52:19+00:00",
+        "host": "papuatengah.antaranews.com",
+        "outlet": "ANTARA News Papua Tengah",
+        "title": "DJPb: Belanja APBN Regional Papua Barat terealisasi Rp23,31 triliun",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdm0zSkFVTU94RFBzLUlTR2xHUVdrWTc4OWJ1TGNnaVl2dXNaSVB5b19YQnFOTkFETlpHSWZrYWR3UXZPcUh6aWIzR3ZDM09GZ0ZCb004RW4xemNERk5adld2QmxFQ0dnbTVTVTBneElJOVQ1MkFxRkNnTWp6OTlJM2R6alFHSmpVWVcwams1M3FQLXpRRkprNERyUUtBRHJQZlljNXQ2SGFObFdMUzdHem9jTdIBuAFBVV95cUxOQ2hVYTFmWl9YZG51SWlkYldqT212b1NHQmF4bVVKd1M1Wm9HMllHYnFtb09tdF8tYkdUa3VBRmg4d2p4S0FWUFp4OGVBalN0R04wTVc0YUNmTUk0X1FNQ0k3ZE1lU1NfMFFLY294ZWQ0VUpWQjVzblk1ckVqcWJHcHVlWFAxY05VNlBRTFJkZU1HUHVnU21xSmkzZDM1eEJrTDFXQU91QlNyckVSQzY0QjlxRGU3NTdY?oc=5"
+      },
+      {
+        "date": "2026-12-22T14:31:27+00:00",
+        "host": "mediakeuangan.kemenkeu.go.id",
+        "outlet": "Kementerian Keuangan",
+        "title": "Realisasi Belanja Negara Rp3.383,7 T, APBN Tetap Jadi Peredam Guncangan",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDNQVlZoRkF5cmlQZjh5LVl6OEY1YmlubjdmQ004WlBPT0Znc3pmNWtQVjBScXlBWXBCbW9KSDVaVERIWjBaajNwNFZBSmlRZEMtSjVpNzUwdFZ1dTdsYUhJN2pDLTBMTTVOUXBwZXItX2tFcmFGUTRkYzNWcDhCclQxRWFOUzZwUTJFekJFbm1Uck56eGs0Z2duMHJfNkNXRF9mUnhSS1JWeVRhNWUzR3VLMFk3ZDRwTFE?oc=5"
+      },
       {
         "date": "2026-12-22T12:44:16+00:00",
         "host": "nasional.kontan.co.id",
@@ -1381,99 +1402,92 @@
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTHUzajRPMWNFY0pCYXRNVjZHc3hJVU55SFhIZ0FLLTlfcERGcWNTSmQ2bHd3MDZ1X2d4ZFR2OHcyRUozT0tZbk1QeTVDV3lrUVVjZkVLQWVfNnpiR2s0c01vZEZ1QzhvWWpmUXgwcnBkb1FSUmNkVDh6blViaXRnWkdhSFFRck1oRXVTelZMemJGUDVJODlpTk9ZTXVvb1RfRm1QLTg5NUxKd9IBnwFBVV95cUxOSkRFTGZja3JoYmdKaFY0dEYwc29WM3hkMVV3VHZWb0dSR3F3ajN3LUdZTkFUZXhZNkQwdGRyQmxSdkFrNHJuSW1aVTlWTUlEUWpENUVmWWJ5Qk5RQ0tWRGp5dzY3UVhySXNLNXdGZmE1QXBJM1paeVljRHVPYlVPR2xveGdvMWN6dnl6TTVFeGg0NkVGYmdjRGlKSzRsSEE?oc=5"
       },
       {
-        "date": "2026-12-22T02:30:00+00:00",
-        "host": "mediakeuangan.kemenkeu.go.id",
-        "outlet": "Kementerian Keuangan",
-        "title": "Realisasi Belanja Negara Rp3.383,7 T, APBN Tetap Jadi Peredam Guncangan",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTDNQVlZoRkF5cmlQZjh5LVl6OEY1YmlubjdmQ004WlBPT0Znc3pmNWtQVjBScXlBWXBCbW9KSDVaVERIWjBaajNwNFZBSmlRZEMtSjVpNzUwdFZ1dTdsYUhJN2pDLTBMTTVOUXBwZXItX2tFcmFGUTRkYzNWcDhCclQxRWFOUzZwUTJFekJFbm1Uck56eGs0Z2duMHJfNkNXRF9mUnhSS1JWeVRhNWUzR3VLMFk3ZDRwTFE?oc=5"
-      },
-      {
         "date": "2026-12-21T09:42:21+00:00",
         "host": "www.liputan6.com",
         "outlet": "Liputan6.com",
         "title": "Rupiah Menguat, Pasar Dibayangi Defisit APBN 2027",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVXJhZ2swYXNkMzFnR0hoM0ZDRk1hNVZSMGJmWmZBUlBtLVpDM1VfV1JzRXNETDE3TXNxLTJaZC1adDB5R2xCU0dCZENicjZjWWdFbzVCUFBRRDFRdXhVNXJ5bE9iRE96SG5tLV9JekViMjRTNVV1ZS1tb2VBZ1NGYTV4Tm9IRVdDLVUzbGNHeHNIUmxieEtNYdIBjgFBVV95cUxNYkwwUXhoeGdEUEYzdE5SODBkWTBuRlpMNHZyZTFqdS1VT2VHenJWVUZ1MG5uYUlJTEloWjFFbzVLVWdXUmdWNG1FcnVIQ1NPb3FGLWpFNlZOQ0xvMll6cktNY0FVMTZtOGdPenZ2NTJkd1gxZm5WZmt2TjE3dTZqU1NzSFMydHMzMGNRTENR?oc=5"
-      },
-      {
-        "date": "2026-12-21T09:08:30+00:00",
-        "host": "www.antaranews.com",
-        "outlet": "ANTARA News",
-        "title": "Rupiah menguat seiring respons positif atas terbitnya rincian APBN",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY21ONjMxMElsSFktcjRPVnRpbVdnSTdRNHFMbWFGY2xLYk9NcGxWbEFFdWJiazU5YnY3Q0pJckpNMkg3UGFKME90eVc3SUdhTGR3LVFmdDFleVo5T20tN2ZBb2x2aWpkUVRueXFmelRfREZhTlBnM2tXRmlqM0hpQU04QXVmdE5mMlk1bl92R1NyeDdGX3FjWGxMcFRLZGhQZW45cnc4aFoyRmpG0gGvAUFVX3lxTE1KLXJkbHRWdWFvSnFENGg4LXpKTnI2YW82U1dtb041U0ZJQ3VERVJORy0wUDNMNXZzZGtfZFB2emxYWnpSRFRkd1loQ3d4ZjkwNmhNUU9tMmRmUFhpY2JPYUhZYWw1anlyQlB0YkZYUFFfTnNVaXVmVEotSDFOVk1UN3N1NHE1T19nd3NIenotaVRCb0k1V2ZNQkp1ajBBbThlamhya0tWOHFRNTc3c0E?oc=5"
-      },
-      {
-        "date": "2026-12-21T09:03:00+00:00",
-        "host": "money.kompas.com",
-        "outlet": "Kompas.com",
-        "title": "Rupiah Menguat, Defisit APBN 2027 Jadi Perhatian Investor",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZDRQcC1Rc1EyVkRISXluZVlTbHMyTWlEODRiREp0VmtWUnk2NzBPMkZ5VjNnVm1PSUozYlZDcmlybUctWjZWTjlPUDVTc0g1aUt5OXFzN3JDMHBUYUVlSV94Y0swdkF6eUFZT1JpXzAzZWZWM1duZ2s4M2FDZGdOVWlMSFVSZXdMMUlfQU5JUGZOUDRIbTBMZE9WOTBLN2RlUm9Oc3Q4T1JqcUU?oc=5"
       }
     ],
     "integrity": [
       {
-        "date": "2026-12-22T13:10:07+00:00",
+        "date": "2026-12-22T17:20:57+00:00",
         "host": "news.detik.com",
         "outlet": "detikNews",
-        "title": "Pimpinan KPK Bicara Opsi Pilkada Lewat DPRD: Kerugian Negara Semakin Kecil",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSlhaX0IyVHQ1TVN1MmNwZFRzQkNCYTlOZUg2TkdxWDdZVVNtMDJYcVdyb3FoZW5oTXlfUllWUVhWakZQZGRKaUlrdXlpRmlPNW03Wm9xS0JrclNvSTQyY042Qm5OczE0MW1HR054em1HR0JZNzI3cDNGZ0pZYkNFbEhyeUFibVBkYURETmwtNEJvSnZJVjI5SnVNRTFEZW1RQjJoOF9WRTFZU3JmV0h1MWVMWdIBuAFBVV95cUxPWXZ6ZE9WVWdOYWRUWWRXREF1NHVGTmtjV2thRjB1SmxoMWVfYnJ3SkFkNml6bnQ2TC13VDZqVlUwb2tpRG9adjNfb01KVGRnWmtUUThWODhuSnlKQVFQSUNOZWJjaHZmQU85UVNrZzRqQ0ZLOWpXN0UyZHpMV1pFZ0pmcDM0b3d2VW9BVF9DRUk3Q2lVQ3FKZE4zVldDTkdGY0VucWJ6OEZBTWIwQlNCY1NtLTlqcGxo?oc=5"
+        "title": "KPK Ungkap Dito Ariotedjo Bantu Beri Kesaksian yang Dibutuhkan di Kasus Haji",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNa24wQklnZlFHNUFTQUU5Qk9KZ2ZmMGJvTm1sd1FSOXRWUDQ2TXFTdXpjYlpiRXhnVDgwcGdHLWw5elBpOGd1YlYtdEJSSlVCeUNFV3dxVVd5TWRfUWRycTNtUlFxa3BFNmR3X2dWYnNXcC0wd1V4bHN3aVFoeDVxdThsUlpjZGkxV2RRSjk0OTdNTW9FSlVkWTJvVVVJVEJlamk2QWRxcmpaQkV4N201Zmw4RDhjVGfSAbwBQVVfeXFMT0RaTUFzcXB2MXpySnZaNkl1TmNhdVFMcEQwWVFWbU5vcU5qYzNmWEUzQVUzdUg0eEIyNVRfS2QwdC1ZeW9LdGVscGZyQjJMb0Q5NllwaFVyWmRfRU10MGZyWnAzTy1wZUJocWdLMnZsUjUwcE02WFZYMjRIUWVkNDNiS2tiM2VPaUZGbnBPNkhuSzA3SDQ4X0t0YkZDNURfeVUtR2xsZmczSy1zbVhoRVc2VjNaYVFYRUwtRWs?oc=5"
       },
       {
-        "date": "2026-12-22T12:38:24+00:00",
-        "host": "nasional.kontan.co.id",
-        "outlet": "kontan.co.id",
-        "title": "KPK Pulihkan Aset Hasil Korupsi Sebesar Rp 642 Miliar Sepanjang 2026",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOFIySEIweGZ3TlNVT3BXNHF6enFLT0dWd3daQmtYOTFUNnFzR0l1T0VMYk8wNVVqZ1V6eG5YUC0zeXNKX19QeUpYZXZxTDN6aUVaVFJfTU5tTW5vT1JHS3pFRVBWT0FhQ1FBbDVLTUc0LUtfVTZOZWUydXlQNkJlSV9aTXFESkVpbmQ3cWNaMGlXM2F2anUzU1p4TnNnX2txR255Y3l30gGfAUFVX3lxTE03aUxubUl5OG5RcHBHalF4RzIwMjFfWkZMTnh1Y3ZvQlh4UVJCTjVScWhNVDFJX0sxTnpGMTdBWDZWVWM2WEVSM1RNT1NNY1VLZ0loelpncVVSMXJzZklWeVdLdWxfeGRHWXNCRjVHcnI4bTdXcENkTTFUb3dtWXFNc0g3LTc4SzBCdllvY29FcWYxLVBJc3ZqSkttTlB2bw?oc=5"
+        "date": "2026-12-22T17:08:00+00:00",
+        "host": "news.detik.com",
+        "outlet": "detikNews",
+        "title": "KPK soal 9 Saksi yang Cabut BAP Kasus Kuota Haji: Hanya Koreksi Keterangan",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRmY1Z3pmeVpsWjhlUjFpeXRYdW00UGRRMFd0czNpVXhmNnNmWG54ZUI3SUJtcWJpUlVQQWNaSkRTbTQyNmUyQlFabmlxU2RUSGZoc1pWdjJuSVBKNFhXdTRreHBIT2RpdnZNc2RRZ0FaVEFZcWI4R0J1emtEM3NnX3lCMF9mRU5OeGRMZFVSbTc1Y01keUY2RFItUEVjOC0yZUJ3RjU1cnJvOUJIQm5jYUUwa9IBuAFBVV95cUxQSDFQUjB0OFRWRExWSzhHZ3pNUEZxdXFydU1QcmVvV25hWVAzdEtqd1BuOU9MQkFiYmxSS2d2aFEzejhYaUl4aUVCTjdWN01WSTlFN1V5S2pSRm5VV0syOXB2RzVzbzBrTzNMY1BOYXA1SDFLd0Rzc3l0WUhjMWNlNkxWQ0pjNkFJWnpVU2hvQlpoeHpDMlMyN2stckN1TXhIenZsSG9VOU9VTW1VVjNIRGphVjNfZWQ1?oc=5"
       },
       {
-        "date": "2026-12-22T12:22:30+00:00",
+        "date": "2026-12-22T16:43:38+00:00",
+        "host": "news.detik.com",
+        "outlet": "detikNews",
+        "title": "KPK: Korupsi Kuota Haji Rugikan Jemaah dan Cederai Keadilan Masyarakat",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOGxLeDBxdm9hQldWdjdEVUxOdXFaS0tmUll1YkEtTXV3ODhKVGZLaXgyOXVUZV9kR1pvS3Rma0N4elM1T25wd1YtdzlqME9yeDFTNm4tVWZBTGZZcHBMVDdSd2IzWFA4QXFZclhnWW9pYlFOWXRlYnc4MHA3VWd6OWRsajZ2c2Z0Rkh6dnNleHFENHhNenQ2R2pZMkFGRF8zZjJIQkhTUlg4dGF4bkHSAbMBQVVfeXFMUDZ2Wmo0clROZHVxUXJKNm1OM0J2eUY5cVlKWXYxSWNYZ2JxcFF0d3dFdGRzRmJySHU0TGx0RExibmFYYW1xdE4yTGxZMHRMT3lwZ05ONm82M3hLb1BMTU9fR3cwYlpjcDRkQjVVZHZlT2tlckNsS3EtbEREalRjb1V2RTFpTjA4bV9nR0tJTmJmZ255MzQwYWFab2JWNEw0SWE4QzNfTEdYZEhLamptZnpBMTA?oc=5"
+      },
+      {
+        "date": "2026-12-22T16:15:37+00:00",
+        "host": "news.detik.com",
+        "outlet": "detikNews",
+        "title": "KPK Telaah Aliran Duit Percepatan Haji di Putusan Yaqut",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHlyR1pvYVFWODVsRjhqMHU4OWtkLTRoaWNpdWl0a2dRSkZOb2xBcmdBUVV4R2pHZ29yWmNIdzdSclRnUmJ3V1NnSk1lLS14NmZUbHh2eF82cDllb3BCUEQwel9jTlJyR2xYT2hYcHVvXzdjOEJiemRlRjVISWlBMTUzTUNWQVlfQi1vbkJfRFRlelRRaGl1UXhNVdIBoAFBVV95cUxONHJzTURzcU51WVlBUGNBLWluLXlua0VLTDdpeUlYT3Z5NDBnTjFMN25qU292VlVMNkM5blFJV2o1NG1DWXNDSTlKVUVkVm1QWW9OaU5ScFBzYndBcExWaWJxYXNqRTRhaFI0b09McEJGU1VDcnFqOHdiZW1pRTgzZXk0RERGSkU0YThiaE54S3hDZ3pkYzYxN0RLeXh3MDFh?oc=5"
+      },
+      {
+        "date": "2026-12-22T15:55:00+00:00",
+        "host": "jatim.antaranews.com",
+        "outlet": "Antara News jatim",
+        "title": "KPK kembali periksa tersangka kasus hibah pokmas",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcjRCUWdYTXZMQ2c2clcwbVlfaG5aaF96M3BRRENRWVRnbEw0a1NjSVotczNzT3dHX3h2Mk96YXhoeExNcGpia1FRR1JPcG93TmJndHRCRWo0VEZRaTFkZVlXNG1xQkdjUFUtaTl3cXZVbTJubXExS0tlaVhIcTFBTFMtenlaNEtra1liaVhnX2JUV0JDOTVN0gGcAUFVX3lxTE9mcW5FREgtdTNnTWJ3MEdzMTV4bndXUjZXUjJsdldrcUtOWGEyaDZEWkdHS1BvclFoZnJjU2p4Um5KV2FpR0thbmw0RGh2R3g4WGdGeDUxS0R2YldfWXBwUWxGM185Rks0eFVBTzFOczF1SW5Dd0JnZmdXYnNqYmR5cjlEU2YySEIzdE1qNnpzcjdkRmJ0TmpUdVFNcg?oc=5"
+      },
+      {
+        "date": "2026-12-22T15:24:48+00:00",
         "host": "www.hukumonline.com",
         "outlet": "Hukumonline",
         "title": "Perang Melawan Korupsi, KPK Satukan Komitmen Pemerintah Pusat dan Daerah",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLWZleEQ5NGNQWjhCZUJjMUw2SE5CTlZpeFZzLTlPMndFSkM4NzJsZHl5bmFMd0dPLWxhNVFVeEN3UTBfNGd3SjJqNlFxZlB1VU5lMTlWQXB6aU5QY1JNYnZQeGJ2d29HTXNOTXdZRllkb1lBQmljb1AyUDU2dEhnOTZuVnpReDJBNW50UWYwS215NDZ2RkV0bmJJNm4wc01vLTVNRE01cHBUbF9RdUczWUZNNHBCSlNJSHBDMGMtZTdXM1ZwdHZVUHdB?oc=5"
       },
       {
-        "date": "2026-12-22T11:27:08+00:00",
-        "host": "www.cnbcindonesia.com",
-        "outlet": "CNBC Indonesia",
-        "title": "Eks Menag Yaqut Cholil Qoumas Divonis 6 Tahun Penjara, KPK Buka Suara",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTnFXS2pSLVUyci1pOVk4ZkV3aGNGS1lOODNWeW1KVWRMbGFSVmhNLXV0eFFSVkw2bWNta3RTdjk4bndlZHBOUnRXOXNKaDRDbWl4YVZyd0MyMUpRMkNQOHZCazRMcmtSeTRSd2ozNUxSRnhOOGh0SGVfTGh2RlM4b2NERHMxNjlJMktpODZGN1k5Q2ZrekJOeVQ1akd4cllnTEZXSjk0LXlMT3Z5LUUzTE5saDNwRW1iRVBGTC1EU21XUGdweXfSAcsBQVVfeXFMUG0xNVJvc2NqaE5ZbFRKNFlPM19PSm1yaFF3MUx0Z1FfVkx3ZEwwYlhIeENrRnJLZEpuRjAyTFI3N2ZCTndJRG5MLTdfM0s0QVJNVzB3VW1zOHVzTm94V2FPbi1kMmZIQ2Q5cHczTVJIT2pKRzdEby0tVEgzZE9tMDFDampwTE9MWnNwY21LUWRHd3JyZlRkQVJmTE5faTV4TkVZRUlDYVJnaTNjZkl2clpmbEd1ME5oenhZSHhoNVk3bU5qd2FEMGxZQ3c?oc=5"
+        "date": "2026-12-22T14:38:50+00:00",
+        "host": "megapolitan.antaranews.com",
+        "outlet": "ANTARA News Megapolitan",
+        "title": "KPK sebut empat hal yang perlu diatur dalam revisi UU Tipikor",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJrc0hwa01OUklOYzExRXZ4SXlBRldsMURteEp3Sm0wMmcxWmlya3VYM0R5ZTJaLTlyYlVLTWp0dmxYd3ZLd1ZabDFnTHQxYU8yY0JBbVFHa1dJZWJDSnRuYS1NMjRBTm5fOGI5VGhWUXRNU2o0Y0lUX0x4RzNtc2VKcmlzV1RSWjFlZ1ZvOFBMUjZhWjRuLXh0TVpQcEhCU0xwR2doNmd6Z1Q5d3N30gG0AUFVX3lxTE16V2x1endkS0l5cjRPWjZ1SFA5RVNhRDd4N0hHQ2laaVZyN3gwaUluOG5welJ1ektjVEFndFE5RExNUEQ4WXVsMGJ6aE1oTEoyVVQ1Q0xmbjdZeWZhY0tQWkh2bERNNnkyMHVGUkdUdGlKWDR5M0NvakdDdXZmOUF4Ym1KTV9JT1VYNm9QdDJDOEdoNHUyOXNwYTVRREwxV0xPU05naUhIam1ic0lpYU5IODFhRg?oc=5"
       },
       {
-        "date": "2026-12-22T11:26:00+00:00",
-        "host": "kumparan.com",
-        "outlet": "Kumparan.com",
-        "title": "KPK Terima 4.852 Laporan Dugaan Korupsi Sepanjang 2026, 1.211 Telah Ditelaah - kumparan.com",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTzRQVFJhVmV5SUUtSGtqUzNpQzBNUkdXeVh0NWFMTjhlT3JOaFB0bDBoVkpFdU0xOWZZeDRndlVXUW92OThSZlV0dlAzay1OVEhaNU1IQlNiUVpWZi1FZGE4b3REOXBxNWFuU3huRHdtYUhyZXVhQVc5MlJiZlp5bXhhbFA5SW41MXp2TkttTFpYMkMxdERMMjJvNWJ4LURNNFVVbXBJUzdCNS1NX1M1WUUzVndTZEd2d3ViWmpR0gHGAUFVX3lxTE9GcXh5WnNHT2ZWVU1aMkVQSkwtdHBFYnQ2dm5ORmszc1lacGN5dlp0WlpDSGZLNWRKZ3NwRHZwcmNjOGtLXzBfbEJmQzIwNzc5UmlQcG8xcm9OVHNGX3RxQzVtajFPaUxzWnVBUGRLVnVPNGNIeE1nOVdaZVNIdjdZWnc3M0w5VURIWWJodjVrUWlsYVhXM1VPOTZhWXJaX2J2RF8zeUc5ckR0NXJkWFowaDhVWGF0OVFtMllHN3pvbHo2UV9MQQ?oc=5"
-      },
-      {
-        "date": "2026-12-22T11:18:32+00:00",
-        "host": "www.kpk.go.id",
-        "outlet": "KPK",
-        "title": "Stranas PK Luncurkan 14 Aksi Pencegahan Korupsi 2027–2028",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdll5MnQ2ek1BNGNPR1NSZkV3NWFkZk93bXh6X09LbWo1UGhZWWJVYWgzTUpURW5KVXlNTDdVVHplUm5GMkZJYUFXSGlHRDUwUlAxU09KbXAwVWVBZXJLZl9DNDlEcDRhdm5ISEhHNDVYVVpLN183WnlVOXVYTFpJZVEzU2FlTkQyNlF1QTRFNjV5MFVUX29Mdm10QWJtQm16YlgtbURBY0Q?oc=5"
-      },
-      {
-        "date": "2026-12-22T10:51:03+00:00",
-        "host": "news.detik.com",
-        "outlet": "detikNews",
-        "title": "KPK Apresiasi Putusan Hakim Nyatakan Yaqut Bersalah di Kasus Kuota Haji",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR05XOTRiNE1IbU8wVEY1NnhUcVpjZk1rRHNSdlk2SEpDQWltdGZwblNNS3dpZklpSDhpclN6NExOQU1rMjVGVG5HWElaWW0yc1VNdDZidDBWNWhGdTdnUHpueDhRODdjazI0eV9RZWFtRW5WQjdMVzdxQ1d0dW9MMVZWZHBOcldHSDQwX1RRWVZwR2FIdUJ5LW5FT0RGR3VOT2JiSlJRWUdGOVBVeW1ZSdIBtgFBVV95cUxPQl94VjBIM0VaRmxjOXEzMGd6Z1BRMGtSbkU0QklhQ0drcWNMczVtRGtsc2taZGtGOGlYZzAxTHRlQmFpc20wY1Bnblp2TnlfMHR3NmYtTlVJbUpwcElMVks2VG05djltMmRxSy1SajlMdzJDMWhZNzctRjlHN0JrU1oyX293WkFpdEJBUF90QTF3WjRMeHBVbDVSVVR2akoyZTNsRXV5T0lCODktVnRTRmNkckF5QQ?oc=5"
-      },
-      {
-        "date": "2026-12-22T10:16:00+00:00",
-        "host": "kumparan.com",
-        "outlet": "Kumparan.com",
-        "title": "KPK Klaim Pulihkan Aset dari Tindak Pidana Korupsi Capai Rp 642 Miliar Pada 2026 - kumparan.com",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVm9pODNIRTJMbVVqVWNMTEdKM2xxUjV6MU5qOFVjRDhfSUQtbDdLS0tLczg2RnVyWGgyWExIZVJKX0N1dDNyYTh4RTRhZGNVUkVoWWRSVHBXMnVwQjBoc0xuNVdjTGROalNfWHJWU3c4MVloT1c0WEstd3I5S0JhNDVMTE1SemRyRkR4YUZZYUdTeVAxckpCVjRLTXVXSG1yZjlsUnE2dzkxZUVLamdrd1VRbDNfZFNpcV9rcFEwREZSTE5f0gHMAUFVX3lxTE1ONEprcW9rVG02X3FfbkcyTlZhQTMyMVdCWWdBT2FxQzRVN25Ld0NWeDl6MHZ0Q0JkWUNPYkc1ek0tb0JZT0QtbmpDTGFocGFmN0RsRXVscW9YQkhCcVp4ZjNhSDZ3RkRwbHpuOURwdkQ4NFNURHg4Tld5MWUzYmtKM3A3c1J6NlJaZWZJRDVkVFRDUjB2R2JQdVdpcTl5OE9nc0Z2LTBTWU1RVHRaaFRrYjE1ZlhnaU1ueXgxaEtWNllzVV9GV21meEhSUA?oc=5"
+        "date": "2026-12-22T14:11:24+00:00",
+        "host": "m.antaranews.com",
+        "outlet": "ANTARA News",
+        "title": "KPK sebut empat hal yang belum diatur dalam UU Tipikor",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOHFuekN2U3c4MTR5RHpaMi1yT3hGZVZmVjloOXdwaF9rM2RScmNEU1hmdldhVDE4eC15ZmIzRl9vclp4SllsTEZFVHVINTN6LUpaMWJiZzlwQ21JT3F0eDIxTEpxdC1IRExlcHRULTFicThyTlBpV0g4SFRiVEhJRk42R0FqeTdlaE9xOGRTaEVhZzZycm5xRm0tbk5OV1HSAZ8BQVVfeXFMTzhxbnpDdlN3ODE0eUR6WjItck94RmVWZlY5aDl3cGhfazNkUnJjRFNYZnZXYVQxOHgteWZiM0Zfb3JaeEpZbExGRVR1SDUzei1KWjFiYmc5cENtSU9xdHgyMUxKcXQtSERMZXB0VC0xYnE4ck5QaVdIOEhUYlRISUZONkdBank3ZWhPcThkU2hFYWc2cnJucUZtLW5OTldR?oc=5"
       }
     ],
     "meals": [
+      {
+        "date": "2026-12-22T13:36:36+00:00",
+        "host": "nasional.kompas.com",
+        "outlet": "Kompas.com",
+        "title": "Foto : BGN Pastikan Kapasitas Produksi MBG dari Dapur SPPG Sesuai Jumlah Penerima Manfaat Halaman 1",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPU2hhWFprUTJIZnVCa2lPTl9IaVZwd1hMQjl6U1FGR1dxSFVWTDNHZUw4YVg5d29fSkhjS0NFOHltV2MzSXlOX1l5T2R5VTFaSWdtRDQxcGhZYTJYSTUwbV80YVRPMnZJLVdYT1BNQk9SWnRQNEU1NVBZdVVrUjlvS0MzT0hHcEFBMWhEdzFKaWM5c3k2SlIwZGFUR2ZPM3kzWGI0eEtsUEJkR1kyWm1hTXlPcXU2NU94c0w3SVIyalZyYUtrd2xDQzlHVHRLYlZq?oc=5"
+      },
       {
         "date": "2026-12-22T13:29:00+00:00",
         "host": "nasional.kompas.com",
         "outlet": "Kompas.com",
         "title": "BGN Pastikan Kapasitas Produksi MBG dari Dapur SPPG Sesuai Jumlah Penerima Manfaat",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOEpSU3kzLThaUGotbFVFajFIUG5saTduSHRhVEVwdzRqdGMwZFZ6dU55R3dIZkhYTW85WGU0T00yOTkxZGxMYlg5Q1lMSE9oMFZWS1Budk9jTGZoZVN6alFORUQ4dERLYmhYTzlTcHpsR09VNGFOUUtJUDJhWmFOSGFSeWh4NHJSUndGSWl0Nl9wNFRlZlBTN01DNVlNWTBpdExRR1BRLUNjQ3F6bDA4S05LRkQyWjdVekYycGNJenZtNlJBVVE?oc=5"
+      },
+      {
+        "date": "2026-12-22T12:42:29+00:00",
+        "host": "jogja.antaranews.com",
+        "outlet": "ANTARA News Yogyakarta",
+        "title": "BGN nilai SPPG memastikan kapasitas dapur sesuai penerima manfaat",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLW1pU0htRDluWUtSclJnSFM0TVRwSnY0a20tRFNzZHc4SVFyZDlVcWJWUWxuRVE4dkNUOGFwWkd1T0txRmhRZVZNVXBKdExTY2RfY29IQWgtMkFvdkxGY2twazNLLXBURV9QeDBtQXdzWkh1bXJneU03Rkd6QjhyanIzS19qOWJoN2JTdTBQM19CajFsbE1ab1BGdmpEazJlQW9hdzFtVld4ZkFZ?oc=5"
       },
       {
         "date": "2026-12-22T12:38:39+00:00",
@@ -1509,23 +1523,16 @@
         "outlet": "detikHealth",
         "title": "BGN Batasi Jarak SPPG ke Sekolah Mulai 2027, Ubah Distribusi MBG",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbmJ5a0VqekFCbS1TanN0SDlpMmM3YmlqRzZ0dmo5MEhhZllKU1JYNDZhaVdOMnlzd3ZJWk9wYUxVeTI0NEZHd2wzNDBWdHdERGw5OFpyNUl4WEd4b3E5QzdvWWQydFZnczYtT1BGLU1XRC1QQTBnRDNlWllITTkxeks2ZV9SWVI2WVBrMXM1dFAxbG4zV0podUpFNWpoamswM1dCenlGNnl3WW5IWFFXS2VvQW1CYWVx0gG-AUFVX3lxTE9TdWNfWnQxT1pEZmkyLW1EVjVPQUk1QjJkaUdJX1VIR0hDYUpMMzdJeVFIWkQyQVFvV3JtNll5MHdqTVZQNmpvd0w2bm9FZzRNdU53Z1RNN1g5U1lSSXVPWF8zYlZrTzhZd29kY1ByYndsS3BPZHVrcWxBektmZ250MEFUVGdUQy1lQUpsTmlsT3VQbXJ6UVBrb1BsNVRIMlRtNUdfUXpFWGtpZ2JTWjFzNjItaWpxRE5sd0E3Mmc?oc=5"
-      },
-      {
-        "date": "2026-12-21T14:12:37+00:00",
-        "host": "nasional.kompas.com",
-        "outlet": "Kompas.com",
-        "title": "Foto : BGN Siapkan Loka MBG, SPPG Diarahkan Prioritaskan Produk UMKM Halaman 1",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaHJOVHRtaWwtRGF3b0ZQQUhib1EtZmtQRnVMWElZdVF3UVRqaEYtUk11MTBHRkJrM3Z2NmZNeFI4VVI1T3JDSnVqWWE1MTVGQWdSX2lmbHhSMXRIX0ljd0d3RzJMRVlDZ2VzUDczZlFwcjhGOGhKUFlYaTZqaTJ0SHU2MjNjYmZJaXpyeUpMN2NyLUdRcHc5SmpuZkVEZndRb3ZERllia1hCUHB1MFpuSjJGOWZHS3dUNktfelpR?oc=5"
-      },
-      {
-        "date": "2026-12-21T14:01:00+00:00",
-        "host": "nasional.kompas.com",
-        "outlet": "Kompas.com",
-        "title": "BGN Siapkan Loka MBG, SPPG Diarahkan Prioritaskan Produk UMKM",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQckJfRVdwUlREWVA3TTJNamNGZkZoNG9fT1NaTVdpenhmeEh6NlFuTGNaUHRIQmN0LTFxT1o3SndjaXotY2FmLUkzT1RkdS01bzFFV3BxWWhhV0tYRjJJSVo1U2MwQlhhbWp2VzltcXBpV0xudUl2MnhOV1hIc0luQTY5T241Zk1vaWJidGxPOFdFaEpLbHZ3cG9PUmZQaDl0dnFYOHBoaGRRME4wUjJVWG9JTQ?oc=5"
       }
     ],
     "poverty": [
+      {
+        "date": "2026-12-22T11:28:56+00:00",
+        "host": "www.kompas.com",
+        "outlet": "Kompas.com",
+        "title": "Foto : CEK FAKTA: Benarkah Angka Kemiskinan Indonesia Paling Rendah pada 2026? Halaman 1",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVHg3MzlqLVlVYnVGc2JpUkFSUXlrT2xlem51YUt3a1puNjVLaHlzTjk4V3R2cGNWaUhBQUdHV2V4eUhiR000ZU4zSGN6ZkFORlJSM3g0UDdNT0xkUmZCS0luQnU3SjJwY0tCNTgyUzZrSDhiVDZONVVaS1NIeWRLcHYzLTRia3VBMjZuWVJsUkRCcldDaFpJTXFfUlJGYkprRXI5emdnNE9lRUFTbU9RNGpzTXU4TEM4NTF5Ykh1amVpODlaUlBPdkt1RkF3VTlqZ1Jn?oc=5"
+      },
       {
         "date": "2026-12-22T10:35:00+00:00",
         "host": "www.tempo.co",
@@ -1545,7 +1552,7 @@
         "host": "www.kompas.com",
         "outlet": "Kompas.com",
         "title": "CEK FAKTA: Benarkah Angka Kemiskinan Indonesia Paling Rendah pada 2026?",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLU1MdHBoNDBZUFNFdlRfUzNzbGhuNlhTWXNoZTBMY1N4UnM3UWx3Z2t6aVFtN0lEV2lLQkVwZW1rNmpiNmpOS21Wd2p5R2NFa3lWeFE4cUh3NHdyTVdjQjdZUF81Rk0yc25DNFR3T29rdmF1RnUxT29CQ1drY1JlZjZ1TmpaYlNGQ3F3SS03b2RESEk1anRYNDRfNDRyUHhaS1RfSTNpb05oWDZpNHNFb1dVVHd6aHh6XzVZRURycWlRWUpWZWNaOA?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdGhuU055SjhkSjFjMU1mbVE4WW1Ta1lEelNhMGx6UzJwbmRsZnQwZmdIdkY3MmdsTFM0cWVreHNIYnFqMnQzT0JCTV9hNng4R3NJUVVSWFp5VUwzZVVWcjVhYUVpTW5YOEk2Nld1MDFteEpSNVE1anRFemVxSDNYNEF2b2lMY1pSSkFvWHBXR1pmeTNOcjhhQWJkbU1fcl9ndURveTlfWFVmWk8xUUpLaEFybTJUcC12bF9EVlZMRUtCUHBzeDF3QW53RGQ4QW83SWlqaQ?oc=5"
       },
       {
         "date": "2026-12-22T08:00:00+00:00",
@@ -1566,7 +1573,7 @@
         "host": "www.kompas.com",
         "outlet": "Kompas.com",
         "title": "[HOAKS] Bank Dunia Tuduh Prabowo Bohong soal Data Kemiskinan",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZWRMUnVaQUdlNHR1d0tLM0pYcEo2Sjhuc0ZjaTFlaDZieExzcG4wQm9mODQyOEpCajN1bTE5cUJaZ3J4eXpJbUVZb1d0VFlwRjMyQzRrcGRaSHJ2ZklYM1R3YU9FbjVEWFlPY1JSZG9oRS1aaTl1QjRhZ01GSHIzWldWT1lMODEtcE9lcVVNbTZYb2J3eUlDVENfWl9vTVRzMGU4cmV2V1puZHpJeFFpQm0wbTFTWVZo?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMUI2bkI4Z0dORlBVWE5TYTlRUFdfbmQwSWU0djBBQzl1RExSTDhCUW4wWDRfVFRIWWEtN2VzcWNvYm1YdHdIR0lnUVhkdkR5TmRyT3FXTjFqajhBa0xZMVVuN2FheHlJcUpqNTZpQ0RvMk11bjJLaEM3MGtveTdNTDdudzRWLVFvWkZNb1RCYWxxdEJ3YjVGdEh0T0wyRThfT1dMQ2ZZSHpURl9feDdpbXdJUkd4eTBaaWlDMTlmUGFvRGc0?oc=5"
       },
       {
         "date": "2026-12-22T04:50:11+00:00",
@@ -1574,13 +1581,6 @@
         "outlet": "CNBC Indonesia",
         "title": "Bansos Lansia & Disabilitas Bisa Diterima Seumur Hidup, Ini Syaratnya",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVGgySUI2bDNQdUhKSkM1dGNyLVRoTzVhRHYwTnhudlFPaTZQdUFjU3NZSWpWdVVBTGg3Ynp5aU42M3p3UDBPT2JCSHdkLWVMX1QzeGtSS0xTSDJTU3MzSmVpeFIwRmdldjJqcWpMQ3RGQTNZZzN6cVV2SXR0RmZ3MFBGWTd4dVRRaW1sZTVQMlFhQkZWd2hJVjBYNl9halhGTG1EU0JCZG9pRnV0RWJtT3lqbFRuTnc2NkNxNG9lcS1xY2_SAcgBQVVfeXFMTlQyWUQ0WjdzeUJEVVJuQ0hJR0hKQThaLXVpWFdKdWZESzB4cGIyX0JNbmxSMUQ3WGF6NHhqOW0yblZUalBHUDlhdk8xemNFYlU1b1RycWNRaFJHbXdNOVdJVXFjUEFDaXY2TVZYLUJMYjRzdWljY2FGRUZJUUxSalM2NlpLN3J2R0ZEaUhrdGJmdHVKYS04bjhUVGFvSU1uM2hSeTNQWk11ZC1QU1p1S1A5UmJ0N2VmM2hkekZ3Rm84cnB6RUt0RHg?oc=5"
-      },
-      {
-        "date": "2026-12-21T14:23:48+00:00",
-        "host": "finance.detik.com",
-        "outlet": "detikFinance",
-        "title": "Beda Tingkat Kemiskinan RI Versi BPS dan Bank Dunia",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWkpRTHlBckVYQURPTXNQOEdhMDloQU00SkwwUlctZjlGQXdlaUJhZHBCNHFDOVVUOFlPZWp3Q1lSWUs0R1NnSWc4N1BKcDFTQy1nbFdvSXdrXzNldjBEYlRLT0dUMU9PQkNxaDJGU211SVNfWGs5RVlPREUxUC1ILWhIRll6SVdRYkpzNWp6RVhFSjd1Z3B6WVRpT3ZjR1h4ZFpGVV91SnBnWXozSVHSAbMBQVVfeXFMTzJMcmdZQVFHM0ZvTDByMzIxWlJ6WWRlZC1Ia2dMRE5nWEpTYjh0Y0N0dXRRWkVJaWxja2RITXB1YTV2b3hYbWpnb01VNFE3Y3YwajdsWE1reE40Y0V0N3lpMkNaZlpIWEF4MzRiY19pd0hhSm1kcHhCaGM5UnBjN2IxV2tLZGxkRGVjUE9tLXFTb2tvYzJmbng5VWtiZTBRR2kwNGpvZVhHNndxTE1VOWNUWjg?oc=5"
       }
     ],
     "promises": [
@@ -1593,17 +1593,17 @@
       },
       {
         "date": "2026-12-14T08:00:00+00:00",
-        "host": "katadata.co.id",
-        "outlet": "Katadata.co.id",
-        "title": "Janji Prabowo di Forum Bisnis AS: Pangkas BUMN hingga Efisiensi dengan AI",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb2twajNZUWJRN2NpYnd6Q2NhN0FmWHhxUy1hTDJGQXVFZ1B2N2lOU2tzUmkyTXRSbXJyUWgwMlNoRmp1MEFNRWpuaFM0d1FUTVkxTGxMYW05ZTNUYmVaUnZNa01qUUZlckFkMVhONWRmWVJVeHRzRnM1T0JvalpuMlpQQk9xS2YxdnZOLXRIbEF2Xy1CZG1zbVRfMVprbkUyUlotLTI3MVBzRFQ3endqTHFKci1XUkpKV1ZXT2lqMG5KaEHSAcgBQVVfeXFMT1I2ZTlvVkszWnNwVTdXbjRiYjZuRmltM3o1TnQxSGNvdUlYemNuTU1NX0xxMVpYSmhWYkhRYWYtLU1GSGxaeFJXS3VndE1jbnFwakF5LVBVekZyemMtREFQOVRhb1BfMGpUbWYtNmI2TXlLdERHT3hxRG1iSDhqeU9GaThfUTdpZHFwN2Jldkpna2NqVkZnSE95ZjNlR0lFX2M2RjFpbXF6WE1hdTNIZlplcEJSR2psTGl6SDV4eE92MVpUX0JDaUo?oc=5"
-      },
-      {
-        "date": "2026-12-14T04:16:03+00:00",
         "host": "ekonomi.bisnis.com",
         "outlet": "Bisnis.com - Ekonomi",
         "title": "Prabowo Target 70 BUMN Tersisa Agustus 2027",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOUxXZHZydzFVRkJtSGQxNFYxMUdnQmw5U3hqdmdhbVloUUZrMjk1RG93X1JWMGZmNEZNY0dNeEtNaVB5VE0zNjRCVEVKRGtjNkU5alItNGVuQ3otR1Y1cktLX2RDQVhyZ19jSG94YmZLZXJsMGF5YlJQbzYxbkIzRHE2Njg4TXJVZUM4Xy1UOFdEZFJZaXdpU21B?oc=5"
+      },
+      {
+        "date": "2026-12-14T08:00:00+00:00",
+        "host": "katadata.co.id",
+        "outlet": "Katadata.co.id",
+        "title": "Janji Prabowo di Forum Bisnis AS: Pangkas BUMN hingga Efisiensi dengan AI",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb2twajNZUWJRN2NpYnd6Q2NhN0FmWHhxUy1hTDJGQXVFZ1B2N2lOU2tzUmkyTXRSbXJyUWgwMlNoRmp1MEFNRWpuaFM0d1FUTVkxTGxMYW05ZTNUYmVaUnZNa01qUUZlckFkMVhONWRmWVJVeHRzRnM1T0JvalpuMlpQQk9xS2YxdnZOLXRIbEF2Xy1CZG1zbVRfMVprbkUyUlotLTI3MVBzRFQ3endqTHFKci1XUkpKV1ZXT2lqMG5KaEHSAcgBQVVfeXFMT1I2ZTlvVkszWnNwVTdXbjRiYjZuRmltM3o1TnQxSGNvdUlYemNuTU1NX0xxMVpYSmhWYkhRYWYtLU1GSGxaeFJXS3VndE1jbnFwakF5LVBVekZyemMtREFQOVRhb1BfMGpUbWYtNmI2TXlLdERHT3hxRG1iSDhqeU9GaThfUTdpZHFwN2Jldkpna2NqVkZnSE95ZjNlR0lFX2M2RjFpbXF6WE1hdTNIZlplcEJSR2psTGl6SDV4eE92MVpUX0JDaUo?oc=5"
       },
       {
         "date": "2026-12-12T08:00:00+00:00",
@@ -1667,7 +1667,7 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQkdIa2t6TU0wQ1Ywb1lFZjNpVmZiZlE0Wms0LVJPWDVlYkJXUS1HNUVJc2p5MUY3aE52NE5VWlJnZWtDT0s2ZVMtS0Q3eHRYTHhscWhWVTJ2aFc4d2VweTRubjd6djA5T0NtdjhzYVB3R3B1QXl0M2dRSzVidGQ1RzdvcjRqM0o5T1IwWEVfb3ZhVzVvU2sxbHBxTGJGRE9UUm9UTGlEU2VoNGFEVDB4Wg?oc=5"
     },
     {
-      "date": "2026-12-22T09:56:15+00:00",
+      "date": "2026-12-22T09:56:34+00:00",
       "host": "www.investing.com",
       "outlet": "Investing.com",
       "title": "Indonesia stocks lower at close of trade; IDX Composite Index down 0.10%",
@@ -1695,18 +1695,18 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVFVWWnZQM1lzZV96V083UFMweXN5MTk1LWs2Z09xdGdRTk90d3lDRFgxc2NBUGxxUGczRndDeG5PSjlkZGlzQ0k5XzZYU1BFSGY0eGQ1SzNJTEtsUU12TWhhcGF1RlhEaHdlUTE5VFVWOGZHeHhxd0Qta2t2azN0QnFJX1J2UFEyWDdaWGt4aGZ2RjhSaGR6bQ?oc=5"
     },
     {
-      "date": "2026-12-19T02:00:09+00:00",
-      "host": "www.scmp.com",
-      "outlet": "South China Morning Post",
-      "title": "Indonesia’s new vice-president chases trust after deadly Papua riots",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbm1KcTJudVZYdzdnLXhtNGNBZXRCRjc0MGxMTlJCaDdVcmN3S0dCa2lRUnlfdjRoc1d1Q3U5WFVxa0RNWENYQkYxajRvMGJxeUdIOE4zLWNkSUlSc3g0dC1ucmlBbnVESGdLeWJYT2YzNDZJNHVkQU1RaUwxRDUyOFI3MWZER0lzY1ZjYVpBWi1BLTBLTTVFa01tNXp2QXVuNWlBR3Y2aVNTcnhJemVHUmQ2Mlpudy1fVjNmU0g3U1LSAcABQVVfeXFMTlk5OGZKdnFBYlVSd1htemxNUVFwcG5BVDRWZWdPWkxfZDVpZkt6ZmVTeTYtaUdJVHdjMkMwdnU0UFhsX1Y0Vi1kanVyYV8xQ1hpN1R0eHdCdHlpMmMydXdOdHVfUmZZamFHcVQ1X2lPTnV4QTlmVjJGVUFoak1RUklYbmFxbmtYYjB1MWYyU1RVYWc1UVFWWWhZaGFDNm1lbTlPRVRZeFJURGd0Y0tReTlMMlY3eUZkVHhxY25pcWto?oc=5"
-    },
-    {
       "date": "2026-12-18T21:05:13+00:00",
       "host": "www.aljazeera.com",
       "outlet": "Al Jazeera",
       "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdWVNSHpGZ0xwOVF1MktaT0YzeFR1bkphUURxdUxYSWFWSXFFZXNRUlotZnlPdGRmZDNPNHhOTm5JRjN2OGhNSE4wZG5hbmdiZjlVbXlXY3UxdTFoeXNwTHRUSkdYa3JoSzJMUHJNSlBwMVg4T0RZWnlsUlM5SFNqTWlzWnVZRDE2SXUzZlZybVhHUlVSQTk0TEdwRmlqU0ZvRGQtSnRET1daQWRpREZJUE15OTjSAboBQVVfeXFMUE9aT3loVDE3a19GTjRNRnY5YmxMYlBwaEcweDltelp2VktOY3RJVFItRWxZMnZSdjRuSDlUelJneDFIWHpBMk56WVBrbzhqTFg5dHBuTGIwZUdnc2RpMHMzY0FycWJEQjlud182Z3RtOW1tbWp5YWlaOU1OdXBKOU51MEZaN3Y2T20wXzN3Mk5wUXMzMnlvT2piNW1TV0Mwa1BDS25TOXRnWGVtVnl1ZktWZG1vSEhJTlhn?oc=5"
+    },
+    {
+      "date": "2026-12-18T19:34:16+00:00",
+      "host": "www.bloomberg.com",
+      "outlet": "Bloomberg.com",
+      "title": "US Blacklists Megaspeed’s Indonesia Affiliate in Crackdown",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSWY4VGNWdFUtVW8zVE1BZ1N1MWk3aHAtSFkxcGdkbVBmQzV4d1l3eWN0cWx6ZTNtSUNJQjBxV0JhaVh5QzFqZ29MRjRlR3RJOVlFMmJQWEh3ZUlPRHUyb2oxMS14SFNMTk1ZVXplWnVTZ1VEMHFmX3o1S01UUUJSOGtHMWxiMVFQN2o4WHMtdXBlT000MjdqWnB6Wml6VWFoMTk0UXRfOS1WUUdoUmZaZnNUNGxkUQ?oc=5"
     },
     {
       "date": "2026-12-18T02:44:00+00:00",
@@ -1728,6 +1728,13 @@
       "outlet": "CNBC",
       "title": "Bank Indonesia likely to follow Fed hikes to keep rupiah assets attractive: Economist",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU2l3YlZ2Z01MVnNfdDFYNUJOYmY3LVZMZDRmRkpid1VWUWZpdlg1TU9WaXlfclNmV2IyOVEweVh6VThKcDU2MEFoSTI5cnVyM19PUF9DWDNmZGxjZ1NFZDctYVAwb0daVTlWZjdUWEZteDE3U3kxbFVlem1NSkpZc0F5VnFQeU1sQjQ4ell2OUhrVkFtMUtiTGhZWjB6YkhoQTQ2bEYzQ2s5b1k?oc=5"
+    },
+    {
+      "date": "2026-12-16T13:29:28+00:00",
+      "host": "thediplomat.com",
+      "outlet": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "title": "Prabowo Centralizes Power in Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jTm43dWNMQU11akU4ME14OHNoMzRQM0V4SlB6emk2Wm1JTkF2cVp6eFJGOFVxQ2l5bWo3SXFvSHN1YmF3U2NmUVdqU3ZJalNuZmxMSWY5RTFCbTBHM3g1RE83cWRPX1ZCY1EtemkwVVRwX2Q3S1AzZUlpZw?oc=5"
     },
     {
       "date": "2026-12-16T12:21:57+00:00",
@@ -1756,13 +1763,6 @@
       "outlet": "Nikkei Asia",
       "title": "Indonesia raises rates for fifth time this year as rupiah slumps",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORkNncjFDcVZmV0FEQWNqXzdnVUxJODhyWHZzNzRyLUt2dklTdE1aYUFleXlLQWh0RDQ2N05FRTg2ODVCV2I3MF95OVZQTkFPVWl4emxFVEtsbXVYbV85TXVqd2hkRy1FYnF2bFAwS0NiWkhDWE1UV2kxWnFkMnZMTW5sSTdvOEdudkdtdVRRUVhTRG1lQXpHazBoUmNJd0VNdDVudWZqc05IY2pTakN3Vjd6X1dVSGM?oc=5"
-    },
-    {
-      "date": "2026-12-16T09:10:22+00:00",
-      "host": "finance.yahoo.com",
-      "outlet": "Yahoo Finance",
-      "title": "Indonesia central bank surprises with rate hike to defend 'too cheap' rupiah",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT2lzVkhxZzdMdVI5Wm5FSGpJSFR4RDh4MjZPWVZJdFJsLWU0SUZraXBHS0FGRzRUSUF1ZDBuU3haLW5oWGU5UEZIMXdzNzd6NkZWWE9ESHA2RW1RZjJHejdzenJWOTNBNHRicE1lWlhreUViVlBqUnpralVWU3RaRXRCQUtDdUM2ck1xbHVGWDd6aXRnVDJ3Z0hjZmxQZGMt?oc=5"
     },
     {
       "date": "2026-12-16T08:25:15+00:00",
