@@ -1084,12 +1084,68 @@
   },
   "photos": [
     {
-      "date": "2026-12-27T13:30:51+00:00",
+      "date": "2026-12-27T22:20:35+00:00",
+      "host": "news.detik.com",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2020/08/04/ilustrasi-koruptor-1_169.jpeg?w=360&q=90",
+      "outlet": "detikNews",
+      "title": "ICW hingga Muhammadiyah Kecam Waka KPK soal Koruptor Cukup Didenda Berlipat",
+      "url": "https://news.detik.com/berita/d-8816124/icw-hingga-muhammadiyah-kecam-waka-kpk-soal-koruptor-cukup-didenda-berlipat"
+    },
+    {
+      "date": "2026-12-27T21:00:13+00:00",
       "host": "www.cnnindonesia.com",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/27/thumbnail-video-1798372821376_169.jpeg?w=360&q=90",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/24/kepadatan-arus-mudik-natal-2026-1798098046447_169.jpeg?w=360&q=90",
       "outlet": "CNN Indonesia",
-      "title": "Detik-detik Penangkapan Bandar Narkoba di Air Itam Sumsel",
-      "url": "https://www.cnnindonesia.com/nasional/20261227184137-16-1443408/detik-detik-penangkapan-bandar-narkoba-di-air-itam-sumsel"
+      "title": "Korlantas Polri: Angka Kecelakaan selama Nataru Turun 12,77 Persen",
+      "url": "https://www.cnnindonesia.com/nasional/20261227213752-12-1443443/korlantas-polri-angka-kecelakaan-selama-nataru-turun-1277-persen"
+    },
+    {
+      "date": "2026-12-27T14:19:50+00:00",
+      "host": "www.cnnindonesia.com",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/27/bri-1798378605932_169.jpeg?w=360&q=90",
+      "outlet": "CNN Indonesia",
+      "title": "Cerita Fitriani Kelola Empat Outlet BRILink Agen Bermodal Rp2 Juta",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261227203347-625-1443434/cerita-fitriani-kelola-empat-outlet-brilink-agen-bermodal-rp2-juta"
+    },
+    {
+      "date": "2026-12-27T21:32:28+00:00",
+      "host": "news.detik.com",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2026/12/27/evakuasi-mayat-di-sungai-badung-kuta-badung-minggu-27122026-1798375697607_169.jpeg?w=360&q=90",
+      "outlet": "detikNews",
+      "title": "Geger! Jasad Pria Membengkak Ditemukan Mengambang di Sungai Bali",
+      "url": "https://news.detik.com/berita/d-8816123/geger-jasad-pria-membengkak-ditemukan-mengambang-di-sungai-bali"
+    },
+    {
+      "date": "2026-12-27T19:01:19+00:00",
+      "host": "www.cnnindonesia.com",
+      "image": "https://akcdn.detik.net.id/visual/2025/10/16/ammar-zoni-dan-sejumlah-tahanan-digiring-ke-nusakambangan-1760581483396_169.jpeg?w=360&q=90",
+      "outlet": "CNN Indonesia",
+      "title": "72 Napi Risiko Tinggi Asal Kaltim Dipindah ke Nusakambangan",
+      "url": "https://www.cnnindonesia.com/nasional/20261227202135-12-1443432/72-napi-risiko-tinggi-asal-kaltim-dipindah-ke-nusakambangan"
+    },
+    {
+      "date": "2026-12-27T13:43:50+00:00",
+      "host": "www.cnnindonesia.com",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/27/bri-1798377368908_169.jpeg?w=360&q=90",
+      "outlet": "CNN Indonesia",
+      "title": "Berdayakan UMKM, BRI Dukung Acuksae Bawa Wastra Nusantara ke AS",
+      "url": "https://www.cnnindonesia.com/ekonomi/20261227201349-625-1443430/berdayakan-umkm-bri-dukung-acuksae-bawa-wastra-nusantara-ke-as"
+    },
+    {
+      "date": "2026-12-27T20:28:42+00:00",
+      "host": "news.detik.com",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2017/07/02/57efc5c4-818a-4e25-9935-6dc21a17f9d0_169.jpg?w=360&q=90",
+      "outlet": "detikNews",
+      "title": "Kecelakaan Helikopter di Nepal, 4 Orang Tewas",
+      "url": "https://news.detik.com/internasional/d-8816108/kecelakaan-helikopter-di-nepal-4-orang-tewas"
+    },
+    {
+      "date": "2026-12-27T18:00:07+00:00",
+      "host": "www.cnnindonesia.com",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/19/jalan-antar-provinsi-tertimbun-material-longsor-1797667156983_169.jpeg?w=360&q=90",
+      "outlet": "CNN Indonesia",
+      "title": "Longsor di Mamuju Sulbar, Akses Jalan Terputus",
+      "url": "https://www.cnnindonesia.com/nasional/20261227203202-20-1443433/longsor-di-mamuju-sulbar-akses-jalan-terputus"
     },
     {
       "date": "2026-12-27T12:59:36+00:00",
@@ -1100,12 +1156,20 @@
       "url": "https://www.cnnindonesia.com/ekonomi/20261227195157-625-1443427/bri-dukung-produk-olahan-garam-cirebon-rama-shinta-tembus-pasar-global"
     },
     {
-      "date": "2026-12-27T13:21:58+00:00",
+      "date": "2026-12-27T19:33:01+00:00",
+      "host": "news.detik.com",
+      "image": "https://akcdn.detik.net.id/community/media/visual/2015/06/18/8528aa02-3faf-4de5-917e-fd9445ba8a2d_169.jpg?w=360&q=90",
+      "outlet": "detikNews",
+      "title": "Pria di Cimahi Ditodong Senpi Diduga Mainan, HP Dirampas Pelaku",
+      "url": "https://news.detik.com/berita/d-8816104/pria-di-cimahi-ditodong-senpi-diduga-mainan-hp-dirampas-pelaku"
+    },
+    {
+      "date": "2026-12-27T17:01:08+00:00",
       "host": "www.cnnindonesia.com",
-      "image": "https://akcdn.detik.net.id/visual/2026/10/07/mrt-jadi-penggerak-mobilitas-warga-25-ribu-orang-padati-blok-m-setiap-hari-1791367427534_169.jpeg?w=360&q=90",
+      "image": "https://akcdn.detik.net.id/visual/2024/03/30/ilustrasi-ledakan-3_169.jpeg?w=360&q=90",
       "outlet": "CNN Indonesia",
-      "title": "Daftar Rute MRT-Transjakarta yang Diperpanjang Selama Konser BTS",
-      "url": "https://www.cnnindonesia.com/nasional/20261227185257-20-1443413/daftar-rute-mrt-transjakarta-yang-diperpanjang-selama-konser-bts"
+      "title": "Kantor DPRP Papua Terbakar, Ruang Server CCTV Hangus",
+      "url": "https://www.cnnindonesia.com/nasional/20261227225508-20-1443450/kantor-dprp-papua-terbakar-ruang-server-cctv-hangus"
     },
     {
       "date": "2026-12-27T12:52:42+00:00",
@@ -1114,75 +1178,18 @@
       "outlet": "CNN Indonesia",
       "title": "FOTO: Menjaring Cuan di Lautan Army",
       "url": "https://www.cnnindonesia.com/ekonomi/20261227191337-94-1443416/foto-menjaring-cuan-di-lautan-army"
-    },
-    {
-      "date": "2026-12-27T12:27:15+00:00",
-      "host": "www.cnnindonesia.com",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/27/bri-1798372653324_169.jpeg?w=360&q=90",
-      "outlet": "CNN Indonesia",
-      "title": "Bersama BRI, Suroso Kembangkan Griya Nasi dan Berdayakan Warga Sekitar",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261227185524-625-1443414/bersama-bri-suroso-kembangkan-griya-nasi-dan-berdayakan-warga-sekitar"
-    },
-    {
-      "date": "2026-12-27T12:10:18+00:00",
-      "host": "www.cnnindonesia.com",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/26/hari-pertama-konser-bts-1798274625738_169.jpeg?w=360&q=90",
-      "outlet": "CNN Indonesia",
-      "title": "Raup Rp858 Juta, Penipu Tiket BTS Pakai Buat DP dan Renovasi Rumah",
-      "url": "https://www.cnnindonesia.com/nasional/20261227174526-12-1443385/raup-rp858-juta-penipu-tiket-bts-pakai-buat-dp-dan-renovasi-rumah"
-    },
-    {
-      "date": "2026-12-27T11:30:25+00:00",
-      "host": "www.cnnindonesia.com",
-      "image": "https://akcdn.detik.net.id/visual/2026/09/04/air-di-kawah-putih-menyusut-akibat-kemarau-panjang-1788504414516_169.jpeg?w=360&q=90",
-      "outlet": "CNN Indonesia",
-      "title": "Kawah Putih Ciwidey Diserbu Wisawatan, Pengunjung Capai 7000 Orang",
-      "url": "https://www.cnnindonesia.com/nasional/20261227171817-20-1443378/kawah-putih-ciwidey-diserbu-wisawatan-pengunjung-capai-7000-orang"
-    },
-    {
-      "date": "2026-12-27T10:40:17+00:00",
-      "host": "www.cnnindonesia.com",
-      "image": "https://akcdn.detik.net.id/visual/2025/02/14/progres-pembangunan-jalan-tol-ikn-1_169.jpeg?w=360&q=90",
-      "outlet": "CNN Indonesia",
-      "title": "Kementerian PU Tawarkan 5 Proyek Tol ke Investor, Ini Daftarnya",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261227164327-92-1443368/kementerian-pu-tawarkan-5-proyek-tol-ke-investor-ini-daftarnya"
-    },
-    {
-      "date": "2026-12-27T11:21:02+00:00",
-      "host": "www.cnnindonesia.com",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/26/army-bts-di-gbk-1798275987969_169.jpeg?w=360&q=90",
-      "outlet": "CNN Indonesia",
-      "title": "Penipu Tiket BTS Gunakan Uang untuk Jalan-jalan ke Luar Negeri",
-      "url": "https://www.cnnindonesia.com/nasional/20261227171502-12-1443375/penipu-tiket-bts-gunakan-uang-untuk-jalan-jalan-ke-luar-negeri"
-    },
-    {
-      "date": "2026-12-27T10:30:00+00:00",
-      "host": "www.cnnindonesia.com",
-      "image": "https://akcdn.detik.net.id/visual/2025/04/06/transmart-full-day-sale-di-transmart-cibubur-1743924507542_169.jpeg?w=360&q=90",
-      "outlet": "CNN Indonesia",
-      "title": "Tahun Baru Saatnya Beberes Rumah, Cek Diskon Perlengkapan di Transmart",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261223142440-97-1442301/tahun-baru-saatnya-beberes-rumah-cek-diskon-perlengkapan-di-transmart"
-    },
-    {
-      "date": "2026-12-27T10:50:31+00:00",
-      "host": "www.cnnindonesia.com",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/27/dj-remix-sikok-bagi-duo-jadi-pilot-narkoba-ke-pesta-1798364161238_169.png?w=360&q=90",
-      "outlet": "CNN Indonesia",
-      "title": "Ledi Bandar Narkoba Sumsel Dulunya Pilot Remix 'Sikok Bagi Duo'",
-      "url": "https://www.cnnindonesia.com/nasional/20261227165024-12-1443371/ledi-bandar-narkoba-sumsel-dulunya-pilot-remix-sikok-bagi-duo"
-    },
-    {
-      "date": "2026-12-27T09:00:00+00:00",
-      "host": "www.cnnindonesia.com",
-      "image": "https://akcdn.detik.net.id/visual/2026/09/04/cuma-300-unit-helm-gigas-x-jecovox-the-sun-bisa-didapat-di-transmart-1788527582717_169.jpeg?w=360&q=90",
-      "outlet": "CNN Indonesia",
-      "title": "Sambut Tahun Baru dengan Sepeda Baru, Ada Diskon Gede di Transmart",
-      "url": "https://www.cnnindonesia.com/ekonomi/20261223141530-97-1442278/sambut-tahun-baru-dengan-sepeda-baru-ada-diskon-gede-di-transmart"
     }
   ],
   "policy": [
     {
-      "date": "2026-12-27T09:29:27+00:00",
+      "date": "2026-12-27T14:24:32+00:00",
+      "host": "www.antaranews.com",
+      "outlet": "ANTARA News",
+      "title": "Pengamat apresiasi Presiden Prabowo libatkan akademisi bahas ekonomi",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWS1WQzhvSUNHcXJwWFFyeGRZWjlITGtBSlpQZGh0Rmc4TTdoWHpSaHMxSGxMUVJ4QTBVdWZEdXh3eU5zUkxrLXJ3QUhuVFZPbmRPY3hvVXJ0cFJQNVR0d3RTSWpELXY0S3BkVVhUaWZkUGhSN3d2bWlPVVRESDEyM2Zmc19nYUtEUjVJTnBMU3NHR1FZcXh1djNKTlB6TTlQeFV0WnVJOVJxVDh2c3NJ0gGyAUFVX3lxTE5ZYkVNaXF5WjJkb3BHMHc2RHpOdExnNWtrT29wQU5oNDFkYV9xMXNleEU2R1JnNkFZU05SR3hHN2VCODUxLUZlWnN6SWlyWkNBVDRMaEdra1hXajFDNW5RNEswel9taERmdnQ1NnBSeXA3WlROb0xoWnUxWS1CZDNGNndPRXFpZ0tyS1lzcTZJTko0WFFqZzBBQWNhU241bkpXUWl5RVcxNW5sd01oSExkOVE?oc=5"
+    },
+    {
+      "date": "2026-12-27T13:55:44+00:00",
       "host": "scloud.setneg.go.id",
       "outlet": "Kementerian Sekretariat Negara",
       "title": "- Kementerian Sekretariat Negara",
@@ -1239,10 +1246,10 @@
     },
     {
       "date": "2026-12-26T13:27:48+00:00",
-      "host": "www.setneg.go.id",
+      "host": "setneg.go.id",
       "outlet": "Kementerian Sekretariat Negara",
       "title": "Akhir Pekan Libur Natal, Presiden Prabowo Berdiskusi dengan Akademisi Ekonomi di Hambalang",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeXhZdEwydzkyX3RTZDhwNHNQdUtUcnRoT25Hdllnd3JYZjVwc0RidHRZT2dCTEs1SGtxbjFQNzhCRkMycW1mZXVsRVlUYWdJeVJhbk9mMXhMYU01SE5Nc1FPZ1lpUTRiZTV5TkZkMXEyMVB0VklyaHJVX1dtN1RZanlkbmQ0bi1jT2FTbnBSbmllSm5GRVZwbVhEM3R3YUlENWdOVHJlSEF3aXhXNm1MWUpGQ0E3R0ZnTGdBX044eldmdkU?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaW5xSFFaSVVMNzdjUlhiVWtfdlF4SFp1YlE5WE1wSVZQUE1zeG1qSTdTSHZqVXJxM0x0cHhIRUFCWE5zWnZjT29xbmxGUUc1ZjBFbjR4OUwtMlp2VXVycHIwdUExV3A5ZTlRMjBJY3NxNzVORXZBMlY0d001RHlPR3cwNzdqaVZ1Q2FxZ3hVclF3UXIwMG5HZGdpVHRpMngtOUJTQ2RuQUtWQk5qeXo2dUZFWF9YR3RXNHZpSm5n?oc=5"
     },
     {
       "date": "2026-12-26T09:20:00+00:00",
@@ -1285,13 +1292,6 @@
       "outlet": "Kompas.id",
       "title": "Natal 2026, Prabowo Ajak Jaga Persatuan, Amran Tekankan Gotong Royong",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMVYzaDRVcHMxVFpEM01nOWhKM29ZaVQ0VVhMZGZhZ19tYzg0YmcwdjFrOVhtdmZERnEwTzZVZVhscVRET1dzaXBKWlZLRk45OXJLYkxLWkNrbUpzV0t0N1RFc2lqUjdTOGVlSlFrMUlMRlJnY1QyOXRVYXlOWC1yZTlwdnd6QkdibHBtTXhCMDRnWU5HTnNrc2RZRjZ1Zw?oc=5"
-    },
-    {
-      "date": "2026-12-24T17:53:24+00:00",
-      "host": "megapolitan.antaranews.com",
-      "outlet": "ANTARA News Megapolitan",
-      "title": "Presiden Prabowo gelar rapat ekonomi di Hambalang evaluasi rencana kerja pemerintah 2027",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVXVSWkFROVFtbk1LNlNMSXFYenlmb29GSHRfbGxkdy1rUWxZYkotOFdUVGtBSjRtOXRDN0NteFNUeDZrMGdIaHBJcHg3UndkRy1pMFB6UnJJZzhyMmFaWXJIWFFQV2QzbzhkUzN3bVdEVUF6cU9rbkwzbHFGdl9MZG11cm4zNk43Sk9Ud2FkTDJ3QTdHRktvM0VvdWRMaUUwY3FwY2NfVklER0pnY3VzQ0l5TFYzVUJrVFhFeWxfZGxGamZxZWxUYzNwNFl0Mndka0Uw0gHYAUFVX3lxTFBRTmlMcmlIczNQZTdVRkdkcTg2clA0QnRhd2lIZUk4X1BqWWV4cDJEQzlQd0hvaE13cVNJZDdkUzF2SFdkRnVHT2NicUZkdUptdXcweG9VNG9rTTFCeF9zdUJvdUVkMTVNYl9lRWxMQVJLOHdOdWtIc2tzQjlPZlJKVk83RExkRkl4MHhSR1dZTGRwNmc2Q2FHbjk1R0FMVzBYbUVWdHIwNW9iNzl1OTBuUG5KSWZOVTNEbjJ2OUY4bjVCb21IN2F4djdxOFFialJyNkxDSk5yeQ?oc=5"
     },
     {
       "date": "2026-12-24T14:00:40+00:00",
@@ -1374,13 +1374,6 @@
         "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUFVSTW9TNzdYYnhBMmZ1YXVkRkItV2ZGc0xqbTJsTTJwOE1DWGwzY0tmaEtpOWtfdlpoNjlhNExDVjN6X0FKRnlodlZyeGVlSjRTbThMVk1DYWdzMnlJcEo3VFFUWXA1OFpUN2g5dWZFWUNyX3dnZTRMX092b21pYkg4cnFMYkF1S0RkUkNFMkJPMlE?oc=5"
       },
       {
-        "date": "2026-12-23T05:13:28+00:00",
-        "host": "kalbar.antaranews.com",
-        "outlet": "ANTARA News kalbar",
-        "title": "Belanja-APBN Kalbar tembus Rp27,42 triliun hingga November 2026",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZVJhNXNHeGs4SDlHWmtudHYtdnQxQkYzSzVWeVJhOEhlNUxrcHR2TXJwRGp1THpxWmJMTC1URTV5aUVzOHdmcmJMdGRtZjhXOFZJQl9lQ3JZM2NjcFBhWTZMT21uMEpNekNRTlhFR1lfZUV5UjZJZm1USUwyT3prVFBSQ0F4el9pTy1XTXYxcEY3X3pYWThnanFnUjZPX3FMbmY2WF9EZWZQUdIBrwFBVV95cUxPaFFVeHQwUmVGeTgtNm5WMWptTkkxU2dKZjU2RUlYZnZsRlI0SWtTMEhFV0hOR0hSaW5QdWZJdHdOVXJjMXJucTE0SzJwd3IzS1lDWkIxeHZ6LU5YSUZQanNsR0g3dFM2UXlaNWdobjNiT0NmNzhoeGVXd0k3SkFfbkllRHUyTEF3VjNkM2ZUQWRoWXhDWVZzcFE2b2phbmM0NHFid1hoYTI3a0JyaVBr?oc=5"
-      },
-      {
         "date": "2026-12-23T04:55:00+00:00",
         "host": "www.cnbcindonesia.com",
         "outlet": "CNBC Indonesia",
@@ -1407,6 +1400,13 @@
         "outlet": "kontan.co.id",
         "title": "Subsidi APBN 2027 Tak Cukup Jaga Daya Beli, Kebutuhan Anggaran Tembus Rp 600 Triliun",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa2pmSklFa0NyaVRyWFBOTENIMlp2cm9TX0VhcFlGQy1UNHdfZkFUSExWMWtJZWJNc3J1YTZOZkhpMVZTeG4zQk5oVEZEdEdPWk1EZzNobnZsRmJXdVRSREdGd2ZZR3A2M3h3WVJ0UldQMVIteFJ5bUloVjNpaEd0VDVvMmprWlc1TFZweFhSZWQwZUVCajdRR1o1UmMtTTA4d1g1aUNOU1h2d2JiZkFBMFIyeVN4OTNpZHfSAbMBQVVfeXFMUGV4d1JlQjBuaUtlZkxPc0hLMl9YN3FKQll3UloxMHVsVU5IZDF3bkpROUZuMUlTZnktck1VNnlHVWFOSzJKREg1TGhkSmdwRkVQMy12ajVyMEtkc213cnlCOEoxOFBhc0RfbGlIZGFHVVRqWmNLYV9odEdaV1VyMW1QTnlraE1Yd0NLdm5jVkQ2WmY3NDdmeUdnTk9TU2loYmdtcFNSNlBEZFVoMWNMai1JRFU?oc=5"
+      },
+      {
+        "date": "2026-12-22T10:06:00+00:00",
+        "host": "money.kompas.com",
+        "outlet": "Kompas.com",
+        "title": "Beban Subsidi dan Kompensasi PLN-Pertamina Jadi Risiko APBN 2027",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb0xMNVJkZUUwV21fTENoVUNEejdEM1JIX3k2a0ZQenpqeGZzWURsdUczd3VldHdhT1Z1bWM4YmdTTUk4OGNPTXlTd2N3czNjb0k4VGZ1RXpiWm9DdkFrR0tiOEc1bUUyY3MwQ1A0SFpaaXJWeC1UdTA2ODJ4QTZlMjFiWUxQMGRQS1dqNjM3cVZCMmIwaDVwcUs3TzlHd1VDbnE5YXhZTkJvakdCakhKbmFjY01Qa2hTV2g4bnVGRTd1dw?oc=5"
       }
     ],
     "integrity": [
@@ -1469,6 +1469,20 @@
     ],
     "meals": [
       {
+        "date": "2026-12-27T16:20:00+00:00",
+        "host": "news.republika.co.id",
+        "outlet": "republika.co.id",
+        "title": "SPPG Apresiasi Sejumlah Kebijakan Kepala BGN Sudaryono untuk Perbaikan MBG",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUVpwb2xiU2lRckJ5MTdQMjdOVHh1U0NPVG1zcWNQWTc0VjhFRHplTm00TEpjOTVVd3RfQlBlRW1KbG5VRTNmc01KOVFVVGM1NFA1WVZ4MjBjWFRJaDgyRE80WkQ2Q09wZWdBaVMxbVFwYjNRRjU2VVRqWkFHWWhBOEU0TU4ybW5uTTRMbXZZbFhDYkl0bmcyWkNsZGpaTEN1TFNTcnNTMUZaUTY3ZTJDMUl1ZzBDTjlaTVBhZA?oc=5"
+      },
+      {
+        "date": "2026-12-27T14:15:45+00:00",
+        "host": "news.detik.com",
+        "outlet": "detikNews",
+        "title": "BGN Siapkan Sistem Rating Dapur MBG, Guru-Kepsek Bisa Beri Catatan",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd0h0dlhTYXpIVloyazVRSHRZLWJQVVp2WnF3T3ExakMyR1VDVVFmaXZJS0VGUWhMT1lCSE85SS1paVBlZTZ2eGJmcUZRNFZjNUxfblFRUkttOGVlcHA4cVUxSDBCeGJQYThPTjVVVGdycnZ4anI0eGk1dzVOUHFEQUhrRF9RZm9Cdk1NWEltcjQ0bkh5dEFRWXJGWGlaTTdIMzRmdFQzV0HSAa4BQVVfeXFMUEFtR2pIZ2VkbTZ1NmV5UmE4NWc0NkNMSTE4ZjlzMFhoQmtyY0tDNEEtT3BHSmlVS3N5M0tGSGljMWNlNWtIMzFZODg4RXk2dEhEYVpCekJKYUVmOVFIRjRlZ0s1YUUyN2VDR1NmWnkxYkRGRlNoVWZDRm1FRk9MMUUwZWk4blNaNFlSdjBZaVNDc2dFXzE2Q01VMVNaMnViNTE0cXQ1WFZqSTlDLVNB?oc=5"
+      },
+      {
         "date": "2026-12-27T06:24:40+00:00",
         "host": "nasional.kontan.co.id",
         "outlet": "kontan.co.id",
@@ -1476,11 +1490,11 @@
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZExVUEY4ZW8ta2VRamJjUDFSemlub3RsQlVaOUhPUjFFb3Bfb05RNVZPX1NhdDl1aVRXS3J3VkZybHpvZG5Mc3RwYW45NDdTb2NNbzVQWEdIS1d3SHh0dVNkUFlaUkM0eGc5b3FsU2JOaDQ5aGdmMGpTNzhBRDZVd18zcFRnRW9aU1hhai1ENXdpNElscXVFSmRnLWZsdHhGcno3dGpiSl9wZ0VFTTRESHNXbUl1Wm1vRFHSAbMBQVVfeXFMT21yQjVWS1lsNE1KZC1vTXVfNzJRa3dhX2tTYThJZVhGb2IzbjJCQzFkZ1FMRThLa0pEeVl2MjJSTHRPVU9zNWpmT2FEZ0M5ZWZvRFpwMjhia2I0cGxZRG5iWXZYSzZMd0w5ckQ3YmlNR1NxM2Z5S21IdnJJUXZHZzZoQ0dIZXBmcDVYSGxwU09vNy02YjZZa0VGRUpxaGg3TFVkdTluNm56cV9Jekp3UjFQeUE?oc=5"
       },
       {
-        "date": "2026-12-26T15:29:39+00:00",
-        "host": "megapolitan.antaranews.com",
-        "outlet": "ANTARA News Megapolitan",
-        "title": "1.500 SPPG baru beroperasi pada awal tahun 2027",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb1J1Y014UW9VRVhzejdicGpKbHRnVWVxZDVwVUtLUHZXWVpCVVJYSFFjdnVsQ0g2M1doclh4Z1ZLVUF2RXBJQTgtYmE5T3NBUFZ1UWNzellDV3dISE1Ka2pGcXk5azZMSDRTWmtzUmlpbXZKQ2VFeFdMcnJWaDd4Nk5HVzdXZmNoVmdTem12ZTZuUVpZZEpOd3ptOA?oc=5"
+        "date": "2026-12-26T13:40:56+00:00",
+        "host": "jogja.antaranews.com",
+        "outlet": "ANTARA News Yogyakarta",
+        "title": "Kepala BGN: 1.500 SPPG baru beroperasi pada awal tahun 2027",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOejVpaUc0aTRadnRWWmVQVHhlcG9IQmxUem14TDQydlkxa2FoSklzNnJwdDlSLUItNEtIRHl4c0pYcDVNOGhJeFhhaUktanJvdmpMeWIwWHFHLXBFSGhCNm5HemRuWGNTb0JidXlVNHZWVmpnbHFUVkJNdzI5cUtXYjlIUnRJVjM2NEtUX0ZQbTdrNUVabkZxQmJQSjI0YTk0aXc?oc=5"
       },
       {
         "date": "2026-12-26T07:54:40+00:00",
@@ -1509,23 +1523,16 @@
         "outlet": "Kompas.com",
         "title": "Jaga Bahan Baku Tetap Segar, Dapur MBG di Brebes Terapkan Rantai Pasok Pendek",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdzhpS21JR0NTMkk4OV80ZTZTSFdrOWJzNVNXeWwyUlZWaF9PeXluYzRYV3BPMkgzcEJwbjBSZ1l1SGRIa0lablBZSE1jMmFwaF9HRGJOOVFPYTdoYkZNc0JoeUNxN2FpREMtd2hlSGxuNEx5UzVYUE52QWRQc2ZkNGc3OUlZY3htVDJPTmJVQlNIVG82R2IxeTd6bHpFMDZ4akUwSHZjYXZhR1NTZFM2UmU3eUNERWNqZmNiODA4Vmw0aW9IMUZFbw?oc=5"
-      },
-      {
-        "date": "2026-12-23T10:50:00+00:00",
-        "host": "www.cnbcindonesia.com",
-        "outlet": "CNBC Indonesia",
-        "title": "Anggaran Pendidikan untuk MBG Dipangkas pada 2027, Jadi Rp198 T",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMWc3b0diZlgwd0Mtbjh5MGg1SFZLWGNFOC1UdmwyNkp6LUJOb0tzdjdTRGRMLVZ5VFFhRlpFQnN5S3J0QWYzdnROdG5oVXFScXozdktjWUlBeU53WHJiVWp3bTF0T2NMdnN5WnpQcnRhc3dyektuXzg4Q0xzNUV2bml1Q1FSeUp6STlfOUJPOUpnRl9wdF9HSVFmZWMwYVMzY0FjRkJfSFNONGs2SDJaWlU5NXJxZXpXN28xVThR0gHDAUFVX3lxTE1ZUDBhOEtwbEFmQXdWRDViUGVyUkdfcHdmbWFVQXQyLVhXSTNwYU8tU3pGUVk5eFBKM05RdGhJUHJYVEExRnVqbFQtMEE5Mktid1RPQnBTZ2h2UEJGVjJvVnFzMEdwakJqVmxMUENVMjNvMEVaNENPZldsS3RnNjU2ZjdhcFd2MHhVeENZQ2o2OGRJQzFKclV1c0xJQ3pIVnFpdkFEazFiamVGT0t1NDZsaUIwTFkyYW9NTzZzanNXRThlOA?oc=5"
-      },
-      {
-        "date": "2026-12-23T05:30:00+00:00",
-        "host": "www.tempo.co",
-        "outlet": "Tempo.co",
-        "title": "Masalah Baru di Balik Rencana Perubahan Skema Mitra MBG",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBQmlsQ3BwdW1JRlVfTW0yc295NDRFQVZUWHcwWXhWbGFLNWp0NVI4REM2OTJmdjJsS2t4QUw0cGQ3Yk1EZnhCZzRpdnVGTjN4Y3k5T05fOExiVEJpM0ZRa0pzLVBpZGxXMXVuNHh0X2s5LWtMVElleHAtSl82UQ?oc=5"
       }
     ],
     "poverty": [
+      {
+        "date": "2026-12-27T13:45:00+00:00",
+        "host": "www.cnbcindonesia.com",
+        "outlet": "CNBC Indonesia",
+        "title": "3 Warga Batam Pemohon Suntik Mati Bakal Dapat Bansos",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOGhzd0pXZTZ4Zm5ZNkRVRkRlN1EyQlhSb2x4U3NzcURBbWJEc0RIQXNVOXFHbnVGa0xSLTh4V1NhV0o4aVdRWHoyYkEwNEJNTU0za3M1R0JLUGtrcVNVVHVJcmhzNF90REowalAxTHNVNVQ3aU9WLURWaUtLeERBRk12eXdDc3EzbFBidlNZemc5dUVnNHA5U3I4MGtjQl9PMElrWFl3cFFoRm1Oc0ttQ9IBtgFBVV95cUxQRjlRVElrYkk5cmQ5cDJ5TEZCcG1ESmhlRGZKYWNTbmpCRTZHMWdYeHFzZEgyTG1kX01BdHpHQUFyRXVBc080VFZmQ2xHQW9HMjRNWnIwd1NsemRJTUIxOV82VENxRk9nb0hLR25GczFqV1R6S2lfMmV6MzBTYU9TUFZTOTNoT3gwR2F2dWJkNEc2SVRoS2hmb3VlQmJpRUhDNDZTT3hKYWs1OE1BVTVhbmVGNHlfQQ?oc=5"
+      },
       {
         "date": "2026-12-27T10:09:40+00:00",
         "host": "kupang.antaranews.com",
@@ -1574,13 +1581,6 @@
         "outlet": "kontan.co.id",
         "title": "Digitalisasi Bansos Diklaim Bikin Tepat Sasaran, Ekonom Ingatkan Masalah Anggaran",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQW81SzJNZTVobE45OGhDQml4RWkyVjhKWHJKd1c5SHlHQ0VLNXp2RjFtYlhhcEN3ajdNVmphbzc2YlVIejlXenBqWVYtZTdnZ2dLUlFMR3lrbGpnNE9GU1psLXhYUGtTQ3pScnktV1h5V1dFcTdfTnZNYnVjdnM5M3ZiS1dBZWJ2NW5sNUI0MHdJUG44WmEySi0wRWl0T01peW1XcHhwT3h0UmFXQXM0RTc0cXk4UdIBrwFBVV95cUxQYTh6S1IzWVdkSU5EdjBtRlZkQnJxUW1CU2U3RTBidXJiZHJXV0JnX1VGSjJ6QlR1d2hzbDJVeDJpREU4VElYM0tMX3NuckFhT3FJOGgzTjZKaXNGcHhxTHpNaXB6Z19JeFJMOEVWNWpwYTJoQzZsU0dRdDZJcnNDVGszQ3J4OEFRcm5WOFdhMkJYY2tISnpMb3hEaU10cWZhT08xVjBEZ1FDV1RtR25R?oc=5"
-      },
-      {
-        "date": "2026-12-24T05:45:00+00:00",
-        "host": "www.tempo.co",
-        "outlet": "Tempo.co",
-        "title": "Mengapa Angka Kemiskinan BPS dan Bank Dunia Berbeda Jauh",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObDdRajZwZkF0ZWU1MGRpMFdCaUZSUXVUMmRBaUwxRUZlam0zbWdQT0ZlanJUM21faGNvTUpqRXNnekthWjFLZ0ZPR0d1RTctR2lfWWRQQUFfbkNnd2xLejB4VkVPc2hRRlltRUdsSmxRcVQ4djJLLUNTQVJBYjN4R29fb0tMRHFBeF9lWkJhbkxFcy1BSk8xZQ?oc=5"
       }
     ],
     "promises": [
@@ -1590,13 +1590,6 @@
         "outlet": "Liputan6.com",
         "title": "Kejar Target 4 Juta Rumah, Prabowo Lirik Strategi China hingga India",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT1BWVWZ5WS1qMVBnZ0Z6UTEyRGtGUXBTTmozc0w2NUt4V1lyNU5oTmZlVFBMWUxpdFZyUGZBVFpYZVFxOG1yQkZvVnFsRG5VMzY1bFhBYk1LOW9QczEtYmx6ZVhVa0dNU09vMXhOcFBOM1ctSmZPeThYVVZQcVV4d0NFb0ZRNG0xR2FFQmxKb3RuSlMxd3hiZ01sc3VwV3FHU2FQUnpUS3E1VGpMWDdF0gGnAUFVX3lxTE8wS3lGM0tUSThvN1NlOEdST19MdFNUS3ZqTUQzZzh1d0FXRWVObktLcTN0akIyblBBcWI1d2ZxTjQ5Q0dxYmRUamNnTEEtT3pPVVNSOC01cXRnbUVyME5PYlhBazlkYjZFeDFyTlVfeFNxSXF6UDVuWXl0ZEdQNS1RZzNpUlpkclFab3hITzVlRzk4N2FPN1FudlVKZ2VWdnVyWVptWDV3?oc=5"
-      },
-      {
-        "date": "2026-12-23T06:20:00+00:00",
-        "host": "ekonomi.bisnis.com",
-        "outlet": "Bisnis.com - Ekonomi",
-        "title": "Di Depan Prabowo, Menteri PKP Lapor Realisasi KUR Perumahan Rp33,9 Triliun",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelg2a3VLa1lBWUxqZkRGeWVjM08zbFRiZExMV3lESG16M1Y5ZTRlamtleE1rM3dlck93dlkwOW5JemdTRVY5ODFJXzJtNlVJUnRBS3NveFREa1BjejBfLThCSGFTWTk3dzhSWXlIYnlHd2dGT0hLSzFaV2lUMGZwU2xXZzVyQVpnWExtMlRDUGEwZFJyQjdROEt3djQ5WVBNOFZaZmpHaGszenZ2M0lEbXhSYzRPaEd5cEdVMU91eHlKZw?oc=5"
       },
       {
         "date": "2026-12-19T13:00:00+00:00",
@@ -1658,13 +1651,6 @@
       "outlet": "Yahoo News New Zealand",
       "title": "New Indonesian vice president’s 20-hour workday suggestion sparks criticism",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lWlRnTFFVMjJ6QmZVUHg1XzhFYU14enNESi1NenA4VzVvUWczNGdsb1Z5OWx6M1VFdDM5UGczdVBrajZrSHJOSUl5UEVDZDViRlNXbkwtU0JNMktLNkdxLVBadGd2ckU3Q0NhTXBucXRJWU1OUTlnWG5Say1WNEk?oc=5"
-    },
-    {
-      "date": "2026-12-23T08:58:44+00:00",
-      "host": "www.reuters.com",
-      "outlet": "Reuters",
-      "title": "Indonesia may need rice imports in 2027 as drought hits production",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaU44ZHVSQjUzY0dYV0I3QXo0OTB2TXhkc3lwMjlKQ25sX1B6SVVxc05scDJscUhraEVEZkRsT0lxMG5UU2o1VGNOaklDWFIzdXlHSXdJTUI1ajNGS0JqM2hnWmY0STZpbEp3X1dtRlZOLVNmc0NRNFhSX1BPUk45bE1EeXlPc0tHWFM4dlhibDdremQ3MU5VMW8wbGVLMzVzUHFaVTZYU2l2bmhIZnc?oc=5"
     },
     {
       "date": "2026-12-23T06:00:10+00:00",
@@ -1759,24 +1745,17 @@
     },
     {
       "date": "2026-12-16T08:00:00+00:00",
+      "host": "www.scmp.com",
+      "outlet": "South China Morning Post",
+      "title": "Indonesia’s US trade fix buys relief, yet a bigger China-linked test awaits",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSlBYRElDMnYwT2hCc2YtSENnS2VmNTBKZnpYdi1TRGdQdHVWZV9kV2xZaERlWGVySUh0Vjh2cXpvWXBsUExwbEpmUGdSR0ZpeHpWS1J6dkNGNEtWaWFPN3hZbk1Za3ZpTVo2SnBuRG81VHoxZno1ZFdiWkFxRjNLcVhOS0kxRlFjdFNqTlM4M0VqMWpvV2EtNkVoUS1iUTkzblZlV0xtV2QzRHcwZnZQM1lPNzhkSll3YXZXbTk3NEhhekpCNGfSAcYBQVVfeXFMUHIzSXpZZzJkekpLb25MRW5wRDBPWFI5dFE0ZkJaM21HdkZFdnJLSlctUDhjUWNlcFR1VDBaNmstUkE1X041WWlFSG5RQ0gyb3dDUHRCT3pETWpnN2YwZEJ4Yno1TkQwT3JJd2VHMDROYVdUMGVoSWxyN25KczlkaUJKY1V2MmpWRnFJNFQ0T09JOEpmcGFOZlctbXdxY04wVTNwelpLYXAyWmdyN0l5Z1ZaTHI3alZMbHVrLXNxVFBtX1hqV0V3?oc=5"
+    },
+    {
+      "date": "2026-12-16T08:00:00+00:00",
       "host": "www.reuters.com",
       "outlet": "Reuters",
       "title": "EU-Indonesia trade deal clears final hurdle in European Parliament",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSkhkem5MS0VFNFA4VHlEbG9fSmJUcWRhXzJUeG03MmhFRmVmYWpxY3FPak91ZGNTWUR1a3FyQUM4cWdmOHE0RHdpMTc2cHA0dkRzd3RaalVZMDBKbUh3a09TZGZ6WGpWYktDQWtMUUFKMFBnOS01RXVMTDBWSGpjOVVUTFdBa1JKb2hQMFhCUTdaQlM5RF9jbS1DdmM0WXpEcjh1RldSMjVJalNw?oc=5"
-    },
-    {
-      "date": "2026-12-16T08:00:00+00:00",
-      "host": "finance.yahoo.com",
-      "outlet": "Yahoo Finance",
-      "title": "Indonesia's patched US trade deal buys time, not certainty",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSHY5QTlPNUFfVTBPdUdTbWo3OFRlMFBfOEZhWTRlMUhBSExPMjgxcXEtTjNLcS1SRFViT2puMlNtR29QTnhSOHhUQWJwVlZ2cFpQemp1UFAzQ25ZZ2QwcmREbVBrdGVTT0IwX2JFbjZzSldlYlltdVNVOVBjeGM5QjdVZVJBNjRNMWJtcHpSZHhVS2JKSXBONm1VaUw3QQ?oc=5"
-    },
-    {
-      "date": "2026-12-16T08:00:00+00:00",
-      "host": "www.bloomberg.com",
-      "outlet": "Bloomberg.com",
-      "title": "Indonesia Says US Tariffs Cut to 18% in Revised Trade Deal",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMENBYUY4ekhCSzRDSnhiUHNBek93MlJBb28zdENQLTVCaE9CeElZbnNnbUZrcGMtQlBWX3NjdUFxNUJqdXlkV2hUZ082SGwwUE5DWFlTQzRaNldTcEdmVWM1eXQwc25US050TEw2bnRzWmJPdWhLMGNROFpha2JZR3VEeExtZEMxclA2MGx6ZFNKcURfRXFxTUMwTUlra295R1NUdnlCZ2hQT2xwWDlrOFpzMFFzQQ?oc=5"
     },
     {
       "date": "2026-12-16T08:00:00+00:00",
